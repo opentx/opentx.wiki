@@ -8,21 +8,10 @@ To compile the firmware here is the syntax:
     make OPTION1=VALUE1 OPTION2=VALUE2...
 
 # Options
+Option | Default | Alternatives | Description
+---- | ---- | ---- | ----
+3POS | NO | POT1, POT2, POT3 | Enable another 3 position switch to replace a pot
 
-<table border="1">
-	<tr>
-		<td><b><i>Option</i></b></td>
-		<td><b><i>Default</i></b></td>
-		<td><b><i>Alternatives</i></b></td>
-		<td><b><i>Description</i></b></td>
-	</tr>
-	<tr>
-		<td>3POS</td>
-		<td><b>NO</b></td>
-		<td>POT1, POT2, POT3</td>
-		<td>Enable another 3 position switch to replace a pot</td>
-	</tr>
-	<tr>
 		<td>ARITHMETIC_OVERFLOW_CHECK</td>
 		<td><b>NO</b></td>
 		<td>YES</td>
