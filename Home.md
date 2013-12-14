@@ -1,3 +1,5 @@
+The openTX firmware is used by thousands of RC enthusiasts to make their transmitters better every day. 
+
 openTX can be used on the following hardware platforms:
 [[media/head_flysky9x.png]]
 <table><tr><td>
