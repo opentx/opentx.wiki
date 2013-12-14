@@ -1,5 +1,5 @@
 openTX can be used on the following hardware platforms:
-![FlySky9x Header](media/head_flysky9x.png)
+![FlySky9x Header](wiki/media/head_flysky9x.png)
 <table><tr><td>
 <img src="media/img_flysky9x.png" alt="FlySky9x">
 </td><td>
