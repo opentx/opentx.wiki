@@ -1,6 +1,5 @@
 # All openTx compilations options
 
-# Introduction
 Here is the list of all compile options available in openTx so that you may choose the ones that you need / want.
 
 To compile the firmware here is the syntax:
