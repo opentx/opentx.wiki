@@ -1,1 +1,2 @@
-Sidebar Test Page
+[[Linux Build Instructions]]
+[[Compilation Options]]
