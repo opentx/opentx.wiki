@@ -11,268 +11,46 @@ To compile the firmware here is the syntax:
 Option | Default | Alternatives | Description
 ---- | ---- | ---- | ----
 3POS | NO | POT1, POT2, POT3 | Enable another 3 position switch to replace a pot
-
-		<td>ARITHMETIC_OVERFLOW_CHECK</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>Adds additional code to prevent arithmetic overflows</td>
-	</tr>
-	<tr>
-		<td>AUDIO</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>Better Audio feedback (needs audio TX modification)</td>
-	</tr>
-	<tr>
-		<td>AUTOSOURCE</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>Sources automatic selection</td>
-	</tr>
-	<tr>
-		<td>AUTOSWITCH</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>In model setup menus automatically set switch <br> by moving some of them</br></td>
-	</tr>
-    <tr>
-		<td>BATTGRAPH</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>TX battery graph on main screen</td>
-	</tr>
-	<tr>
-		<td>BLUETOOTH</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>When sky9x board used: Bluetooth support added</td>
-	</tr>
-	<tr>
-		<td>BOLD</td>
-		<td><b>YES</b></td>
-		<td>NO</td>
-		<td>In setup menu will be bold active FPs, DR/Expos, <br>Mixes and Switches</br> </td>
-	</tr>
-	<tr>
-		<td>CORRECT_NEGATIVE_VALUES</td>
-		<td><b>YES</b></td>
-		<td>NO</td>
-		<td>Corrects different rounding for negative values. <br>Instead of -99.9 you see -100.0, but uses more flash</br></td>
-	</tr>
-	<tr>
-		<td>CURVES</td>
-		<td><b>YES</b></td>
-		<td>NO</td>
-		<td>Curves support </td>
-	</tr>
-	<tr>
-		<td>DBLKEYS</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>Double key press [invert, [+/UP](+/-]) max, <br> [min, [UP/DOWN](-/DOWN]) reset to default)</br></td>
-	</tr>
-	<tr>
-		<td>DEBUG</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>Activates debug mode</td>
-	</tr>
-	<tr>
-		<td>DEFAULT_MODE</td>
-		<td><b>NO</b></td>
-		<td>1, 2, 3, 4</td>
-		<td>Default TX mode</td>
-	</tr>
-	<tr>
-		<td>DSM2</td>
-		<td><b>NO</b></td>
-		<td>SERIAL, PPM</td>
-		<td>DSM2 protocol</td>
-	</tr>
-	<tr>
-		<td>EEPROM_PROGRESS_BAR</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>Progress bar on EEPROM writing</td>
-	</tr>
-	<tr>
-		<td>EXT</td>
-		<td><b>STD</b></td>
-		<td>FRSKY, JETI, NMEA, <br>ARDUPILOT, MAVLINK,</br>TELEMETREZ</td>
-		<td>Telemetry extension (needs TX modification)</td>
-	</tr>
-	<tr>
-		<td>FAI</td>
-		<td><b>NO</b></td>
-		<td>YES, CHOICE</td>
-		<td>Enables FAI rules restrictions</td>
-	</tr>
-	<tr>
-		<td>FLIGHT_MODES</td>
-		<td><b>YES</b></td>
-		<td>NO</td>
-		<td>Flight modes support </td>
-	</tr>
-	<tr>
-		<td>FONT</td>
-		<td><b>STD</b></td>
-		<td>STD, SQT5</td>
-		<td>Select font. The SQT5 font is heavier and looks <br> best on the low contrast display of the Taranis</br></td>
-	</tr>
-	<tr>
-		<td>FRSKY_HUB</td>
-		<td><b>YES</b></td>
-		<td>NO</td>
-		<td>Frsky Hub supported (when EXT=FRSKY) </td>
-	</tr>
-	<tr>
-		<td>GAUGES</td>
-		<td><b>YES</b></td>
-		<td>NO</td>
-		<td>Telemetry screen also as GAUGES</td>
-	</tr>
-	<tr>
-		<td>GPS</td>
-		<td><b>YES</b></td>
-		<td>NO</td>
-		<td>GPS data support (saves 1.5k flash if disabled)</td>
-	</tr>
-	<tr>
-		<td>GRAPHICS</td>
-		<td><b>YES</b></td>
-		<td>NO</td>
-		<td>Graphical sliders and check boxes </td>
-	</tr>
-	<tr>
-		<td>GVARS</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>Global Variables</td>
-	</tr>
-	<tr>
-		<td>HAPTIC</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>Haptic feedback (needs haptic TX modification)</td>
-	</tr>
-	<tr>
-		<td>HELI</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>Heli support and menus </td>
-	</tr>
-		<tr>
-		<td>NAVIGATION</td>
-		<td><b>NO</b></td>
-		<td>POT1, POT2, POT3,<br>POTS, ROTENC</br></td>
-		<td>Use only POT1/2/3 in menus navigation <br>or all POTS, or Rotary encoder</br></td>
-	</tr>
-	<tr>
-		<td>PCB</td>
-		<td><b>9X</b></td>
-		<td>9X128, 9XR, 9XR128, <br>9XR2561, GRUVIN9X, </br>MEGA2560, SKY9X,<br>TARANIS</br></td>
-		<td>Stock 9X/9XR or with Atmega 128, <br>gruvin9x, ersky9x, X9D boards</br></td>
-	</tr>
-    <tr>
-		<td>PCBREV</td>
-		<td><b>REV1</b> (gruvin9x) <br><b>REVC</b> (ersky9x)</br></td>
-		<td>REV0, REVA, REVB</td>
-		<td>Revision of the board <br>(ersky9x REVC/B/A or gruvin9x REV1/0)</br></td>
-	</tr>
-    <tr>
-		<td>PPM_CENTER_ADJUSTABLE</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>Adjustable PPM center for servos in limits menu</td>
-	</tr>
-    <tr>
-		<td>PPM_LIMITS_SYMETRICAL</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>Symetrical PPM limits for servos in limits menu</td>
-	</tr>
-    <tr>
-		<td>PPM_UNIT</td>
-		<td><b>PERCENT_PREC1</b></td>
-		<td>PERCENT_PREC0, US</td>
-		<td>Units for PPM center in % or µs with precision 0 or 1 </td>
-	</tr>
-	<tr>
-		<td>PWM_BACKLIGHT</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>Fade IN/OUT Backlight using PWM</td>
-	</tr>
-	<tr>
-		<td>PXX</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>PXX protocol (dev in progress...)</td>
-	</tr>
-	<tr>
-		<td>RTCLOCK</td>
-		<td><b>YES</b></td>
-		<td>NO</td>
-		<td>Real time clock for gruvin9x, sky9x, x9d boards </td>
-	</tr>
-	<tr>
-		<td>SP22</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>`SmartieParts` 2.2 Backlight support</td>
-	</tr>
-	<tr>
-		<td>SPLASH</td>
-		<td><b>YES</b></td>
-		<td>NO</td>
-		<td>Splash displayed on Tx start </td>
-	</tr>
-	<tr>
-		<td>TEMPLATES</td>
-		<td><b>YES</b></td>
-		<td>NO</td>
-		<td>Templates screen enabled </td>
-	</tr>
-	<tr>
-		<td>TRANSLATIONS</td>
-		<td><b>EN</b></td>
-		<td>CZ, DE, ES, FR, IT, PL,<br>PT, SE</br></td>
-		<td>User interface language</td>
-	</tr>
-	<tr>
-		<td>TTS</td>
-		<td>same as <br>TRANSLATIONS</br></td>
-		<td>CZ, DE, ES, EN, FR, IT,<br>PL, PT, SE, SK</br></td>
-		<td>Voice language</td>
-	</tr>
-	<tr>
-		<td>TX_CADDY</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>For auto-switching between DSM2/X <br>and Fr-Sky transmitter modules on gruvin9x board</br></td>
-	</tr>
-	<tr>
-		<td>UNITS</td>
-		<td><b>METRIC</b></td>
-		<td>IMPERIAL</td>
-		<td>Metric or Imperial units </td>
-	</tr>
-	<tr>
-		<td>VARIO</td>
-		<td><b>YES</b></td>
-		<td>NO</td>
-		<td>Enable variable tone telemetry vario (when EXT=FRSKY)</td>
-	</tr>
-	<tr>
-		<td>VOICE</td>
-		<td><b>NO</b></td>
-		<td>YES</td>
-		<td>Play Voice files (needs voice TX modification)</td>
-	</tr>
-	<tr>
-		<td>WS_HOW_HIGH</td>
-		<td><b>YES</b></td>
-		<td>NO</td>
-		<td>Winged Shadow How High supported (when EXT=FRSKY) </td>
-	</tr>
-</table>
+ARITHMETIC_OVERFLOW_CHECK | NO | YES | Adds additional code to prevent arithmetic overflows
+AUDIO | NO | YES | Better Audio feedback (needs audio TX modification)
+AUTOSOURCE |NO | YES | Sources automatic selection
+AUTOSWITCH | NO | YES | In model setup menus automatically set switch <br> by moving some of them
+BATTGRAPH | NO | YES | TX battery graph on main screen
+BLUETOOTH | NO | YES | When sky9x board used: Bluetooth support added
+BOLD | YES | NO | In setup menu will be bold active FPs, DR/Expos, <br>Mixes and Switches</br> 
+CORRECT_NEGATIVE_VALUES | YES | NO | Corrects different rounding for negative values. <br>Instead of -99.9 you see -100.0, but uses more flash
+CURVES | YES | NO | Curves support 
+DBLKEYS | NO | YES | Double key press [invert, [+/UP](+/-]) max, <br> [min, [UP/DOWN](-/DOWN]) reset to default)
+DEBUG | NO | YES | Activates debug mode
+DEFAULT_MODE | NO | 1, 2, 3, 4 | Default TX mode
+DSM2 | NO | SERIAL, PPM | DSM2 protocol
+EEPROM_PROGRESS_BAR | NO | YES | Progress bar on EEPROM writing
+EXT | STD | FRSKY, JETI, NMEA, <br>ARDUPILOT, MAVLINK,</br>TELEMETREZ | Telemetry extension (needs TX modification)
+FAI | NO | YES, CHOICE | Enables FAI rules restrictions
+FLIGHT_MODES | YES | NO | Flight modes support 
+FONT | STD | STD, SQT5 | Select font. The SQT5 font is heavier and looks <br> best on the low contrast display of the Taranis
+FRSKY_HUB | YES | NO | Frsky Hub supported (when EXT=FRSKY) 
+GAUGES | YES | NO | Telemetry screen also as GAUGES
+GPS | YES | NO | GPS data support (saves 1.5k flash if disabled)
+GRAPHICS | YES | NO | Graphical sliders and check boxes 
+GVARS | NO | YES | Global Variables
+HAPTIC | NO | YES | Haptic feedback (needs haptic TX modification)
+HELI | NO | YES | Heli support and menus 
+NAVIGATION | NO | POT1, POT2, POT3,<br>POTS, ROTENC</br> | Use only POT1/2/3 in menus navigation <br>or all POTS, or Rotary encoder
+PCB | 9X | 9X128, 9XR, 9XR128, <br>9XR2561, GRUVIN9X, </br>MEGA2560, SKY9X,<br>TARANIS</br> | Stock 9X/9XR or with Atmega 128, <br>gruvin9x, ersky9x, X9D boards
+PCBREV | REV1</b> (gruvin9x) <br><b>REVC</b> (ersky9x)</br> | REV0, REVA, REVB | Revision of the board <br>(ersky9x REVC/B/A or gruvin9x REV1/0)
+PPM_CENTER_ADJUSTABLE | NO | YES | Adjustable PPM center for servos in limits menu	PPM_LIMITS_SYMETRICAL | NO | YES | Symetrical PPM limits for servos in limits menu
+PPM_UNIT | PERCENT_PREC1 | PERCENT_PREC0, US | Units for PPM center in % or µs with precision 0 or 1 
+PWM_BACKLIGHT | NO | YES | Fade IN/OUT Backlight using PWM
+PXX | NO | YES | PXX protocol (dev in progress...)
+RTCLOCK | YES | NO | Real time clock for gruvin9x, sky9x, x9d boards 
+SP22 | NO | YES | `SmartieParts` 2.2 Backlight support
+SPLASH | YES | NO | Splash displayed on Tx start 
+TEMPLATES | YES | NO | Templates screen enabled 
+TRANSLATIONS | EN | CZ, DE, ES, FR, IT, PL,<br>PT, SE</br> | User interface language
+TTS | same as <br>TRANSLATIONS</br> | CZ, DE, ES, EN, FR, IT,<br>PL, PT, SE, SK</br> | Voice language
+TX_CADDY | NO | YES | For auto-switching between DSM2/X <br>and Fr-Sky transmitter modules on gruvin9x board
+UNITS | METRIC | IMPERIAL | Metric or Imperial units 
+VARIO | YES | NO | Enable variable tone telemetry vario (when EXT=FRSKY)
+VOICE | NO | YES | Play Voice files (needs voice TX modification)
+WS_HOW_HIGH | YES | NO | Winged Shadow How High supported (when EXT=FRSKY) 
