@@ -27,9 +27,9 @@ GND  -> GND
 
 VCC  -> VDD
    
-![[media/taranis_swd.jpg]]
+[[media/taranis_swd.jpg]]
 
-![[media/discovery.jpg]]
+[[media/discovery.jpg]]
 
 ### Installation
 
