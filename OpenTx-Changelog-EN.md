@@ -2,7 +2,7 @@
 
 ## 2768 / Sep 20 2013
 
-### [- Name badly displayed after SD Model Restore
+#Name badly displayed after SD Model Restore
 
 ### [**stock](**all])
 
