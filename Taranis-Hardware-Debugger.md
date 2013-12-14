@@ -62,9 +62,9 @@ VCC  -> VDD
 
 You should now see the asterisk in the notification bar
 
-`set unexpectedShutdown = 0
+```set unexpectedShutdown = 0
   
-cont`
+cont```
 
 The asterisk should be removed now!
 
