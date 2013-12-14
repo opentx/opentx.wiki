@@ -4,7 +4,7 @@ To compile the firmware here is the syntax:
     make OPTION1=VALUE1 OPTION2=VALUE2...
 
 Option | Default | Alternatives | Description
----- | ---- | ---- | ----
+---- | :--: | :--: | ----
 3POS | NO | POT1, POT2, POT3 | Enable another 3 position switch to replace a pot
 ARITHMETIC_OVERFLOW_CHECK | NO | YES | Adds additional code to prevent arithmetic overflows
 AUDIO | NO | YES | Better Audio feedback (needs audio TX modification)
