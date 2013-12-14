@@ -1,11 +1,14 @@
 ###2768 / Sep 20 2013###
 **all**
 - Name badly displayed after SD Model Restore
+
 **stock**
 - Custom switches not working when comparing a timer with a value (stock only without telemetry mod)
+
 **Boards with SD card**
 - Fixes in logging function
 - Confirmation Popup before SD Format
+
 **FrSky Taranis**
 - Model image not reloaded after Copy/Move/Delete/Restore
 ----
@@ -17,12 +20,15 @@
 - Limits are now [and [0:125](-125:0]) instead of [and [-25:125](-125:25])
 - INPUTS instead of STICKS for BL activation
 - Curves presets bug fix
+
 **stock**
 - Fix bug with Battery calibration
 - 14051 can be used for THR and AIL connections (telemetry)
 - CH1 PPM output was truncated
+
 **Boards with SD card**
 - Flight mode sound files now are read from: /SOUNDS/(lang)/modelname/fpname-ON.wav and /SOUNDS/(lang)/modelname/fpname-OFF.wav
+
 **Taranis**
 - Rx voltage was not displayed on main screen if VFAS or CELLS chosen
 - GVARS can now refer to the GVAR of another phase
