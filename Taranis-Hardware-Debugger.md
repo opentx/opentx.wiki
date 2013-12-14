@@ -42,7 +42,9 @@ VCC  -> VDD
 - Connect everything
 - Start a cmd window and launch OpenOCD with this script:
 
->`openocd-stlinkv2.bat`
+```css
+openocd-stlinkv2.bat
+```
 
 - Start another cmd window, go inside the openTX src directory and launch gdb this way:
 
@@ -50,21 +52,24 @@ VCC  -> VDD
 
 - Now inside gdb:
 
->`target remote :3333`  
->`monitor reset`  
->`break perMain`  
->`cont`
+```css
+target remote :3333  
+monitor reset  
+break perMain  
+cont
+```
 
  The program should stop in perMain
 
->`set unexpectedShutdown = 1`  
->`cont`
+```css
+set unexpectedShutdown = 1  
+cont
+```
 
 You should now see the asterisk in the notification bar
 
 ```css
-set unexpectedShutdown = 0
-  
+set unexpectedShutdown = 0  
 cont
 ```
 
