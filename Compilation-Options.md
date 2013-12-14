@@ -6,7 +6,6 @@ Here is the list of all compile options available in openTx so that you may choo
 To compile the firmware here is the syntax:
     make OPTION1=VALUE1 OPTION2=VALUE2...
 
-# Options
 Option | Default | Alternatives | Description
 ---- | ---- | ---- | ----
 3POS | NO | POT1, POT2, POT3 | Enable another 3 position switch to replace a pot
