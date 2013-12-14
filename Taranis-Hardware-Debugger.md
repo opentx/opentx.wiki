@@ -1,7 +1,4 @@
-# HowTo use an hardware debugger on FrSky Taranis
-
 ### The Hardware you'll need
-
 - This board: STM32F4 DISCOVERY USB STM32F407VGT6 STM32 ARM Cortex-M4 Development Board (you will find it on [eBay](http://cgi.ebay.fr/ws/eBayISAPI.dll?ViewItem&item=151033382663))
 - These 1.25 plugs: Mini. Micro 1.25 T-1 4-Pin JST Connector w/.Wire x 10 sets (you will also find them on [ebay](http://cgi.ebay.fr/ws/eBayISAPI.dll?ViewItem&item=181198791446#ht_3569wt_1031))
 - One 100 Ohms SMD resistor
