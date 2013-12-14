@@ -42,33 +42,28 @@ VCC  -> VDD
 - Connect everything
 - Start a cmd window and launch OpenOCD with this script:
 
-`openocd-stlinkv2.bat`
+>`openocd-stlinkv2.bat`
 
 - Start another cmd window, go inside the openTX src directory and launch gdb this way:
 
-`"C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\bin\arm-none-eabi-gdb.exe" opentx.elf`
+>`"C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\bin\arm-none-eabi-gdb.exe" opentx.elf`
 
 - Now inside gdb:
 
-`target remote :3333`
-
-`monitor reset`
-
-`break perMain`
-
-`cont`
+>`target remote :3333`  
+>`monitor reset`  
+>`break perMain`  
+>`cont`
 
  The program should stop in perMain
 
-`set unexpectedShutdown = 1`
-
-`cont`
+>`set unexpectedShutdown = 1`  
+>`cont`
 
 You should now see the asterisk in the notification bar
 
->`set unexpectedShutdown = 0`
-
->` cont`
+>`set unexpectedShutdown = 0`  
+>`cont`
 
 The asterisk should be removed now!
 
