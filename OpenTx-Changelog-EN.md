@@ -1,4 +1,5 @@
 ###2768 / Sep 20 2013###
+
 **all**
 - Name badly displayed after SD Model Restore
 
@@ -13,11 +14,14 @@
 - Model image not reloaded after Copy/Move/Delete/Restore
 
 ----
+
 ###2751 / Sep 01 2013###
 - Fixes in translations (FR, IT, PT)
 
 ----
+
 ###2746 / Aug 30 2013###
+
 **all**
 - Limits are now [and [0:125](-125:0]) instead of [and [-25:125](-125:25])
 - INPUTS instead of STICKS for BL activation
@@ -39,19 +43,22 @@
 - DJT removed and receiver number hidden from PXX settings when proto != D16
 
 ----
+
 ###2688 / Jul 28 2013###
+**stock**
 - Fix bug with imperial units
 
-### [**gruvin9x](**stock])
+**gruvin9x
 
 - Fix bug with imperial units
 - Fix small bug with SOMO 14D
 
-### [with SD card](**Boards)
+**Boards with SD card**
 
 - Telemetry logs now split by date
 
 ----
+
 ## 2667 / Jul 25 2013 (Taranis only)
 
 ### [Taranis](**!FrSky)
