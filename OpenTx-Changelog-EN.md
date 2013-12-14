@@ -8,12 +8,11 @@
 **stock**
 - Custom switches not working when comparing a timer with a value (stock only without telemetry mod)
 
-### [with SD card](**Boards)
-
+**Boards with SD card**
 - Fixes in logging function
 - Confirmation Popup before SD Format
 
-### [Taranis](**!FrSky)
+**FrSky Taranis**
 
 - Model image not reloaded after Copy/Move/Delete/Restore
 
