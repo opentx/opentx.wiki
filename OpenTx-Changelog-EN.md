@@ -1,4 +1,4 @@
-2768 / Sep 20 2013
+_2768 / Sep 20 2013_
 
 **All**
 
@@ -20,7 +20,7 @@ Model image not reloaded after Copy/Move/Delete/Restore
 
 ----
 
-2751 / Sep 01 2013
+_2751 / Sep 01 2013_
 
 **All**
 
@@ -28,7 +28,7 @@ Fixes in translations (FR, IT, PT)
 
 ----
 
-2746 / Aug 30 2013
+_2746 / Aug 30 2013_
 
 **All**
 
@@ -64,7 +64,7 @@ DJT removed and receiver number hidden from PXX settings when proto != D16
 
 ----
 
-2688 / Jul 28 2013
+_2688 / Jul 28 2013_
 
 **Stock**
 
@@ -82,7 +82,7 @@ Telemetry logs now split by date
 
 ----
 
-2667 / Jul 25 2013 (Taranis only)
+_2667 / Jul 25 2013 (Taranis only)_
 
 **FrSky Taranis**
 
@@ -94,7 +94,7 @@ Copy/paste/delete of custom switches and custom functions
 
 ----
 
-2647 / Jul 21 2013
+_2647 / Jul 21 2013_
 
 **All**
 
@@ -122,7 +122,7 @@ Sliders' center points now included in calibration
 
 ----
 
-2604 / Jul 13 2013 (Taranis only)
+_2604 / Jul 13 2013 (Taranis only)_
 
 **FrSky Taranis**
 
@@ -130,7 +130,7 @@ Contrast adjustment added
 
 ----
 
-2590 / Jul 8 2013 (Taranis only)
+_2590 / Jul 8 2013 (Taranis only)_
 
 **FrSky Taranis**
 
@@ -138,7 +138,7 @@ First official release version!
 
 ----
 
-2491 / Jun 24 2013
+_2491 / Jun 24 2013_
 
 **All**
 
@@ -164,7 +164,7 @@ Audio mixer: several sounds can now be played simulataneously, and beeps won't i
 
 ----
 
-2413 / May 22 2013
+_2413 / May 22 2013_
 
 **All**
 
@@ -188,7 +188,7 @@ More settings for the 2nd PPM port
 
 ----
 
-2215 / Apr 05 2013
+_2215 / Apr 05 2013_
 
 **All**
 
@@ -222,7 +222,7 @@ Too many things to list them all!
 
 ----
 
-2129 / Mar 21 2013
+_2129 / Mar 21 2013_
 
 **All**
 
@@ -312,7 +312,7 @@ Rotary encoder steps setting
 
 ----
 
-1947 / Feb 10 2013
+_1947 / Feb 10 2013_
 
 **All**
 
@@ -342,7 +342,7 @@ Support of s16le wav files
 
 ----
 
-1692 / Nov 28 2012
+_1692 / Nov 28 2012_
 
 **Stock**
 
@@ -356,7 +356,7 @@ Fixed bug preventing selection of sound files in the custom functions
 
 ----
 
-1670 / Nov 22 2012
+_1670 / Nov 22 2012_
 
 **Stock**
 
@@ -380,7 +380,7 @@ Rotary encoder navigation improved
 
 ----
 
-1641 / Nov 18 2012
+_1641 / Nov 18 2012_
 
 **All**
 
@@ -396,7 +396,7 @@ Bugfixes
 
 ----
 
-1563 / Nov 9 2012
+_1563 / Nov 9 2012_
 
 **All**
 
@@ -442,7 +442,7 @@ Lists within Function Switches / Model archive - restore are now sorted alphabet
 
 ----
 
-1439 / Sep 29 2012
+_1439 / Sep 29 2012_
 
 **All**
 
@@ -488,7 +488,7 @@ Remanent Timers
 
 ----
 
-1361 / Sep 04 2012
+_1361 / Sep 04 2012_
 
 **All**
 
@@ -516,7 +516,7 @@ Consumption alarm (port from ersky9x)
 
 ----
 
-1335 / Aug 30 2012
+_1335 / Aug 30 2012_
 
 **All**
 
@@ -598,7 +598,7 @@ SD card fixes
 
 ----
 
-1195 / Aug 1 2012
+_1195 / Aug 1 2012_
 
 **All**
 
