@@ -1,10 +1,10 @@
 2768 / Sep 20 2013
 
-** All **
+**All**
 
 Name badly displayed after SD Model Restore
 
-** Stock **
+**Stock**
 
 Custom switches not working when comparing a timer with a value (stock only without telemetry mod)
 
