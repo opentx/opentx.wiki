@@ -1,4 +1,4 @@
-![FlySky9x](wiki/media/9x_header.png)
+![FlySky9x](media/9x_header.png)
 Translation from the French manual written by Franck Aguerre, and based on openTx r1568 / Nov. 2012
 
 <wiki:toc max_depth="4" />
