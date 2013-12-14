@@ -18,14 +18,14 @@
 - Solder the 100 Ohm resistor on the empty R2 slot of the discovery board (next to the SWD connector)
 - Solder the mini JST plug on the Taranis board here:
 - Prepare your cable according to this schema:
-- JTMS -> SWDIO
-- JTCK -> SWCLK
-- GND  -> GND
-- VCC  -> VDD
+-- JTMS -> SWDIO
+-- JTCK -> SWCLK
+-- GND  -> GND
+-- VCC  -> VDD
    
-https://opentx.googlecode.com/svn/wiki/images_debugger/taranis_swd.jpg
+[[media/taranis_swd.jpg]]
 
-https://opentx.googlecode.com/svn/wiki/images_debugger/discovery.jpg
+[[media/discovery.jpg]]
 
 ### Installation
 
