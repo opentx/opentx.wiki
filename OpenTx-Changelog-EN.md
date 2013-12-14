@@ -2,10 +2,10 @@
 
 ## 2768 / Sep 20 2013
 
-**Name badly displayed after SD Model Restore**
+**all**
+- Name badly displayed after SD Model Restore
 
-### [**stock](**all])
-
+**stock**
 - Custom switches not working when comparing a timer with a value (stock only without telemetry mod)
 
 ### [with SD card](**Boards)
