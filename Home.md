@@ -8,7 +8,7 @@ ATmega64 8-bit 16MHz<br>
 5 flight modes<br>
 A lot of mods supported (audio, voice, telemetry, rotary encoder navigation, ...)<br>
 </td></tr></table>
-![Gruvin Header](wiki/media/head_gruvin9x.png)
+[[media/head_gruvin9x.png]]
 <table><tr><td>
 <img src="wiki/media/img_gruvin.png" alt="Gruvin9x Board">
 </td><td>
@@ -19,7 +19,7 @@ ATmega2560 8-bit 16MHz<br>
 Telemetry<br>
 SD data logger<br>
 </td></tr></table>
-![Sky9x Header](wiki/media/head_sky9x.png)
+[[media/head_sky9x.png]]
 <table><tr><td>
 <img src="wiki/media/img_sky.png" alt="Sky9x Board">
 </td><td>
@@ -31,7 +31,7 @@ Telemetry<br>
 Advanced audio functions (voice files from SD, vario, etc...)<br>
 SD data logger<br>
 </td></tr></table>
-![9xr Header](wiki/media/head_9xr.png)
+[[media/head_9xr.png]]
 <table><tr><td>
 <img src="wiki/media/img_9xr.png" alt="9xr">
 </td><td>
@@ -39,7 +39,7 @@ ATmega128 8-bit 16MHz<br>
 30 models<br>
 5 flight modes<br>
 </td></tr></table>
-![Taranis Header](wiki/media/head_taranis.png)
+[[media/head_taranis.png]]
 <table><tr><td>
 <img src="wiki/media/img_taranis.jpg" alt="Taranis">
 </td><td>

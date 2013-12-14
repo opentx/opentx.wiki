@@ -1,1 +1,3 @@
-![companion logo](media/logo_c9.png) ![openTX logo](media/logo_opentx.png)
+[[media/logo_c9.png]]
+# Improving your Tx #
+[[media/logo_opentx.png]]
