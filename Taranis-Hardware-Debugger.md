@@ -64,7 +64,7 @@ VCC  -> VDD
 
 `cont`
 
-You should now see the asterisk in the notification bar
+>You should now see the asterisk in the notification bar
 
 `set unexpectedShutdown = 0`
 
