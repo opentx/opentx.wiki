@@ -1,6 +1,4 @@
-<wiki:toc max_depth="2" />
-
-## 2768 / Sep 20 2013
+###2768 / Sep 20 2013###
 
 **all**
 - Name badly displayed after SD Model Restore
