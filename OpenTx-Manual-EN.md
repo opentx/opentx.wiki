@@ -1,21 +1,14 @@
-# openTx English manual (Draft, to be translated from French)
-
-# openTx - User's manual
-
 https://opentx.googlecode.com/svn/wiki/images_openTx_manual_EN/9x_header.png
 
 Translation from the French manual written by Franck Aguerre, and based on openTx r1568 / Nov. 2012
 
-
 <wiki:toc max_depth="4" />
-
 
 ## WARNING
 
 THIS SOFTWARE IS PROVIDED AS-IS IN THE HOPE THAT IT WILL BE USEFUL, BUT WITHOUT ANY WARRANTY; WITHOUT EVEN THE IMPLIED WARRANTY OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE. SEE THE GNU GENERAL PUBLIC LICENSE FOR MORE DETAILS. IN NO EVENT WILL THE AUTHORS AND/OR CONTRIBUTORS BE HELD LIABLE FOR ANY DAMAGES ARISING FROM THE USE OF THIS SOFTWARE. 
 
 ## Introduction
-
 The IMAX/FLYSKY/TURNIGY/EURGLE 9x is a Chinese-made microcontroller-based R/C transmitter. It uses a standard 128*64 pixel LCD display, has 2 gimbals, 3 pots, 5 2-position switches, one 3-position switch, a momentary switch and 4 digital trims. 
 
 Besides its low price, it has the advantage of using a very simple electronic design that can be easily understood and tweaked. The radio's "brain", an Atmel ATmega64A microcontroller, can be easily reprogrammed through the use of a cheap (~$5) programmer. As the stock firmware running the radio is far from stellar, it didn't take long until someone started writing a brand new firmware from sratch.
