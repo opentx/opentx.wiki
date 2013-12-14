@@ -1,20 +1,15 @@
-https://opentx.googlecode.com/svn/wiki/images_openTx_manual_FR/9x_header.png
-
+![FlySky9x](media/9x_header.png)
 Manuel écrit par Franck Aguerre sur la base d'openTx r1568 / Nov. 2012
 
 ## Table des matières
-
 <wiki:toc max_depth="4" />
 
-
 ## Avertissement
-
 CE LOGICIEL EST FOURNI « TEL QUEL » SANS GARANTIE D'AUCUNE SORTE, EXPLICITE OU IMPLICITE, Y COMPRIS ET SANS LIMITATION, LES GARANTIES DE VALEUR MARCHANDE OU D'ADAPTATION À UN USAGE PARTICULIER. VOUS PORTEZ LA TOTALITÉ DU RISQUE DE QUALITÉ ET DE PERFORMANCE DU PROGRAMME. VOUS PRENEZ À VOTRE CHARGE LE COÛT DE TOUTE INTERVENTION, RÉPARATION OU CORRECTION AU CAS OÙ LE PROGRAMME S'AVÉRERAIT DÉFECTUEUX.
 
 [Retour à la table des matières](http://code.google.com/p/opentx/wiki/OpenTx_Manual_FR#Table_des_mati%C3%A8res)
 
 ## Introduction
-
 La radio IMAX/FLYSKY/TURNIGY/EURGLE 9x est un ensemble d'origine chinoise à micro-contrôleur. L'émetteur comporte un écran LCD de 128*64 pixels, 2 manches 2 axes, 3 potentiomètres, 5 interrupteurs 2 positions, un interrupteur 3 positions, un interrupteur momentané et 4 trims digitaux.
 
 Hormis une qualité de réalisation plus qu'honorable et un tarif particulièrement abordable, moins d'une centaine d'euros, sa particularité est d'utiliser une architecture électronique suffisamment simple pour permettre sa rétro-conception. De plus, le micro-contrôleur utilisé (Atmega64A) est flashable (re-programmable), ce qui rend possible le remplacement du logiciel (le firmware, ou FW) d'origine, peu réussi. Il ne restait plus qu'à attendre qu'une personne ayant les compétences nécessaires fasse ce constat pour que naisse le premier firmware alternatif pour 9x.
@@ -39,7 +34,6 @@ Il existe aussi deux cartes mères d'upgrade, adaptables sur la 9x ou sur un ém
 Outre des capacités mémoire et une puissance de calcul nettement plus élevées que celles de la carte mère d'origine, ces cartes mère offrent de nouvelles possibilités : gestion de carte SD, encodeurs rotatifs, enregistrement des chronos à l'extinction, etc. Ces 2 cartes sont également supportées par openTx, avec des fonctionnalités supplémentaires.
 
 ### Le principe Open Source
-
 openTx et companion9x sont des projets Open Source sous licence GNU v2. Malgré la somme de travail qu'ils représentent, ils sont donc libres de téléchargement, consultation, redistribution, modification (aux risques et périls de l'utilisateur...) et d'utilisation, sous réserve de respecter les termes de la licence GNU v2 notamment en cas de réutilisation du code.
 
 Il est possible de contribuer au développement de ces projets en remontant des bugs ou des propositions de nouvelles fonctionnalités sur la page ad-hoc du projet, en ouvrant un « issue » :
@@ -55,14 +49,12 @@ Un forum dédié permet aussi d'échanger sur le sujet :
 http://9xforums.com/forum/viewforum.php?f=45
 
 ### Modifier la 9x pour openTx
-
 Un document décrivant les différentes étapes de modification de la 9x est proposé dans la rubrique téléchargement d'openTx :
 http://code.google.com/p/opentx/downloads/list
 
 Celui-ci n'est valable que pour la carte mère d'origine, les cartes d'upgrade ayant déjà leur propre interfaces de reprogrammation.
 
 ### Choisir sa "version" d'openTx
-
 Une fois sa radio modifiée et prête à recevoir un nouveau firmware, il est temps de se procurer une copie d'openTx. 
 Pour ce faire, télécharger [companion9x](http://code.google.com/p/companion9x/), le logiciel multiplateformes Windows / Mac / Linux qui complémente openTx. Après l'installation, ouvrir la boîte de dialogue des préférences. On y trouvera une liste déroulante contenant les différents firmwares supportés (companion9x permet également la gestion des autres firmwares alternatifs courants pour la 9x), et lorsque le firmware sélectionné est openTx, une liste de cases à cocher pour différentes options. 
 
@@ -121,7 +113,6 @@ Choisir également la langue, cliquer sur OK pour sauvegarder les changements, r
 Le firmware peut ensuite être flashé en utilisant Flasher->Ecrire la mémoire flash, et en sélectionnant le fichier téléchargé. Une fois le flashage effectué avec succès, la radio affichera une alerte d'EEPROM invalide qui est normale (l'installation est "fraîche", aucun réglage en mémoire) et qui peut être quittancée. La mémoire sera formattée, et la radio prête à l'emploi. 
 
 ### Vue de l'émetteur et nomenclature
-
 https://opentx.googlecode.com/svn/wiki/images_openTx_manual_FR/openTx_identification_organes_CMD_9x.jpg
 
 <table>
@@ -136,13 +127,11 @@ Pour tous les interrupteurs, la position « 0 » (inactif, par opposition à a
 Une désignation d'interrupteur finissant par « m » (ex : TRNm) indique un interrupteur momentané (à « bascule »), associé à l'interrupteur physique du même nom : quand ce dernier est actionné, le premier s'active pendant un court instant.
 
 ### Interface de dialogue utilisateur
-
 Elle est assurée par un clavier à six boutons situés de part et d'autre de l'écran : un bouton « menu », un bouton « exit » et quatre flèches de navigation. Ces boutons seront identifiés dans ce manuel en gras et entre crochets, par exemple : **[Certaines fonctions demandent d'appuyer sur le bouton pendant plus d'une seconde, c'est à dire un appui long qui sera noté ainsi : *[**MENU LONG](**MENU]*.)**.
 
 Concernant les flèches de navigation, il faut faire abstraction des indications gravées sur le clavier, notamment les « + » et  « - » positionnés à l'inverse de ce qui serait logique. Pour les plus bricoleurs, il est possible d'intervertir ces boutons. Pour éviter toute confusion, ces boutons seront identifiés dans cette notice en tant que **[(gauche) et *[**RIGHT](**LEFT]*)** (droite).
 
 ### Navigation
-
 D'une manière générale :
 - **[/ *[**DOWN](**UP]*)** / **[/ *[**RIGHT](**LEFT]*)** déplacent le curseur haut / bas / gauche / droite.
 - Le bouton **[est utilisé pour sélectionner, éditer, changer un état.
@@ -160,7 +149,6 @@ Depuis un écran, **[LONG](**EXIT)** ramène directement à l'écran principal.
 Une fois dans un menu, tant que le curseur est situé dans le coin supérieur droit de l'écran, les différents écrans sont parcourus en utilisant **[/ *[**RIGHT](**LEFT]*)**.
 
 ### Edition / Sauvegarde
-
 De manière générale, il n'y a pas de fonction « annuler », toute modification est instantanément enregistrée sur l'EEPROM du micro-contrôleur. Un petit délai (une ou deux secondes) est cependant conseillé avant d'éteindre la radiocommande après une modification pour garantir sa sauvegarde à coup sûr.
 
 La modification d'une valeur se fait en deux temps : **[pour l'éditer en la mettant en surbrillance, puis *[**RIGHT](**MENU]*)** / **[pour la modifier.
@@ -189,7 +177,6 @@ https://opentx.googlecode.com/svn/wiki/images_openTx_manual_FR/openTx_synoptique
 - L'écran GABARITS n'apparaîtra que si l'option **TEMPLATES** est activée.
 
 ### Comment ça marche
-
 Tout d'abord, voici un premier aperçu du fonctionnement d'openTx au travers du diagramme de cheminement des ordres depuis les organes de commande et de commutation jusqu'aux servos.
 
 https://opentx.googlecode.com/svn/wiki/images_openTx_manual_FR/openTx_cheminement_ordres.png
