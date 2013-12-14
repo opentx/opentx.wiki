@@ -1,8 +1,3 @@
-# Manuel d'openTx en français
-
-
-# openTx - Manuel d'utilisation
-
 https://opentx.googlecode.com/svn/wiki/images_openTx_manual_FR/9x_header.png
 
 Manuel écrit par Franck Aguerre sur la base d'openTx r1568 / Nov. 2012
