@@ -11,9 +11,11 @@
 
 **FrSky Taranis**
 - Model image not reloaded after Copy/Move/Delete/Restore
+
 ----
 ###2751 / Sep 01 2013###
 - Fixes in translations (FR, IT, PT)
+
 ----
 ###2746 / Aug 30 2013###
 **all**
@@ -35,6 +37,7 @@
 - Vario and Altitude bug fixes
 - PPM_UNIT=PREC0 / US taken into account in channels view
 - DJT removed and receiver number hidden from PXX settings when proto != D16
+
 ----
 ###2688 / Jul 28 2013###
 - Fix bug with imperial units
@@ -49,7 +52,6 @@
 - Telemetry logs now split by date
 
 ----
-
 ## 2667 / Jul 25 2013 (Taranis only)
 
 ### [Taranis](**!FrSky)
