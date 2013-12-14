@@ -1,4 +1,4 @@
-![FlySky9x](media/9x_header.png)
+[[media/9x_header.png]]
 Manuel écrit par Franck Aguerre sur la base d'openTx r1568 / Nov. 2012
 
 ## Table des matières
