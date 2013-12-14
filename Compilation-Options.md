@@ -50,4 +50,4 @@ TX_CADDY | NO | YES | For auto-switching between DSM2/X <br>and Fr-Sky transmitt
 UNITS | METRIC | IMPERIAL | Metric or Imperial units 
 VARIO | YES | NO | Enable variable tone telemetry vario (when EXT=FRSKY)
 VOICE | NO | YES | Play Voice files (needs voice TX modification)
-WS_HOW_HIGH | YES | NO | Winged Shadow How High supported (when EXT=FRSKY) 
+WS_HOW_HIGH | YES | NO | Winged Shadow How High supported (when EXT=FRSKY)
