@@ -50,20 +50,19 @@ VCC  -> VDD
 
 - Now inside gdb:
 `target remote :3333`
-   monitor reset
-   break perMain
-   cont
-   }}}
+`monitor reset`
+`break perMain`
+`cont`
+
  The program should stop in perMain
- {{{
- set unexpectedShutdown = 1
- cont
- }}}
+`set unexpectedShutdown = 1`
+`cont`
+
  You should now see the asterisk in the notification bar
- {{{
- set unexpectedShutdown = 0
- cont
- }}}
- The asterisk should be removed now!
+
+`set unexpectedShutdown = 0`
+` cont`
+
+The asterisk should be removed now!
 
 Enjoy!
