@@ -1,5 +1,3 @@
-# openTx Czech Manual (Empty, to be filled)
-
 # Výstraha
 
 TENTO TEXT I POPISOVANÝ SOFTWARE JSOU POSKYTOVÁNY "TAK, JAK

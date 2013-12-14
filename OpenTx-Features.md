@@ -1,8 +1,3 @@
-# List of openTx Features.
-
-# Features in openTx:
-
-----
 **`**` * - New in last firmware
 
 - Calculation **speed optimizations**

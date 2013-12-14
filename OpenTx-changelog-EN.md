@@ -1,11 +1,3 @@
-# openTx English changelog
-
-<wiki:comment>
-
-</wiki:comment>
-  
-# openTx version history
-
 <wiki:toc max_depth="2" />
 
 ## 2768 / Sep 20 2013

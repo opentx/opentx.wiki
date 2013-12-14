@@ -1,11 +1,3 @@
-# Historique des changements d'OpenTx en français
-
-<wiki:comment>
-
-</wiki:comment>
-
-# Historique des versions d'openTx
-
 <wiki:toc max_depth="2" />
 
 ## 2768 / 20 Sep 2013
