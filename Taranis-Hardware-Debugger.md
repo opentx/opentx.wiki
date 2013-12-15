@@ -15,17 +15,13 @@
 
 ### Preparation
 
-- Solder the 100 Ohm resistor on the empty R2 slot of the discovery board (next to the SWD connector)
-- Solder the mini JST plug on the Taranis board here:
-- Prepare your cable according to this schema:
-
-JTMS -> SWDIO
-
-JTCK -> SWCLK
-
-GND  -> GND
-
-VCC  -> VDD
++ Solder the 100 Ohm resistor on the empty R2 slot of the discovery board (next to the SWD connector)
++ Solder the mini JST plug on the Taranis board here:
++ Prepare your cable according to this schema:
+  - JTMS -> SWDIO  
+  - JTCK -> SWCLK
+  - GND  -> GND
+  - VCC  -> VDD
    
 [[media/taranis_swd.jpg]]
 
@@ -42,19 +38,17 @@ VCC  -> VDD
 - Connect everything
 - Start a cmd window and launch OpenOCD with this script:
 
-```css
+```
 openocd-stlinkv2.bat
 ```
 
 - Start another cmd window, go inside the openTX src directory and launch gdb this way:
 
-```css
-"C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\bin\arm-none-eabi-gdb.exe" opentx.elf
-```
+`"C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\bin\arm-none-eabi-gdb.exe" opentx.elf`
 
 - Now inside gdb:
 
-```css
+```
 target remote :3333  
 monitor reset  
 break perMain  
@@ -63,14 +57,14 @@ cont
 
  The program should stop in perMain
 
-```css
+```
 set unexpectedShutdown = 1  
 cont
 ```
 
 You should now see the asterisk in the notification bar
 
-```css
+```
 set unexpectedShutdown = 0  
 cont
 ```
