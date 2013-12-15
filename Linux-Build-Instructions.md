@@ -32,13 +32,12 @@ Look for and download a file called something like **gcc-arm-none-eabi-4_7-2013q
 
 Now change to the download directory. Then unpack the file and move it to the proper location. The last thing to do is to add it to the environment variable. Here are the commands that are needed:
 
-``tar xjvf gcc-arm-none-eabi-4_7-2013q3-20130916-linux.tar.bz2``
-
-``sudo mv gcc-arm-none-eabi-4_7-2013q3 /opt/ARM``
-
-``echo "PATH=$PATH:/opt/ARM/bin" >> /home/"$(whoami)"/.bashrc``
-
-``source /home/"$(whoami)"/.bashrc``
+```css
+tar xjvf gcc-arm-none-eabi-4_7-2013q3-20130916-linux.tar.bz2  
+sudo mv gcc-arm-none-eabi-4_7-2013q3 /opt/ARM  
+echo "PATH=$PATH:/opt/ARM/bin" >> /home/"$(whoami)"/.bashrc  
+source /home/"$(whoami)"/.bashrc
+```
 
 Check that the path works by checking the version of the installed software
 
