@@ -3,9 +3,7 @@ The following instructions describe how to set up the build environment, retriev
 
 A number of tools and libraries have to be installed. Install them by executing the following command line:
 
-```
-sudo apt-get install gcc gcc-avr avr-libc build-essential libfox-1.6-dev
-```
+`sudo apt-get install gcc gcc-avr avr-libc build-essential libfox-1.6-dev`
 
 This is all you need to install to build transmitter simulators and binaries for the 9x and 9xr radios.
 You can also build a simulators for the ARM equiped radios, like the Taranis, but you will need some additional components to build the binaries (more on that later).
