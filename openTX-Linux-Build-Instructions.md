@@ -23,7 +23,7 @@ Command|Note
 ``make simu PCB=TARANIS`` | This results in an executable Taranis simulator that can be started on the PC. To start it enter ``./simu``
 ``make clean`` | Remove compiled files and directories. Good to use when you have messed something up and want a clean start
 
-Play around with the different build options. You find them listed in the [[Compilation Options]] page.
+Play around with the different build options. You find them listed in the [[openTX Compilation Options]] page.
 
 ## Build OpenTX binaries for Taranis
 Taranis has another processor than the 9x. To compile Taranis binaries you need to install both the 9x tool chain from above  and and an ARM tool chain. You do not need the ARM tool chain if you do not intend to build Taranis binaries. The ARM libraries are not available in the normal repository. The easiest way to install them is to fetch them directly from this location: https://launchpad.net/gcc-arm-embedded.
