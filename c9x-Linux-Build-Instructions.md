@@ -19,7 +19,7 @@ On Fedora the following command retrieves all the needed packages
 ``
 sudo yum install qt qt-devel cmake patch xsd svn gcc-c++ sdl-devel phonon phonon-devel
 ``
-##Prepare the source code
+##Set up the source code tree structure
 The source code is hosted on GitHub. Fetch a copy of the latest stable version in a zip file frome [here](https://github.com/opentx/opentx/archive/master.zip).<br>
 You can naturally set up git and fetch branches that are under development, but that is outside of the scope of this tutorial.<br>
   
@@ -30,9 +30,9 @@ Create a build folder here:
 mkdir lbuild
 ``
 
-This folder is where you will build c9x, to avoid mixing temporary build files with the source code.
+This folder is where you should build c9x. Building here avoids mixing temporary build files with the source code.
 
-##Prepare and build
+##Build c9x
 In order to be able to build c9x a Makefile has to be created  
 ``
 cd lbuild  
@@ -49,12 +49,12 @@ You start companion9x like this:
 ./companion9x
 ``
 ##Enable non-root use of USBASP programmer
-If you intend to use an USBASP device to communicate to Atmel equiped radios (the 9x and 9XR), you have to enable AVRDUDE to run without root priviliges.
+If you intend to use an USBASP device to communicate to Atmel equiped radios (the 9x and 9XR), you have to enable AVRDUDE to run without root priviliges.  
 If you do not do this you will always have to run c9x with root priviliges, which is not a good practice.    
-Plug in the programmer and run
+Plug in the programmer and run  
 ``  
 lsusb | grep libusb
-``
+``  
 You should get a line like this:
 ``
 Bus 003 Device 002: ID 16c0:05dc VOTI shared ID for use with libusb
@@ -70,19 +70,20 @@ sudo restart udev
 ``  
 ##Joystick support
 Companion9x does support joystick for firmware simulator control.  
-Latest version of SDL use by default a device that cannot be calibrated properly by the OS.
-To avoid problems use the following command before launching companion9x
+The latest version of SDL by default uses a device that cannot be calibrated properly by the OS.  
+To avoid problems use the following command before launching companion9x:
 ``
 export SDL_JOYSTICK_DEVICE=/dev/input/js0 (where js0 is your joystick / RC Sim adapter)
 ``  
+
 or write
 ``
 SDL_JOYSTICK_DEVICE=/dev/input/js0
 ``  
 in /etc/environment  
 
-In companion9x you will have two joysticks, choose the first one.  
-If you experience calibration problems have a look to the jscal utility.  
+In companion9x you will have two joysticks. Choose the first one.  
+If you experience calibration problems, have a look to the jscal utility.  
 
 calibrating:  
 ``
