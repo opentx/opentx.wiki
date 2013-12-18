@@ -1,23 +1,9 @@
 [[Home]]
 
-[[OpenTx Features]]
+[[openTX Changelog]]
 
-[[OpenTx Changelog EN]]
+[[openTX Linux Build Instructions]]
 
-[[OpenTx Changelog FR]]
+[[openTX Compilation Options]]
 
-[[Linux Build Instructions]]
-
-[[Compilation Options]]
-
-[[OpenTX Manual CZ]]
-
-[[OpenTx Manual EN]]
-
-[[OpenTx Manual FR]]
-
-[[OpenTx Manual for Taranis EN]]
-
-[[OpenTx Manual for Taranis PL]]
-
-[[Taranis Hardware Debugger]]
+[[Taranis Hardware Debugging]]
