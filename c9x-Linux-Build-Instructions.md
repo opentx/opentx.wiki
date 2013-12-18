@@ -35,15 +35,17 @@ This folder is where you should build c9x. Building here avoids mixing temporary
 ##Build c9x
 In order to be able to build c9x a Makefile has to be created  
 ``
-cd lbuild  
+cd lbuild
+
 cmake ../src
 ``  
-We are now ready to compile c9x
+We are now ready to compile c9x  
 ``  
 make clean
+
 make
-``
-When the build process completes (with no show-stopping errors!) you will have named `companion9x`.
+``  
+When the build process completes (with no show-stopping errors!) you will have a binary file named `companion9x`.  
 You start companion9x like this:
 ``  
 ./companion9x
