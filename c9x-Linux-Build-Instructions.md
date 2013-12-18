@@ -1,24 +1,52 @@
-## Prerequisites
+## Install Build Toolchain
 You need to retrieve the following products ...
  * g++
- * [QT v4.7.4)](http://qt.nokia.com/)
- * [cmake](http://www.cmake.org cmake)
+ * [QT v4.7.4](http://qt.nokia.com/)
+ * [cmake](http://www.cmake.org)
  * [Apache Xerces-C++ v2.8.0](http://xerces.apache.org/)
  * [xsdcxx](http://www.codesynthesis.com/projects/xsd)
  * [SDL v1.2](http://www.libsdl.org/)
  * [Phonon](http://phonon.kde.org/)
 
-##Retrive on Ubuntu 11.04, 11.10, 12.04
+###Retrive packages on Ubuntu 11.04, 11.10, 12.04
+All packages are retrieved by this command
 ``
-sudo apt-get install subversion gcc-avr avr-libc avrdude build-essential ruby libqtcore4 libqt4-dev qt4-qmake g++ cmake libxerces-c-dev xsdcxx libsdl1.2-dev libusb-1.0-0 libphonon-dev phonon
+sudo apt-get install subversion gcc-avr avr-libc avrdude build-essential ruby libqtcore4  
+libqt4-dev qt4-qmake g++ cmake libxerces-c-dev xsdcxx libsdl1.2-dev libusb-1.0-0 libphonon-dev phonon
 ``
-
-##Retrieve on Fedora
+###Retrieve packages on Fedora
+On Fedora the following command retrieves all the needed packages
 ``
 sudo yum install qt qt-devel cmake patch xsd svn gcc-c++ sdl-devel phonon phonon-devel
 ``
-##Enable use of USBASP device
-You need enable AVRDUDE to run without "sudo".  
+##Prepare the source code
+The source code is hosted on GitHub. Fetch a copy of the latest stable version in a zip file frome [here](https://github.com/opentx/opentx/archive/master.zip).<br>
+You can naturally set up git and fetch branches that are under development, but that is outside of the scope of this tutorial.  
+Unzip the code package at a location of your liking. Enter the opentx/companion folder. Create a build folder here:  
+``
+mkdir lbuild
+``
+This folder is where you will build c9x, to avoid mixing temporary build files with the source code.
+
+##Prepare and build
+In order to be able to build c9x a Makefile has to be created
+``
+cd lbuild  
+cmake ../src
+``
+We are now ready to compile c9x
+``
+make clean
+make
+``
+When the build process completes (with no show-stopping errors!) you will have named `companion9x`.
+You start companion9x like this:
+``
+./companion9x
+``
+##Enable non-root use of USBASP programmer
+If you intend to use an USBASP device to communicate to Atmel equiped radios (the 9x and 9XR), you have to enable AVRDUDE to run without root priviliges.
+If you do not do this you will always have to run c9x with root priviliges, which is not a good practice.    
 Plug in the programmer and run
 ``
 lsusb | grep libusb
@@ -32,38 +60,10 @@ In next command replace XXXX and YYYY with the numbers.
 ``
 sudo echo 'SUBSYSTEM=="usb", ATTR{idVendor}=="XXXX", ATTR{idProduct}=="YYYY", GROUP="adm", MODE="0666"' > /etc/udev/rules.d/10-usbasp.rules
 ``
-Then execute  
+then execute  
 `` 
 sudo restart udev
 ``
-##Building companion9x
-We're ready to grab the source files and build companion9x itself.  
-##Check out the c9x source
-See the [http://code.google.com/p/companion9x/source/checkout project's Source page], as provided by Googlecode.  
-``
-svn checkout http://companion9x.googlecode.com/svn/trunk companion9x
-``
-##Prepare a directory for building
-``
-cd companion9x
-
-mkdir lbuild
-``
-##Prepare a Makefile using CMake
-``
-cd lbuild  
-cmake ../src
-``
-Finally, we're ready to compile ...
-``
-make clean && make
-``
-When the build process completes (with no show-stopping errors!) you will end up with a binary named `companion9x`.
-You should now be able to run companion9x from your terminal, like so ...
-``
-./companion9x
-``
-
 ##Joystick support
 Companion9x does support joystick for firmware simulator control.  
 Latest version of SDL use by default a device that cannot be calibrated properly by the OS.
@@ -75,11 +75,10 @@ or write
 ``
 SDL_JOYSTICK_DEVICE=/dev/input/js0
 ``
-in /etc/environment
+in /etc/environment  
 
-In companion9x you will have two joysticks, choose the first one.
+In companion9x you will have two joysticks, choose the first one.  
 If you experience calibration problems have a look to the jscal utility.
-
 
 calibrating:
 ``
