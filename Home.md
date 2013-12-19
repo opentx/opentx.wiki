@@ -1,3 +1,3 @@
-This is the wiki home of the openTX project.  
-Producer of openTX [[media/logo_opentx.png]]  
-Producer of companion9x [[media/logo_c9.png]]  
+This is the development wiki of the openTX project  
+Producer of openTX and companion9x  
+[[media/logo_opentx.png]]  [[media/logo_c9.png]]
