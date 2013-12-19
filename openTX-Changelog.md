@@ -1,3 +1,15 @@
+##Version 2834 / 2013-10-29
+**All**
+
+* Mixer bug when a MULTIPLY mix used with a slow
+* I GVAR popup removed
+* Sticky virtual switches are reset when ResetFlight function is called 
+
+**Arm Boards**
+
+* Altitude played without decimal when &gt;= 10m
+* Check to avoid too long paths when playing SD files
+ 		
 ##Version 2768 / Sep 20 2013
 
 **All**
