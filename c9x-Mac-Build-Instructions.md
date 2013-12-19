@@ -1,8 +1,8 @@
-Brief notes only until I figure out how it all works -- gruvin.
+_Brief notes only until I figure out how it all works -- gruvin._
 
 I'm building on OS X 10.7 (Lion). That means my OS is 'too new' for most binary installers of most development libraries -- including Qt4.7.4, who's binary distro only supports up to OS X 10.6, still. *yawn* So it's good old 'compile your own' Unix methods being employed here.
 
-*The biggest challenge* we seem to have right now is getting Qt et al to bundle their shared libraries into a final project that doesn't just crash out when launched. This may be an OS X Lion issue only -- I have no way to test, yet.
+**The biggest challenge** we seem to have right now is getting Qt et al to bundle their shared libraries into a final project that doesn't just crash out when launched. This may be an OS X Lion issue only -- I have no way to test, yet.
 
 That said, companion9x will run happily on OS X Lion, if the following procedure is followed in full. Allow up to three hours for the first time you go through this though -- because Qt takes a long, long time to compile.
 
@@ -12,23 +12,23 @@ You will need ...
  * [http://developer.apple.com/xcode/index.php Xcode 4] (Apple Developer Tools)
  * [http://qt.nokia.com/ Qt] (v4.7.4)
  * [http://xerces.apache.org/ Apache Xerces-C++] (v2.8.0)
- * [http://www.cmake.org cmake]
+ * [cmake](http://www.cmake.org)
 
 ###Installing Xcode
 
-If you're doing any source compiling or code development on your Mac, then you already have Xcode. If not, you can get started by registering at the [http://developer.apple.com/devcenter/mac/index.action Apple Developer] site. Alternatively, you can also obtain Xcode 4 from the Apple App Store.
+If you're doing any source compiling or code development on your Mac, then you already have Xcode. If not, you can get started by registering at the [ Apple Developer Site](http://developer.apple.com/devcenter/mac/index.action). Alternatively, you can also obtain Xcode 4 from the Apple App Store.
 
 Xcode 4 is a rather large (4GB!) download. I believe it's free for OS X development, which is what we need here. If not mistaken, you only have to pay an annual membership fee to get the iOS development library. _Somebody check me on this? I'm a paid up member, so not sure._
  
 ###Installing Qt
 
-I used [http://www.macports.org/ MacPorts] ...
+I used [MacPorts](http://www.macports.org/) ...
 
 ```
 sudo port install qt4-mac
 ```
 
-*NOTE*: At this stage, we are not set up to be able to use Qt in frameworks mode. Despite Qt's [http://doc.trolltech.com/4.7/deployment-mac.html documentation to the contrary], MacPorts does NOT in fact build the Qt-frameworks version by default. So we're OK.
+*NOTE*: At this stage, we are not set up to be able to use Qt in frameworks mode. Despite Qt's [documentation to the contrary](http://doc.trolltech.com/4.7/deployment-mac.html), MacPorts does NOT in fact build the Qt-frameworks version by default. So we're OK.
 
 ###Installing Apache Xerces-C++
 
@@ -51,7 +51,7 @@ Finally, we're ready to grab the source files and build companion9x itself.
 
 ###Check out the c9x source
 
-See the [http://code.google.com/p/companion9x/source/checkout project's Source page], as provided by Googlecode.
+See the [project's Source page](http://code.google.com/p/companion9x/source/checkout), as provided by Googlecode.
 
 ###Prepare a Makefile using CMAKE
 
