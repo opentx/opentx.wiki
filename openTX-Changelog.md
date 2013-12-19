@@ -1,4 +1,4 @@
-_2768 / Sep 20 2013_
+##2768 / Sep 20 2013
 
 **All**
 
@@ -19,16 +19,14 @@ Confirmation Popup before SD Format
 Model image not reloaded after Copy/Move/Delete/Restore
 
 ----
-
-_2751 / Sep 01 2013_
+##Version 2751 / Sep 01 2013 
 
 **All**
 
 Fixes in translations (FR, IT, PT)
 
 ----
-
-_2746 / Aug 30 2013_
+##Version 2746 / Aug 30 2013 
 
 **All**
 
@@ -58,13 +56,12 @@ GVARS can now refer to the GVAR of another phase
 
 Vario and Altitude bug fixes
 
-PPM_UNIT=PREC0 / US taken into account in channels view
+PPM UNIT=PREC0 / US taken into account in channels view
 
 DJT removed and receiver number hidden from PXX settings when proto != D16
 
 ----
-
-_2688 / Jul 28 2013_
+##Version 2688 / Jul 28 2013 
 
 **Stock**
 
@@ -81,8 +78,7 @@ Fix small bug with SOMO 14D
 Telemetry logs now split by date
 
 ----
-
-_2667 / Jul 25 2013 (Taranis only)_
+##Version 2667 / Jul 25 2013 (Taranis only) 
 
 **FrSky Taranis**
 
@@ -93,8 +89,7 @@ SWR units removed (audio)
 Copy/paste/delete of custom switches and custom functions
 
 ----
-
-_2647 / Jul 21 2013_
+##Version 2647 / Jul 21 2013 
 
 **All**
 
@@ -121,24 +116,21 @@ Fix for a decoding bug in telemetry data
 Sliders' center points now included in calibration
 
 ----
-
-_2604 / Jul 13 2013 (Taranis only)_
+##Version 2604 / Jul 13 2013 (Taranis only) 
 
 **FrSky Taranis**
 
 Contrast adjustment added
 
 ----
-
-_2590 / Jul 8 2013 (Taranis only)_
+##Version 2590 / Jul 8 2013 (Taranis only) 
 
 **FrSky Taranis**
 
 First official release version!
 
 ----
-
-_2491 / Jun 24 2013_
+##Version 2491 / Jun 24 2013 
 
 **All**
 
@@ -163,8 +155,7 @@ Audio files renumbered (see here)
 Audio mixer: several sounds can now be played simulataneously, and beeps won't interrupt and clear voice alerts anymore. Note that sound files now need to have sampling rates of either 8, 16 or 32kHz and may need to be replaced.
 
 ----
-
-_2413 / May 22 2013_
+##Version 2413 / May 22 2013 
 
 **All**
 
@@ -187,8 +178,7 @@ Audio language can now be selected in the general settings! Note that the sound 
 More settings for the 2nd PPM port
 
 ----
-
-_2215 / Apr 05 2013_
+##Version 2215 / Apr 05 2013 
 
 **All**
 
@@ -221,8 +211,7 @@ SD Folders renamed. "9XSOUNDS" becomes "SOUNDS", don't forget to update your car
 Too many things to list them all!
 
 ----
-
-_2129 / Mar 21 2013_
+##Version 2129 / Mar 21 2013 
 
 **All**
 
@@ -234,7 +223,7 @@ New custom switch function Timer (pulled from er9x)
 
 Custom switches now have an extra AND switch
 
-Switches and Mix sources order have been reordered to allow one of the next supported options: EXTRA_3POS
+Switches and Mix sources order have been reordered to allow one of the next supported options: EXTRA 3POS
 
 Throttle trace precision increased (there were only 16levels)
 
@@ -311,8 +300,7 @@ Better frequency precision for AUDIO
 Rotary encoder steps setting
 
 ----
-
-_1947 / Feb 10 2013_
+##Version 1947 / Feb 10 2013 
 
 **All**
 
@@ -341,8 +329,7 @@ Larger current range for telemetry
 Support of s16le wav files
 
 ----
-
-_1692 / Nov 28 2012_
+##Version 1692 / Nov 28 2012 
 
 **Stock**
 
@@ -355,8 +342,7 @@ Fixed backlight / inactivity timeouts
 Fixed bug preventing selection of sound files in the custom functions
 
 ----
-
-_1670 / Nov 22 2012_
+##Version 1670 / Nov 22 2012 
 
 **Stock**
 
@@ -379,8 +365,7 @@ Fixed stack overflow during backup / restore of models
 Rotary encoder navigation improved
 
 ----
-
-_1641 / Nov 18 2012_
+##Version 1641 / Nov 18 2012 
 
 **All**
 
@@ -395,8 +380,7 @@ Flash savings
 Bugfixes
 
 ----
-
-_1563 / Nov 9 2012_
+##Version 1563 / Nov 9 2012 
 
 **All**
 
@@ -441,8 +425,7 @@ Coprocessor now supported
 Lists within Function Switches / Model archive - restore are now sorted alphabetically
 
 ----
-
-_1439 / Sep 29 2012_
+##Version 1439 / Sep 29 2012 
 
 **All**
 
@@ -487,8 +470,7 @@ When an alarm raises (consumption, temperature), it's displayed on the main scre
 Remanent Timers
 
 ----
-
-_1361 / Sep 04 2012_
+##Version 1361 / Sep 04 2012 
 
 **All**
 
@@ -515,8 +497,7 @@ Consumption alarm (port from ersky9x)
 32000+ files may be displayed in the SD file manager ... for those who have many models
 
 ----
-
-_1335 / Aug 30 2012_
+##Version 1335 / Aug 30 2012 
 
 **All**
 
@@ -597,8 +578,7 @@ Audio fixes
 SD card fixes
 
 ----
-
-_1195 / Aug 1 2012_
+##Version 1195 / Aug 1 2012 
 
 **All**
 
