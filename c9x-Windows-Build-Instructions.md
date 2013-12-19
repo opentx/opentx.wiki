@@ -1,19 +1,14 @@
-#summary Building companion9x on Windows via Visual Studio 10/2010
+Starting with version 0.20, companion9x is compiled for Windows by using Microsoft Visual C++ Express 2010  
+This is a walk though describing how to build companion9x on a Windows XP box, should work on Windows 7 to.  
 
-= Introduction =
-
-Starting with version 0.20, companion9x is compiled for Windows by using Microsoft Visual C++ Express 2010
-
-This is a walk though describing how to build companion9x on a Windows XP box, should work on Windows 7 to.
-
-All software was installed in paths with no spaces. I tried installing in paths with spaces but it created no end of problems. It is not needed for all packages but it is much safer this way.
+All software was installed in paths with no spaces. I tried installing in paths with spaces but it created no end of problems. It is not needed for all packages but it is much safer this way.  
 
 I also don't like software that installs in the C:\ root directory so I put everything in C:\Programs\
 
 The only exceptions to this where Visual Studio and Qt. These exceptions were made to remain the same as Bertrand and therefore stop problems with the installer creator failing to find files.
 
 
-= Useful tools =
+##Useful tools
 
 This software is very handy for editing your PATH environmental variable:
 
@@ -33,9 +28,9 @@ If you don't want to use either of these tools (and I really recommend you do) t
 This file <a href="http://companion9x.googlecode.com/svn/wiki/doshere.reg">doshere.reg</a> gives you the ability to right click on a file or folder and have a DOS prompt pop up already CDed to that location. Just download it and double click it to add it to the registry. WARNING only tested on XP.
 
 
-= Get the needed tools =
+##Get the needed tools
 
-== Visual Studio 2010 C++ ==
+###Visual Studio 2010 C++
 
 http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-cpp-express
 
@@ -47,7 +42,7 @@ Run vc-web.exe
   * Install Microsoft Silverlight - You can decide (not needed for comanpion9x)
   * Install Microsoft SQL Server - You can decide (not needed for comanpion9x)
 
-== CMake ==
+###CMake
 
 http://www.cmake.org/cmake/resources/software.html
 
@@ -62,7 +57,7 @@ Check it has added the following to the PATH environmental variable
 
 C:\Programs\CMake\bin
 
-== Nokia Qt ==
+###Nokia Qt
 
 http://get.qt.nokia.com/qt/source/qt-win-opensource-4.8.0-vs2010.exe
 
@@ -77,22 +72,7 @@ Add the following to the PATH environmental variable
 
 C:\Qt\4.8.0-vc\bin
 
-== TortoiseSVN ==
-
-http://tortoisesvn.net/downloads.html
-
-Run TortoiseSVN-x.x.x.xxxxx-win32-svn-x.x.x.msi
-(x.x.x represents version number, get the latest)
-
-*Installer choices*
-  * Install "command line client tools"
-  * Install path c:\Programs\TortiseSVN
-
-Add the following to the PATH environmental variable
-
-C:\Programs\TortiseSVN\bin
-
-== NSIS ==
+###NSIS
 
 http://nsis.sourceforge.net/Download
 
@@ -106,7 +86,7 @@ Add the following to the PATH environmental variable
 
 C:\Programs\NSIS\bin
 
-== Xerces == 
+###Xerces 
 
 http://xerces.apache.org/mirrors.cgi#binary
 
@@ -117,7 +97,7 @@ Unzip the contents of the zip to "C:\Programs\"
 Rename the folder "xerces-c-3.1.1" to "xerces-vc" so you have
 "C:\Programs\xerces-vc\"
 
-== !CodeSynthesis XSD ==
+###!CodeSynthesis XSD
 
 http://www.codesynthesis.com/download/xsd/3.3/windows/i686/xsd-3.3.0-i686-windows.zip
 
@@ -128,7 +108,7 @@ Rename the "folder xsd-3.3.0-i686-windows" to "xsd-3.3.0" so you have "C:\Progra
 Navigate to "C:\Programs\xsd-3.3.0\bin" 
 Make a copy of xsd.exe and call it xsd-cxx.exe (because there is another program named xsd.exe (Microsoft) on the system.
 
-== PThreads ==
+###PThreads
 
 ftp://sourceware.org/pub/pthreads-win32/pthreads-w32-2-8-0-release.exe
 
@@ -136,13 +116,13 @@ Run pthreads-w32-2-8-0-release.exe
 
 Set extraction directory to "C:\Programs\pthreads\"
 
-== MSinttypes ==
+###MSinttypes
 
 http://msinttypes.googlecode.com/files/msinttypes-r26.zip
 
 Unzip the contents to "C:\Programs\msinttypes\"
 
-== Patch ==
+###Patch
 
 http://gnuwin32.sourceforge.net/packages/patch.htm
 
@@ -158,7 +138,7 @@ Add the following to the PATH environmental variable
 
 C:\Programs\patch\bin
 
-== LibSDL ==
+###LibSDL
 
 http://www.libsdl.org/download-1.2.php
 
@@ -169,33 +149,25 @@ Unzip SDL-x.x.xx-win32.zip to "C:\Programs\SDL\"
 
 Navigate to "C:\Programs\SDL\lib\x86" or if you have a 64bit system "C:\Programs\SDL\lib\x64". Select all the files in this directory, copy them, go one directory level up, paste them.
 
-= Get companion9x via SVN =
+##Set up the source code tree structure
+The source code is hosted on GitHub. Fetch a copy of [the latest stable version in a zip file](https://github.com/opentx/opentx/archive/master.zip).  
+You can naturally set up git and fetch branches that are under development, but that is outside of the scope of this tutorial.  
+  
+Unzip the code package at a location of your liking.  
 
-In a path somewhere with no spaces in it create yourself a directory called companion9x. 
-
-Right click on this directory and select SVNCheckout in the menu.
-
-In the dialog box that pops up set the *URL of repository:* to http://companion9x.googlecode.com/svn/
-Leave the other options as is.
-Click OK.
-
-Some files will download.
-
-
-= Building =
+##Building
 
 Open a command prompt in the directory trunk/src
 
 Type the following at the console:
 
-<code language="xml">
+```
 mkdir ..\build
 cd ..\build
 cmake -G "Visual Studio 10" ..\src </code>
-
+```
 You should see something like:
-
-<code language="xml">
+```
 Z>cmake -G "Visual Studio 10" ..\src
 -- Check for working C compiler using: Visual Studio 10
 -- Check for working C compiler using: Visual Studio 10 -- works
@@ -229,7 +201,8 @@ svn: E170001: Could not initialize the SASL library
 -- Found Qt4: C:/Qt/4.8.0-vc/bin/qmake.exe (found version "4.8.0")
 -- Configuring done
 -- Generating done
--- Build files have been written to: Z:/yourbuilddir/companion9x/build/trunk/build </code>
+-- Build files have been written to: Z:/yourbuilddir/companion9x/build/trunk/build
+```
 
 If you get errors due to missing files (which you won't if you have followed the above) then after you have corrected the error and before you re-run CMake it is best to delete build/CMakeCache.txt
 
@@ -245,7 +218,7 @@ Once you have decided which way to build you have to build it. In the "Solution 
 
 http://companion9x.googlecode.com/svn/wiki/vc_build-all_build.jpg
 
-===Useful tips=== 
+##Useful tips
   * If Visual Studio seems to freeze then disable your virus checker and try again. Very bad I know, complain to Microsoft ! That said I don't like virus checkers either, necessary evil.
   * Crtl+Break will abort a build
 
