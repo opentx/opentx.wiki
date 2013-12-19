@@ -6,205 +6,172 @@ Name badly displayed after SD Model Restore
 
 **Stock**
 
-Custom switches not working when comparing a timer with a value (stock only without telemetry mod)
+* Custom switches not working when comparing a timer with a value (stock only without telemetry mod)
 
 **Boards with SD card**
 
-Fixes in logging function
+* Fixes in logging function
 
 Confirmation Popup before SD Format
 
 **FrSky Taranis**
 
-Model image not reloaded after Copy/Move/Delete/Restore
+* Model image not reloaded after Copy/Move/Delete/Restore
 
 
 ###Version 2751 / Sep 01 2013 
 
 **All**
 
-Fixes in translations (FR, IT, PT)
-
+* Fixes in translations (FR, IT, PT)
 
 ###Version 2746 / Aug 30 2013 
 
 **All**
 
-Limits are now -125:0 and 0:125 instead of -125:25 and -25:125
-
-INPUTS instead of STICKS for BL activation
-
-Curves presets bug fix
+* Limits are now -125:0 and 0:125 instead of -125:25 and -25:125
+* INPUTS instead of STICKS for BL activation
+* Curves presets bug fix
 
 **Stock**
 
 Fix bug with Battery calibration
 
-14051 can be used for THR and AIL connections (telemetry)
-
-CH1 PPM output was truncated
+* 14051 can be used for THR and AIL connections (telemetry)
+* CH1 PPM output was truncated
 
 **Boards with SD card**
 
-Flight mode sound files now are read from: /SOUNDS/(lang)/modelname/fpname-ON.wav and /SOUNDS/(lang)/modelname/fpname-OFF.wav
+* Flight mode sound files now are read from: /SOUNDS/(lang)/modelname/fpname-ON.wav and /SOUNDS/(lang)/modelname/fpname-OFF.wav
 
 **FrSky Taranis**
 
-Rx voltage was not displayed on main screen if VFAS or CELLS chosen
-
-GVARS can now refer to the GVAR of another phase
-
-Vario and Altitude bug fixes
-
-PPM UNIT=PREC0 / US taken into account in channels view
-
-DJT removed and receiver number hidden from PXX settings when proto != D16
+* Rx voltage was not displayed on main screen if VFAS or CELLS chosen
+* GVARS can now refer to the GVAR of another phase
+* Vario and Altitude bug fixes
+* PPM UNIT=PREC0 / US taken into account in channels view
+* DJT removed and receiver number hidden from PXX settings when proto != D16
 
 
 ###Version 2688 / Jul 28 2013 
 
 **Stock**
 
-Fix bug with imperial units
+* Fix bug with imperial units
 
 **gruvin9x**
 
-Fix bug with imperial units
-
-Fix small bug with SOMO 14D
+* Fix bug with imperial units
+* Fix small bug with SOMO 14D
 
 **Boards with SD card**
 
-Telemetry logs now split by date
-
+* Telemetry logs now split by date
 
 ###Version 2667 / Jul 25 2013 (Taranis only) 
 
 **FrSky Taranis**
 
-Backlight brightness adjustment added
-
-SWR units removed (audio)
-
-Copy/paste/delete of custom switches and custom functions
+* Backlight brightness adjustment added
+* SWR units removed (audio)
+* Copy/paste/delete of custom switches and custom functions
 
 
 ###Version 2647 / Jul 21 2013 
 
 **All**
 
-Fix for Replace type mixes with Slow Down >0
-
-Fix for custom switches that refer another custom switch
-
-Negative timer display fix
+* Fix for Replace type mixes with Slow Down >0
+* Fix for custom switches that refer another custom switch
+* Negative timer display fix
 
 **SD-card enabled boards**
 
-Logs now include more values, fix for some negative numbers
+* Logs now include more values, fix for some negative numbers
 
 **ARM boards**
 
-All fonts now support language-specific special characters
-
-Useless sources (e.g. empty channels) don't appear in the sources anymore
+* All fonts now support language-specific special characters
+* Useless sources (e.g. empty channels) don't appear in the sources anymore
 
 **FrSky Taranis**
 
-Fix for a decoding bug in telemetry data
-
-Sliders' center points now included in calibration
+* Fix for a decoding bug in telemetry data
+* Sliders' center points now included in calibration
 
 
 ###Version 2604 / Jul 13 2013 (Taranis only) 
 
 **FrSky Taranis**
 
-Contrast adjustment added
-
+* Contrast adjustment added
 
 ###Version 2590 / Jul 8 2013 (Taranis only) 
 
 **FrSky Taranis**
 
-First official release version!
-
+* First official release version!
 
 ###Version 2491 / Jun 24 2013 
 
 **All**
 
-PlaySound has now a repeat argument
-
-FAI mode added (disable telemetry other than A1/A2/RSSI for contests)
-
-Delays now also apply to 3POS switch!
-
-RSSI alarms default thresholds now 45 / 42
+* PlaySound has now a repeat argument
+* FAI mode added (disable telemetry other than A1/A2/RSSI for contests)
+* Delays now also apply to 3POS switch!
+* RSSI alarms default thresholds now 45 / 42
 
 **Stock**
 
-Flash savings
-
-Vario sink tones removed
-
-Audio files renumbered (see here)
+* Flash savings
+* Vario sink tones removed
+* Audio files renumbered (see here)
 
 **sky9x**
 
-Audio mixer: several sounds can now be played simulataneously, and beeps won't interrupt and clear voice alerts anymore. Note that sound files now need to have sampling rates of either 8, 16 or 32kHz and may need to be replaced.
-
+* Audio mixer: several sounds can now be played simulataneously, and beeps won't interrupt and clear voice alerts anymore. Note that sound files now need to have sampling rates of either 8, 16 or 32kHz and may need to be replaced.
 
 ###Version 2413 / May 22 2013 
 
 **All**
 
-Calibration screen automatically appears following an EEPROM format
-
-Wraparound in popup menus
+* Calibration screen automatically appears following an EEPROM format
+* Wraparound in popup menus
 
 **Stock**
 
-More options supported (novario / nogps / nogauges)
-
-Flash savings
-
-Mavlink huge rework by Rienk!
+* More options supported (novario / nogps / nogauges)
+* Flash savings
+* Mavlink huge rework by Rienk!
 
 **sky9x**
 
-Audio language can now be selected in the general settings! Note that the sound files need to be moved to subfolders of the SOUNDS folder (SOUNDS/en for English, same with it, fr, de, pt, se, cz)
-
-More settings for the 2nd PPM port
+* Audio language can now be selected in the general settings! Note that the sound files need to be moved to subfolders of the SOUNDS folder (SOUNDS/en for English, same with it, fr, de, pt, se, cz)
+* More settings for the 2nd PPM port
 
 
 ###Version 2215 / Apr 05 2013 
 
 **All**
 
-New option AUTOSOURCE to automatically select the stick / pot / switch which is moved when editing a Mix source
+* New option AUTOSOURCE to automatically select the stick / pot / switch which is moved when editing a Mix source
 
 **Stock**
 
-All prompts renumbered to have the "custom" prompts starting at 0 and to be able to use PlayTrack?(GVAR) with Adjust(GVAR) to play tracks sequences
+* All prompts renumbered to have the "custom" prompts starting at 0 and to be able to use PlayTrack?(GVAR) with Adjust(GVAR) to play tracks sequences
 
 **gruvin9x**
 
-Possibility to have both BEEPER and SPEAKER enable in the same time
+* Possibility to have both BEEPER and SPEAKER enable in the same time
 
 **sky9x**
 
-Fixed a bug with audio stopped until next reboot in BackgroundMusic? with no track selected
-
-Imperial is now an option selectable in the menus
-
-Possibility to have both BEEPER and SPEAKER enable in the same time
-
-New menu in Main Views / Telemetry Views
-
-Vario sounds improved!
-
-SD Folders renamed. "9XSOUNDS" becomes "SOUNDS", don't forget to update your cards!
+* Fixed a bug with audio stopped until next reboot in BackgroundMusic? with no track selected
+* Imperial is now an option selectable in the menus
+* Possibility to have both BEEPER and SPEAKER enable in the same time
+* New menu in Main Views / Telemetry Views
+* Vario sounds improved!
+* SD Folders renamed. "9XSOUNDS" becomes "SOUNDS", don't forget to update your cards!
 
 **FrSky Taranis**
 
