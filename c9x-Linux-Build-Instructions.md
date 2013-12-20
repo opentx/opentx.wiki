@@ -10,12 +10,12 @@ You need to retrieve the following products ...
 
 ###Retrive packages on Ubuntu 11.04, 11.10, 12.04
 All packages are retrieved by this command
-```
+```text
 sudo apt-get install subversion gcc-avr avr-libc avrdude build-essential ruby libqtcore4  libqt4-dev qt4-qmake g++ cmake libxerces-c-dev xsdcxx libsdl1.2-dev libusb-1.0-0 libphonon-dev phonon
 ```
 ###Retrieve packages on Fedora
 On Fedora the following command retrieves all the needed packages
-```
+```text
 sudo yum install qt qt-devel cmake patch xsd svn gcc-c++ sdl-devel phonon phonon-devel
 ```
 ##Set up the source code tree structure
@@ -24,74 +24,97 @@ You can naturally set up git and fetch branches that are under development, but 
   
 Unzip the code package at a location of your liking.  
 Enter the opentx/companion folder and create a build folder here:  
-```
+
+```text
 cd opentx/companion
 mkdir lbuild
 ```
+
 This folder is where you should build c9x. Building here avoids mixing temporary build files with the source code.
 ##Build c9x
 In order to be able to build c9x a Makefile has to be created  
-```
+
+```text
 cd lbuild
 cmake ../src
 ```
 We are now ready to compile c9x  
-```
+
+```text
 make clean
 make
 ```
+
 When the build process completes (with no show-stopping errors!) you will have a binary file named "companion9x".  
 
 You start companion9x like this:
-```
+
+```text
 ./companion9x
 ```
+
 ##Enable non-root use of USBASP programmer
 If you intend to use an USBASP device to communicate to Atmel equiped radios (the 9x and 9XR), you have to enable AVRDUDE to run without root priviliges.  
 If you do not do this you will always have to run c9x with root priviliges, which is not a good practice.    
 Plug in the programmer and run  
-```
+
+```text
 lsusb | grep libusb
 ```
+
 You should get a line like this:
+
 ```
 Bus 003 Device 002: ID 16c0:05dc VOTI shared ID for use with libusb
 ```
+
 Notice the two numbers after ID XXXX:YYYY  
 In next command replace XXXX and YYYY with the numbers.  
-```
+
+```text
 sudo echo 'SUBSYSTEM=="usb", ATTR{idVendor}=="XXXX", ATTR{idProduct}=="YYYY", GROUP="adm", MODE="0666"' > /etc/udev/rules.d/10-usbasp.rules
 ```
+
 then execute  
-```
+
+```text
 sudo restart udev
 ```
+
 ##Joystick support
 Companion9x does support joystick for firmware simulator control.  
 The latest version of SDL by default uses a device that cannot be calibrated properly by the OS.  
 To avoid problems use the following command before launching companion9x:
-```
+
+```text
 export SDL_JOYSTICK_DEVICE=/dev/input/js0 (where js0 is your joystick / RC Sim adapter)
 ```
 
 or write
-``` 
+
+```text 
 SDL_JOYSTICK_DEVICE=/dev/input/js0
 ``` 
+
 in /etc/environment  
 
 In companion9x you will have two joysticks. Choose the first one.  
 If you experience calibration problems, have a look to the jscal utility.  
 
 calibrating:  
-``` 
+
+```text 
 jscal -c /dev/input/js0
 ``` 
+
 directory for storing:  
-``` 
+
+```text 
 mkdir /var/lib/joystick
 ``` 
+
 store the calibration:  
-``` 
+
+```text
 jscal-store /dev/input/js0
 ``` 
