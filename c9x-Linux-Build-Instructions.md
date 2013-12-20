@@ -87,9 +87,9 @@ The latest version of SDL by default uses a device that cannot be calibrated pro
 To avoid problems use the following command before launching companion9x:
 
 ```text
-export SDL_JOYSTICK_DEVICE=/dev/input/js0 (where js0 is your joystick / RC Sim adapter)
+export SDL_JOYSTICK_DEVICE=/dev/input/js0
 ```
-
+Where js0 is your joystick / RC Sim adapter.   
 or write
 
 ```text 
