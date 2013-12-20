@@ -38,7 +38,7 @@
 - Connect everything
 - Start a cmd window and launch OpenOCD with this script:
 
-```
+```text
 openocd-stlinkv2.bat
 ```
 
@@ -48,7 +48,7 @@ openocd-stlinkv2.bat
 
 - Now inside gdb:
 
-```
+```text
 target remote :3333  
 monitor reset  
 break perMain  
@@ -57,14 +57,14 @@ cont
 
  The program should stop in perMain
 
-```
+```text
 set unexpectedShutdown = 1  
 cont
 ```
 
 You should now see the asterisk in the notification bar
 
-```
+```text
 set unexpectedShutdown = 0  
 cont
 ```
