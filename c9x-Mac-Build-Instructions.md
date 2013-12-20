@@ -24,7 +24,7 @@ Xcode 4 is a rather large (4GB!) download. I believe it's free for OS X developm
 
 I used [MacPorts](http://www.macports.org/) ...
 
-```
+```text
 sudo port install qt4-mac
 ```
 
@@ -33,14 +33,16 @@ sudo port install qt4-mac
 ###Installing Apache Xerces-C++
 
 MacPorts to the rescue again ...
-```
+
+```text
 sudo port install xercesc
 ```
 
 ###Installing CMAKE
 
 MacPorts to the rescue yet again ...
-```
+
+```text
 sudo port install cmake
 ```
 
@@ -55,14 +57,14 @@ See the [project's Source page](http://code.google.com/p/companion9x/source/chec
 
 ###Prepare a Makefile using CMAKE
 
-```
+```text
 cd companion9x/trunk/src
 cmake -G 'Unix Makefiles'
 ```
 
 Finally, we're ready to compile ...
 
-```
+```text
 make clean
 make
 ```
@@ -70,11 +72,13 @@ make
 When the build process completes (with no show-stopping errors!) you will end up with a folder named "companion9x.app".
 
 You should now be able to run companion9x from your terminal, like so ...
-```
+
+```text
 ./companion9x.app/Contents/MacOSX/companion9x
 ```
 or
-```
+
+```text
 open companion9x.app
 ```
 
