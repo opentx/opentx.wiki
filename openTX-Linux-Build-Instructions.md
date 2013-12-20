@@ -3,7 +3,9 @@ The following instructions describe how to set up the build environment, retriev
 
 A number of tools and libraries have to be installed. Install them by executing the following command line:
 
-`sudo apt-get install gcc gcc-avr avr-libc build-essential libfox-1.6-dev`
+```bash
+sudo apt-get install gcc gcc-avr avr-libc build-essential libfox-1.6-dev
+```
 
 This is all you need to install to build transmitter simulators and binaries for the 9x and 9xr radios.
 You can also build a simulators for the ARM equiped radios, like the Taranis, but you will need some additional components to build the binaries (more on that later).
@@ -32,7 +34,7 @@ Look for and download a file called something like **gcc-arm-none-eabi-4_7-2013q
 
 Now change to the download directory. Then unpack the file and move it to the proper location. The last thing to do is to add it to the environment variable. Here are the commands that are needed:
 
-```
+```bash
 tar xjvf gcc-arm-none-eabi-4_7-2013q3-20130916-linux.tar.bz2  
 sudo mv gcc-arm-none-eabi-4_7-2013q3 /opt/ARM  
 echo "PATH=$PATH:/opt/ARM/bin" >> /home/"$(whoami)"/.bashrc  
@@ -41,7 +43,7 @@ source /home/"$(whoami)"/.bashrc
 
 Check that the path works by checking the version of the installed software
 
-```
+```bash
 arm-none-eabi-gcc --version
 ```
 
