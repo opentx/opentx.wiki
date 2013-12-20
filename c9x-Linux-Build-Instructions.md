@@ -64,7 +64,7 @@ lsusb | grep libusb
 
 You should get a line like this:
 
-```
+```text
 Bus 003 Device 002: ID 16c0:05dc VOTI shared ID for use with libusb
 ```
 
