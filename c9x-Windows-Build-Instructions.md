@@ -161,13 +161,15 @@ Open a command prompt in the directory trunk/src
 
 Type the following at the console:
 
-```
+```text
 mkdir ..\build
 cd ..\build
 cmake -G "Visual Studio 10" ..\src </code>
 ```
+
 You should see something like:
-```
+
+```text
 Z>cmake -G "Visual Studio 10" ..\src
 -- Check for working C compiler using: Visual Studio 10
 -- Check for working C compiler using: Visual Studio 10 -- works
