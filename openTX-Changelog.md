@@ -1,4 +1,4 @@
-###Version 2834 / 2013-10-29
+###Version 2834 / Oct 10 2013
 **All**
 
 * Mixer bug when a MULTIPLY mix used with a slow
