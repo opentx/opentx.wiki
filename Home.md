@@ -1,3 +1,9 @@
-Welcome to the development wiki of the OpenTX project  
-The project develops and maintains the OpenTX transmitter firmware and the OpenTX Companion PC management software for transmitter data.  
-[[media/logo_opentx.png]].[[media/opentx-companion-logo.png]]
+# OpenTX Development Wiki
+Welcome to the OpenTX development wiki  
+This wiki contains technical information regarding softare development.   
+If you are looking for OpenTX or Companion release documentation or documents like user manuals, you should look at the [OpenTX web site](http://open-tx.org).  
+
+
+[[media/logo_opentx.png]][[media/invisible50.png]][[media/opentx-companion-logo.png]] 
+ 
+
