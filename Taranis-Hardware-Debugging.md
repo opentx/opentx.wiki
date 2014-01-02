@@ -9,7 +9,7 @@
 ### The Software you'll need
 
 - STM32 ST-LINK utility with the associated driver ([here](http://www.st.com/web/en/catalog/tools/PF258168))
-- OpenOCD 0.7.0 (André prepared a beautiful zip for us [here](downloads/openocd-0.7.0.zip))
+- OpenOCD 0.7.0 (André prepared a beautiful zip for us [here](media/openocd-0.7.0.zip))
 - The GCC ARM toolchain ([here](https://launchpad.net/gcc-arm-embedded/+download))
 
 
