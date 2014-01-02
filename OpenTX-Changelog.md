@@ -308,7 +308,7 @@ Flash savings
 
 **All**
 
-* New EEPROM format (212), upgrade via C9X required
+* New EEPROM format (212), upgrade via Companion required
 * GVARS new feature! (phases dependant on all boards except stock)
 * Telemetry Screens now dynamic (2 bars / 2 displays / 1bar+1display)
 * Telemetry Bars increased precision

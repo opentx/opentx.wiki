@@ -1,17 +1,17 @@
 [[Home]]
 
-[[c9x Changelog]]
+[[Companion Changelog]]
 
-[[c9x Linux Build Instructions]]
+[[Companion Linux Build Instructions]]
 
-[[c9x Mac Build Instructions]]
+[[Companion Mac Build Instructions]]
 
-[[c9x Windows Build Instructions]]
+[[Companion Windows Build Instructions]]
 
-[[openTX Changelog]]
+[[OpenTX Changelog]]
 
-[[openTX Linux Build Instructions]]
+[[OpenTX Linux Build Instructions]]
 
-[[openTX Compilation Options]]
+[[OpenTX Compilation Options]]
 
 [[Taranis Hardware Debugging]]

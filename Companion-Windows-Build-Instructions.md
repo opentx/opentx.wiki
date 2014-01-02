@@ -1,5 +1,5 @@
-Starting with version 0.20, companion9x is compiled for Windows by using Microsoft Visual C++ Express 2010  
-This is a walk though describing how to build companion9x on a Windows XP box, should work on Windows 7 to.  
+Starting with version 0.20, Companion is compiled for Windows by using Microsoft Visual C++ Express 2010  
+This is a walk though describing how to build Companion on a Windows XP box, should work on Windows 7 to.  
 
 All software was installed in paths with no spaces. I tried installing in paths with spaces but it created no end of problems. It is not needed for all packages but it is much safer this way.  
 
@@ -39,8 +39,8 @@ Run vc-web.exe
 
 *Installer choices*
   * Install path C:\Program Files\Microsoft Visual Studio 10.0
-  * Install Microsoft Silverlight - You can decide (not needed for comanpion9x)
-  * Install Microsoft SQL Server - You can decide (not needed for comanpion9x)
+  * Install Microsoft Silverlight - You can decide (not needed for Companion)
+  * Install Microsoft SQL Server - You can decide (not needed for Companion)
 
 ###CMake
 
@@ -67,7 +67,7 @@ Run qt-win-opensource-4.8.0-vs2010.exe
 
 *Installer choices*
   * Install path c:\Qt\4.8.0-vc 
-  * File Associations - You can decide (not needed for comanpion9x)
+  * File Associations - You can decide (not needed for Companion)
 Add the following to the PATH environmental variable
 
 C:\Qt\4.8.0-vc\bin
@@ -131,8 +131,8 @@ Get the "Complete package, except sources"
 *Installer choices*
   * Install directory C:\Programs\patch\
   * Full installation
-  * Start Menu folder - You can decide (not needed for comanpion9x)
-  * Additional tasks - You can decide (not needed for comanpion9x)
+  * Start Menu folder - You can decide (not needed for Companion)
+  * Additional tasks - You can decide (not needed for Companion)
 
 Add the following to the PATH environmental variable
 
@@ -224,7 +224,7 @@ http://companion9x.googlecode.com/svn/wiki/vc_build-all_build.jpg
   * If Visual Studio seems to freeze then disable your virus checker and try again. Very bad I know, complain to Microsoft ! That said I don't like virus checkers either, necessary evil.
   * Crtl+Break will abort a build
 
-Once it has finished copy the following files to the build/Release/ or build/Debug/ directories to run companion9x.exe in place.
+Once it has finished copy the following files to the build/Release/ or build/Debug/ directories to run companion.exe in place.
 
 C:\Programs\xerces-vc\bin\xerces-c_3_1.dll
 C:\Programs\pthreads\Pre-built.2\lib\pthreadVC2.dll

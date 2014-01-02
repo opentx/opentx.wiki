@@ -15,7 +15,7 @@
 ###Version 1.49
 
 * Stack usage optimizations
-* Playsound order is misaligned between companion9x and the TX
+* Playsound order is misaligned between companion and the TX
 * Model image could not be reset.
 
 
@@ -53,7 +53,7 @@
 
 * Interface fixes (issues 224,225)
 * Show persistent timers value in modeledit
-* Consistent naming of Custom Switches in c9x
+* Consistent naming of Custom Switches in companion
 
 
 ###Version 1.45
@@ -80,7 +80,7 @@
 
 ###Version 1.42
 
-* Add Companion9X changelog
+* Add Companion changelog
 * Add Fw release notes browser
 * Simplify burn menu for sky9x and Taranis.
 * Fix in telemetry conversion (rssi alarm) for stock board
@@ -130,7 +130,7 @@
 
 ###Version 1.35
 
-* Country names mismatch between Taranis and Companion 9X (Issue 198)
+* Country names mismatch between Taranis and Companion (Issue 198)
 * TIM function in custom switches
 * Fix timer switches.
 * Taranis LCD adjustment in general settings.

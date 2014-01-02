@@ -9,7 +9,7 @@
 ### The Software you'll need
 
 - STM32 ST-LINK utility with the associated driver ([here](http://www.st.com/web/en/catalog/tools/PF258168))
-- OpenOCD 0.7.0 (André prepared a beautiful zip for us [here](https://code.google.com/p/opentx/downloads/detail?name=openocd-0.7.0.zip))
+- OpenOCD 0.7.0 (André prepared a beautiful zip for us [here](/downloads/openocd-0.7.0.zip))
 - The GCC ARM toolchain ([here](https://launchpad.net/gcc-arm-embedded/+download))
 
 
@@ -42,7 +42,7 @@
 openocd-stlinkv2.bat
 ```
 
-- Start another cmd window, go inside the openTX src directory and launch gdb this way:
+- Start another cmd window, go inside the OpenTX src directory and launch gdb this way:
 
 `"C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\bin\arm-none-eabi-gdb.exe" opentx.elf`
 

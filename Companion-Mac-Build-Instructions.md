@@ -4,7 +4,7 @@ I'm building on OS X 10.7 (Lion). That means my OS is 'too new' for most binary 
 
 **The biggest challenge** we seem to have right now is getting Qt et al to bundle their shared libraries into a final project that doesn't just crash out when launched. This may be an OS X Lion issue only -- I have no way to test, yet.
 
-That said, companion9x will run happily on OS X Lion, if the following procedure is followed in full. Allow up to three hours for the first time you go through this though -- because Qt takes a long, long time to compile.
+That said, Companion will run happily on OS X Lion, if the following procedure is followed in full. Allow up to three hours for the first time you go through this though -- because Qt takes a long, long time to compile.
 
 ##Prerequisites
 
@@ -47,11 +47,11 @@ sudo port install cmake
 ```
 
 
-##Building companion9x
+##Building Companion
 
-Finally, we're ready to grab the source files and build companion9x itself.
+Finally, we're ready to grab the source files and build Companion itself.
 
-###Check out the c9x source
+###Check out the Companion source
 
 See the [project's Source page](http://code.google.com/p/companion9x/source/checkout), as provided by Googlecode.
 
@@ -69,25 +69,25 @@ make clean
 make
 ```
 
-When the build process completes (with no show-stopping errors!) you will end up with a folder named "companion9x.app".
+When the build process completes (with no show-stopping errors!) you will end up with a folder named "companion.app".
 
-You should now be able to run companion9x from your terminal, like so ...
+You should now be able to run Companion from your terminal, like so ...
 
 ```text
-./companion9x.app/Contents/MacOSX/companion9x
+./companion.app/Contents/MacOSX/companion
 ```
 or
 
 ```text
-open companion9x.app
+open companion.app
 ```
 
-You can also locate 'companion9x' (of type Application) in Finder and double-click that to launch it -- or copy the application to /Applications, if you like.
+You can also locate 'companion' (of type Application) in Finder and double-click that to launch it -- or copy the application to /Applications, if you like.
 
 At the time of this writing, we do not yet have an icon file to make the application look pretty. I'm sure there will be one soon though.
 
 ###IMPORTANT
 
-The above process does _not_ bundle the required Xerces or Qt shared library files into the companion9x application. Therefore, this compiled version of companion9x *will _only_ run on OS X systems where Xerces-C++ and Qt4 have been installed _using MacPorts_*, as detailed above. (It needs to be MacPorts rather than Fink or the Qt binary install from Nokia, because the libraries need to be located in `/opt/local/lib`.)
+The above process does _not_ bundle the required Xerces or Qt shared library files into the Companion application. Therefore, this compiled version of Companion *will _only_ run on OS X systems where Xerces-C++ and Qt4 have been installed _using MacPorts_*, as detailed above. (It needs to be MacPorts rather than Fink or the Qt binary install from Nokia, because the libraries need to be located in `/opt/local/lib`.)
 
-We are working on getting Qt bundling to work -- or to at make it an option. For now though, at least not bundling the Xerces-C++ and Qt4 library files does keep companion9x's download size much smaller and thus more portable.
+We are working on getting Qt bundling to work -- or to at make it an option. For now though, at least not bundling the Xerces-C++ and Qt4 library files does keep Companion's download size much smaller and thus more portable.
