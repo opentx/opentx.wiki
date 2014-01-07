@@ -28,7 +28,9 @@ Command|Note
 Play around with the different build options. You find them listed in the [[OpenTX Compilation Options]] page.
 
 ## Build OpenTX binaries for Taranis
-Taranis has another processor than the 9x. To compile Taranis binaries you need to install both the 9x tool chain from above  and and an ARM tool chain. You do not need the ARM tool chain if you do not intend to build Taranis binaries. The ARM libraries are not available in the normal repository. The easiest way to install them is to fetch them directly from this location: https://launchpad.net/gcc-arm-embedded.
+Taranis has another processor than the 9x. To compile Taranis binaries you need to install both the 9x tool chain from above  and and an ARM tool chain. You do not need the ARM tool chain if you do not intend to build Taranis binaries. The ARM libraries are not available in the normal repository. The easiest way to install them is to fetch them directly from this location: https://launchpad.net/gcc-arm-embedded.  
+### Do NOT use version 4.8 or later!
+In December 2013 version 4.8 of the package was released and this version causes problems. Until the problems are solved you must use version 4.7 from September 2013. 
 
 Look for and download a file called something like **gcc-arm-none-eabi-4_7-2013q3-20130916-linux.tar.bz2**
 
