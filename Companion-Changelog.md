@@ -1,3 +1,9 @@
+###Version 1.52
+
+* Fix crash when writing certain EEPROMS
+* Google Earth export of logs containing GPS positions
+* DSM2 added for Taranis
+
 ###Version 1.51
 
 * Wrong DFU-Util default path (MAC)
