@@ -11,9 +11,9 @@ You need to retrieve the following products ...
 ###Retrive packages on Ubuntu 11.04, 11.10, 12.04
 All packages are retrieved by this command
 ```text
-sudo apt-get install subversion gcc-avr avr-libc avrdude build-essential ruby libqtcore4  libqt4-dev qt4-qmake g++ cmake libxerces-c-dev xsdcxx libsdl1.2-dev libusb-1.0-0 libphonon-dev phonon
+sudo apt-get install subversion gcc-avr avr-libc avrdude build-essential ruby libqtcore4  libqt4-dev qt4-qmake g++ cmake libxerces-c-dev xsdcxx libsdl1.2-dev libusb-1.0-0 libphonon-dev phonon libqtwebkit-dev
 ```
-###Retrieve packages on Fedora
+###Retrieve packages on Fedora - qtwebkit perhaps needs to be added!
 On Fedora the following command retrieves all the needed packages
 ```text
 sudo yum install qt qt-devel cmake patch xsd svn gcc-c++ sdl-devel phonon phonon-devel
