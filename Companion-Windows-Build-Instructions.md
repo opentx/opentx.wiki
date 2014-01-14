@@ -164,7 +164,7 @@ Type the following at the console:
 ```text
 mkdir ..\build
 cd ..\build
-cmake -G "Visual Studio 10" ..\src </code>
+cmake -G "Visual Studio 10" ..\src
 ```
 
 You should see something like:
