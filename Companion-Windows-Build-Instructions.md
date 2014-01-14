@@ -226,8 +226,8 @@ Once you have decided which way to build you have to build it. In the "Solution 
 
 Once it has finished copy the following files to the build/Release/ or build/Debug/ directories to run companion.exe in place.
 
-C:\Programs\xerces-vc\bin\xerces-c_3_1.dll
-C:\Programs\pthreads\Pre-built.2\lib\pthreadVC2.dll
-C:\Programs\SDL-1.2.14\lib\SDL.dll
+* C:\Programs\xerces-vc\bin\xerces-c_3_1.dll
+* C:\Programs\pthreads\Pre-built.2\lib\pthreadVC2.dll
+* C:\Programs\SDL-1.2.14\lib\SDL.dll
 
 Or if you want right click on "installer" in the Visual Studio Solution Explorer and click build and it will generate the installer exe. *Remember you must already have the release build built for this to work*
