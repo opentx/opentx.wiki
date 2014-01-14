@@ -214,11 +214,11 @@ When Visual Studio is launched it will spend a little while scanning source file
 
 If you want to build the installer you need to select the "Release" build or the installer build will fail. If you are going to go debugging then use the "Debug" build.
 
-http://companion9x.googlecode.com/svn/wiki/vc_build-type.jpg
+[[media/vc_build-type.jpg]]
 
 Once you have decided which way to build you have to build it. In the "Solution Explorer" right click on "ALL_BUILD" and select "build".
 
-http://companion9x.googlecode.com/svn/wiki/vc_build-all_build.jpg
+[[media/vc_build-all_build.jpg]]
 
 ##Useful tips
   * If Visual Studio seems to freeze then disable your virus checker and try again. Very bad I know, complain to Microsoft ! That said I don't like virus checkers either, necessary evil.
