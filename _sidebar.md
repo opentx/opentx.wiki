@@ -1,5 +1,7 @@
 [[Home]]
 
+[[Github Issue Workflow]]
+
 [[Companion Changelog]]
 
 [[Companion Linux Build Instructions]]
