@@ -26,4 +26,4 @@ It is a very bad idea to use development versions of OpenTX software for real li
 * The administrator closes the issue in the issue list. 
 
 The git command line interface is a complete mess. Using a graphical client is a must.  
-Good client alternatives are smartgit/hg on Linux/Windows and [SourceTree](www.sourcetreeapp.com) on Windows/OSX.
+Good client alternatives are SmartGit/Hg on Linux/Windows and SourceTree on Windows/OSX.
