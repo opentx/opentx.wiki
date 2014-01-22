@@ -32,13 +32,20 @@ mkdir lbuild
 
 This folder is where you should build Companion. Building here avoids mixing temporary build files with the source code.
 ##Build Companion
-In order to be able to build Companion a Makefile has to be created  
+In order to be able to build Companion a Makefile has to be created. You have to select if you are going to build a debug or release version.  
+For a release version you enter:    
 
 ```text
 cd lbuild
 cmake ../src
 ```
-We are now ready to compile Companion  
+Alternatively, for a debug version you enter:
+
+```text
+cd lbuild
+cmake  -D CMAKE_BUILD_TYPE=Debug ../src
+```
+In either case we are now ready to compile Companion  
 
 ```text
 make clean
