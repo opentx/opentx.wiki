@@ -32,7 +32,7 @@ Taranis has another processor than the 9x. To compile Taranis binaries you need 
 ### Do NOT use version 4.8 or later!
 In December 2013 version 4.8 of the package was released and this version causes problems. Until the problems are solved you must use version 4.7 from September 2013. 
 
-Look for and download a file called something like **gcc-arm-none-eabi-4_7-2013q3-20130916-linux.tar.bz2**
+Look for and download a file called **gcc-arm-none-eabi-4_7-2013q3-20130916-linux.tar.bz2**
 
 Now change to the download directory. Then unpack the file and move it to the proper location. The last thing to do is to add it to the environment variable. Here are the commands that are needed:
 
@@ -47,6 +47,23 @@ Check that the path works by checking the version of the installed software
 
 ```text
 arm-none-eabi-gcc --version
+```
+
+If you are using 64 bit Linux you will get the following error message:
+
+```text
+-bash: /opt/arm-2013.05/bin/arm-none-eabi-gcc: No such file or directory
+```
+
+The reason is that the ARM tool chain is 32-bit. For 64 bit system, 32 bit libc and libncurses are required to run the ARM tools. Installing these 32-bit libraries on 64-bit Linux is outside of the scope of this tutorial. Here is a link to get you going: [How to use the Mentor Graphics Sourcery ARM toolchain on 64-bit Debian Wheezy](http://www.tomjstokes.com/2013/08/07/how-to-use-the-mentor-graphics-sourcery-arm-toolchain-on-64-bit-debian-wheezy/)
+
+When you have installed the needed 32-bit libraries, or if you are on a 32-bit Linux system, you should get the following version info:
+
+```text
+arm-none-eabi-gcc (GNU Tools for ARM Embedded Processors) 4.7.4 20130913 (release) [ARM/embedded-4_7-branch revision 202601]
+Copyright (C) 2012 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 ```
 
 You are now able to build Taranis binaries:
