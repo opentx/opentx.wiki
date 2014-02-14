@@ -73,7 +73,7 @@ Now get back to the console.
 
 * We do as we did for next branch, create local branch, pull data and checkout for it. 
 
- `git checkout -b driver33/PL_Translation_Wiki origin/ driver33/PL_Translation_Wiki`
+ `git checkout -b driver33/PL_Translation_Wiki origin/driver33/PL_Translation_Wiki`
  
  of course you use your own branch name.
 
