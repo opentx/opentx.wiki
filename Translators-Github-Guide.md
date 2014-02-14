@@ -144,7 +144,7 @@ add changed files to git :
 
 commit changes :
 
- 'git commit -m "Comment to translation"'
+ `git commit -m "Comment to translation"`
 
 push changes to server:
 
