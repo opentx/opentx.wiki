@@ -8,7 +8,7 @@ Let me help you a little – I am not guru of git however I I manage to make pl 
 The things you must **NEVER** do : 
 
 1. use **push git command** when you have branch MASTER active
-2. use **push** git command when you have branch NEXT active
+2. use **push git command** when you have branch NEXT active
 
 ***
 The things which are recommended or "must do" :
