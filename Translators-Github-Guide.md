@@ -1,0 +1,48 @@
+**## OpenTX and OpenTX Companion gtihub +git using tutorial step by step.**
+
+When you are try to help with translation for both program you are facing into the darkness of git... 
+Let me help you a little – I am not guru of git however I I manage to make pl translation without big mistakes and interference of other developers work. Let's start:
+
+All information in this tutorial are based on Linux ruled Computer which I am using. 
+
+1. Create directory when you are planning to keep your files from git : name it as you want I named it:opentx_git
+
+1.      mkdir opentx_git
+2.       cd opentx_git
+
+Noe making our private copy of program :
+
+3. git clone https://driver33@github.com/opentx/opentx.git
+
+Now we have copy of Master branch.
+But we need to get NEXT branch as well.
+
+In my opinion the easiest way to do this is following command :
+
+4. git checkout -b next origin/next
+This command creates branch NEXT in our computer and “connect” it to ORIGIN/NEXT from github, gets all files and switch to it.
+
+Always use command : git branch to check in which branch you are working on at the moment.
+
+For now its all in console, leave it for a moment
+
+Now we have to create our own translation branch in github OpenTX TREE :
+firs open https://github.com/opentx/opentx
+This will show you MASTER branch.
+
+
+
+We must change it to NEXT branch then create our own branch for translation
+
+For this tutorial I will create testing branch : driver33/PL_Transaltion_wiki
+You shall create branch : YOUR_NICKNAME/(LANGNAME_Translation)
+I think its good idea to keep easy to recognize branch name.
+
+Check screens 
+
+
+Now get back to the console. 
+We do as we did for next branch :
+4. git checkout -b driver33/PL_Translation_Wiki origin/ driver33/PL_Translation_Wiki
+
+And now we are ready to make necessary changes 
