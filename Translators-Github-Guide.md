@@ -1,6 +1,6 @@
 **##OpenTX and OpenTX Companion gtihub +git using tutorial step by step.**
 
-The things you must NEVER do : 
+The things you must **NEVER** do : 
 
 1. **use push git command when you have branch MASTER active**
 2. **use push git command when you have branch NEXT active**
