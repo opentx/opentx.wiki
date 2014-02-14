@@ -109,10 +109,14 @@ When you make your translation to test it compile SIMU as is described in _How t
 For companion/src/translations/comapnion_XX.ts you have to recreate your translation file - just 4 easy steps (I assume you are in in your copy of git directory):
 
 `cd companion
- mkdir build
- cd build
- cmake ../src
- make translations`
+
+mkdir build
+
+cd build
+
+cmake ../src
+
+make translations`
 
 
 
