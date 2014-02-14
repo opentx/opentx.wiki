@@ -81,3 +81,37 @@ Now get back to the console.
  of course you use your own branch name.
 
 And now we are ready to make necessary changes in file to create/fix our translations.
+
+***
+**Preparation for the translation : **
+
+There are 3 files you in your concern : 
+For Firware 
+* radio/src/translations/XX.h.txt
+ this file consists all texts shown on radio screen 
+* radio/src/translations/tts_XX.cpp
+ this file is for grammar for system voices for example for telemetry. You have to know how to make program in C to change this file. 
+For Companion:
+* companion/src/translations/comapnion_XX.ts
+ this file contains all texts used in OpenTx Companion
+XX- is your language 2 letters shortage.
+
+I personally make another copy of the whole git directory to other place to make necessary changes, compilations, tests and so on.
+
+For _radio/src/translations/XX.h.txt_ you don’t need to do any action just get any editor you want then translate. The only you must be careful of is line looks like this : 
+_#define LEN_XXXXXXX               "\006"_
+This means that text below :
+_#define XXXXXX               "123456"_
+must be exact 6 character no less no more, if your translation is shorter add SPACEs.
+When you make your translation to test it compile SIMU as is described in _How to compile opentx_ 
+
+For companion/src/translations/comapnion_XX.ts
+
+
+
+
+
+
+ 
+
+
