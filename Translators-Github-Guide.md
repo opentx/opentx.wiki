@@ -13,7 +13,8 @@ The things you must **NEVER** do :
 ***
 The things which are recommended or "must do" :
 
-* use **branch git command** before any push to the server. 
+* use **branch git command** before any push to the server.
+* if you are lost in your work save your changed files somewhere away from git tree. Then delete all inside your git tree and start from the beginning - this will save your time.
 
 ***
 
