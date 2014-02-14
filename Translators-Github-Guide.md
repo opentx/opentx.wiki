@@ -77,4 +77,4 @@ Now get back to the console.
  
  of course you use your own branch name.
 
-And now we are ready to make necessary changes in file to create our translations.
+And now we are ready to make necessary changes in file to create/fix our translations.
