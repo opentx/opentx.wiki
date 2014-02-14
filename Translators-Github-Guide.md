@@ -20,25 +20,26 @@ The things which are recommended or "must do" :
 
 All information in this tutorial are based on Linux ruled Computer which I am using. 
 
-1. Create directory when you are planning to keep your files from git : name it as you want I named it:opentx_git
+**1.** Create directory when you are planning to keep your files from git : name it as you want I named it:opentx_git
 
 `_mkdir opentx_git_`
 
-2. Change to that directory      
+**2.** Change to that directory      
 
 `_cd opentx_git_`
 
-Now making our private copy of program :
+**3.**Now making our private copy of program :
 
-3. git clone https://driver33@github.com/opentx/opentx.git
+ `_git clone https://driver33@github.com/opentx/opentx.git_`
 
 Now we have copy of Master branch.
-But we need to get NEXT branch as well.
 
+4.But we need to get NEXT branch as well.
 In my opinion the easiest way to do this is following command :
 
-4. git checkout -b next origin/next
-This command creates branch NEXT in our computer and “connect” it to ORIGIN/NEXT from github, gets all files and switch to it.
+ `_git checkout -b next origin/next_`
+
+This command creates branch NEXT in our computer and “connect” it to ORIGIN/NEXT from github, gets all files and switch(_checkout_) to it. Now our active local branch is _NEXT_
 
 Always use command : git branch to check in which branch you are working on at the moment.
 
