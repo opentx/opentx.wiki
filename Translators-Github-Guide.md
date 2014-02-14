@@ -22,11 +22,11 @@ All information in this tutorial are based on Linux ruled Computer which I am us
 
 1. Create directory when you are planning to keep your files from git : name it as you want I named it:opentx_git
 
-mkdir opentx_git
+`_mkdir opentx_git_`
 
 2. Change to that directory      
 
-cd opentx_git
+`_cd opentx_git_`
 
 Now making our private copy of program :
 
