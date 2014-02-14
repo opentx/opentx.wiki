@@ -14,7 +14,9 @@ The things you must **NEVER** do :
 The things which are recommended or "must do" :
 
 * use **branch git command** before any push to the server.
-* if you are lost in your work save your changed files somewhere away from git tree. Then delete all inside your git tree and start from the beginning - this will save your time.
+* if you are lost in your work save your changed files somewhere away from git tree. Then delete all
+ inside your git tree and start from the beginning - this will save your time.
+* To change active branch you use: `git checkout BRANCH_NAME`
 
 ***
 
@@ -64,11 +66,13 @@ For this tutorial I will create testing branch : driver33/PL_Transaltion_wiki
 You shall create branch : YOUR_NICKNAME/(LANGNAME_Translation)
 I think its good idea to keep easy to recognize branch name.
 
-Check screens 
+Check screens :
+(no screen for now will add later)
 
+Now get back to the console.
 
-Now get back to the console. 
-We do as we did for next branch :
-4. git checkout -b driver33/PL_Translation_Wiki origin/ driver33/PL_Translation_Wiki
+* We do as we did for next branch, create local branch, pull data and checkout for it. 
 
-And now we are ready to make necessary changes 
+git checkout -b driver33/PL_Translation_Wiki origin/ driver33/PL_Translation_Wiki
+
+And now we are ready to make necessary changes in file to create our translations.
