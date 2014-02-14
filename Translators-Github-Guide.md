@@ -1,4 +1,9 @@
-**## OpenTX and OpenTX Companion gtihub +git using tutorial step by step.**
+** OpenTX and OpenTX Companion gtihub +git using tutorial step by step.**
+
+The things you must NEVER do : 
+
+1. **use push git command when you have branch MASTER active**
+2. **use push git command when you have branch NEXT active**
 
 When you are try to help with translation for both program you are facing into the darkness of git... 
 Let me help you a little – I am not guru of git however I I manage to make pl translation without big mistakes and interference of other developers work. Let's start:
