@@ -21,15 +21,17 @@ The things which are recommended or "must do" :
 
 All information in this tutorial are based on Linux ruled Computer which I am using. 
 
-**1.** Create directory when you are planning to keep your files from git : name it as you want I named
-it:opentx_git
+**1.** Create directory when you are planning to keep your files from git : 
+        name it as you want I named it:opentx_git
 
 `mkdir opentx_git`
 
 **2.** Change to that directory
+
 `cd opentx_git`
 
 **3.** Now making our private copy of program :
+
  `git clone https://driver33@github.com/opentx/opentx.git`
 
 Now we have copy of Master branch.
