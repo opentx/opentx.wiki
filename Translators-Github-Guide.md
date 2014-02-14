@@ -57,18 +57,21 @@ For now its all in console, leave it for a moment
 Now we have to create our own translation branch in github OpenTX TREE :
 firs open https://github.com/opentx/opentx
 This will show you MASTER branch.
-
+![](http://www.open-tx.org/assets/images/master_branch.png)
 
 
 We must change it to NEXT branch then create our own branch for translation
+![](http://www.open-tx.org/assets/images/master_branch.png)
 
 For this tutorial I will create testing branch : driver33/PL_Transaltion_wiki
 You shall create branch : YOUR_NICKNAME/(LANGNAME_Translation)
 I think its good idea to keep easy to recognize branch name.
+![](http://www.open-tx.org/assets/images/master_branch.png)
+
 
 Check screens :
 (no screen for now will add later)
-
+![](http://www.open-tx.org/assets/images/master_branch.png)
 Now get back to the console.
 
 * We do as we did for next branch, create local branch, pull data and checkout for it. 
