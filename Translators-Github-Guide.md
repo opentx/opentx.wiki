@@ -22,9 +22,8 @@ All information in this tutorial are based on Linux ruled Computer which I am us
 
 1. Create directory when you are planning to keep your files from git : name it as you want I named it:opentx_git
 
-      mkdir opentx_git
-2. Chane to above directory
-       cd opentx_git
+1.      mkdir opentx_git
+2.      cd opentx_git
 
 Noe making our private copy of program :
 
