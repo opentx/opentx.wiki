@@ -1,4 +1,4 @@
-** OpenTX and OpenTX Companion gtihub +git using tutorial step by step.**
+**##OpenTX and OpenTX Companion gtihub +git using tutorial step by step.**
 
 The things you must NEVER do : 
 
