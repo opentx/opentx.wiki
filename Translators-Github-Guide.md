@@ -143,7 +143,25 @@ commit changes :
 push changes to server:
 `git push`
 That is the and of console work - now go to https://github.com/opentx/opentx,
-select your branch the press pull request.
+select your branch the press `compare & pull request`.
+Then system is trying to make merge to _MASTER_  - **NEVER DO THIS**.
+Press `EDIT` then select _NEXT_ branch
+Write comment and press `Pull Request` in comment leave one of the two words:
+_Delete_ or _Don't DELETE_ - in my opinion DELETE gives you a little more work when you want to translate changes however creates much less trouble - no problems with conflicts and so on.
+
+After you choose delete wail till you receive information that your branch is merged to the next.
+use :
+`git checkout next`
+`git branch -d driver33/PL_Translation_Wiki'
+'git pull'
+
+and that's the end of the story.
+
+
+
+
+
+
 
 
 
