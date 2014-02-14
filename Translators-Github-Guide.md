@@ -130,7 +130,9 @@ When you think your translation is ready to work and to be added to the branch y
 
 * Copy your translated files to the directory when your main copy of git is.
 * Change to your git directory
-* Check if you are in the correct branch : `git branch` - active branch is marked by *.
+* Check if you are in the correct branch : 
+
+`git branch` - active branch is marked by *.
 you have to be in your translation branch - remember about that !
 
 add changed files to git : 
@@ -149,10 +151,10 @@ push changes to server:
 `git push`
 
 That is the and of console work - now go to https://github.com/opentx/opentx,
-select your branch the press `compare & pull request`.
+select your branch the press _compare & pull request_.
 Then system is trying to make merge to _MASTER_  - **NEVER DO THIS**.
 Press `EDIT` then select _NEXT_ branch
-Write comment and press `Pull Request` in comment leave one of the two words:
+Write comment and press _Pull Request_ in comment leave one of the two words:
 _Delete_ or _Don't DELETE_ - in my opinion DELETE gives you a little more work when you want to translate changes however creates much less trouble - no problems with conflicts and so on.
 
 After you choose delete wail till you receive information that your branch is merged to the next.
@@ -160,7 +162,7 @@ use :
 
 `git checkout next`
 
-`git branch -d driver33/PL_Translation_Wiki'
+`git branch -d driver33/PL_Translation_Wiki`
 
 `git pull`
 
