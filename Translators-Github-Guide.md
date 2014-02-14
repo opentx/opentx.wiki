@@ -118,6 +118,34 @@ For companion/src/translations/comapnion_XX.ts you have to recreate your transla
 
 `make translations`
 
+This will rebuild translation based on the current source files. After this operation just open file : 
+_companion/src/translation/comapnion_XX.ts_ with program named *QTLinguist* - it will help you to make translation very much.
+
+
+***
+ 
+**After translation **
+
+When you think your translation is ready to work and to be added to the branch you have to do a few steps to add this to the sources in the github :
+
+* Copy your translated files to the directory when your main copy of git is.
+* Change to your git directory
+* Check if you are in the correct branch : `git branch` - active branch is marked by *.
+you have to be in your translation branch - remember about that !
+
+add changed files to git : 
+`git add comapnion/src/translation/comapnion_XX.ts`
+`git add radio/src/translations/comapnion_XX.ts`
+
+commit changes :
+'git commit -m "Comment to translation"'
+
+push changes to server:
+`git push`
+That is the and of console work - now go to https://github.com/opentx/opentx,
+select your branch the press pull request.
+
+
 
 
 
