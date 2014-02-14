@@ -7,11 +7,15 @@ Let me help you a little – I am not guru of git however I I manage to make pl 
 
 The things you must **NEVER** do : 
 
-1. **use push git command when you have branch MASTER active**
-2. **use push git command when you have branch NEXT active**
+1. use **push git command** when you have branch MASTER active
+2. use **push** git command when you have branch NEXT active
 
 ***
+The things which are recommended or "must do" :
 
+1. use ** branch git command ** before any push to the server. 
+
+***
 
 
 All information in this tutorial are based on Linux ruled Computer which I am using. 
