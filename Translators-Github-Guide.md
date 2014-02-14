@@ -44,9 +44,13 @@ In my opinion the easiest way to do this is following command :
 
 This command creates branch NEXT in our computer and “connect” it to ORIGIN/NEXT from github, gets all files and switch(_checkout_) to it. Now our active local branch is _NEXT_
 
-**Always** use command : `git branch` to check in which branch you are working on at the moment.
+_Always_ use command : `git branch` to check in which branch you are working on at the moment.
 
 For now its all in console, leave it for a moment
+
+
+***
+
 
 Now we have to create our own translation branch in github OpenTX TREE :
 firs open https://github.com/opentx/opentx
