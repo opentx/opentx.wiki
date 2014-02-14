@@ -13,7 +13,7 @@ The things you must **NEVER** do :
 ***
 The things which are recommended or "must do" :
 
-1. use ** branch git command ** before any push to the server. 
+1. use **branch git command** before any push to the server. 
 
 ***
 
