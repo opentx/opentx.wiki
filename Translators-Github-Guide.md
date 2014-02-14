@@ -137,18 +137,18 @@ you have to be in your translation branch - remember about that !
 
 add changed files to git : 
 
-`git add comapnion/src/translation/comapnion_XX.ts`
+ `git add comapnion/src/translation/comapnion_XX.ts`
 
-`git add radio/src/translations/comapnion_XX.ts`
+ `git add radio/src/translations/comapnion_XX.ts`
 
 
 commit changes :
 
-'git commit -m "Comment to translation"'
+ 'git commit -m "Comment to translation"'
 
 push changes to server:
 
-`git push`
+ `git push`
 
 That is the and of console work - now go to https://github.com/opentx/opentx,
 select your branch the press _compare & pull request_.
@@ -160,11 +160,11 @@ _Delete_ or _Don't DELETE_ - in my opinion DELETE gives you a little more work w
 After you choose delete wail till you receive information that your branch is merged to the next.
 use :
 
-`git checkout next`
+ `git checkout next`
 
-`git branch -d driver33/PL_Translation_Wiki`
+ `git branch -d driver33/PL_Translation_Wiki`
 
-`git pull`
+ `git pull`
 
 and that's the end of the story.
 
