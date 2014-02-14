@@ -26,17 +26,17 @@ name it as you want I named it:opentx_git
 
 `mkdir opentx_git`
 
-**2.** Change to that directory
+*  Change to that directory
 
 `cd opentx_git`
 
-**3.** Now making our private copy of program :
+* Now making our private copy of program :
 
  `git clone https://driver33@github.com/opentx/opentx.git`
 
 Now we have copy of Master branch.
 
-4.But we need to get NEXT branch as well.
+* But we need to get NEXT branch as well.
 In my opinion the easiest way to do this is following command :
 
  `git checkout -b next origin/next`
