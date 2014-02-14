@@ -105,7 +105,16 @@ _#define XXXXXX               "123456"_
 must be exact 6 character no less no more, if your translation is shorter add SPACEs.
 When you make your translation to test it compile SIMU as is described in _How to compile opentx_ 
 
-For companion/src/translations/comapnion_XX.ts
+
+For companion/src/translations/comapnion_XX.ts you have to recreate your translation file - just 4 easy steps (I assume you are in in your copy of git directory):
+
+`cd companion `
+`mkdir build`
+`cd build `
+`cmake ../src`
+`make translations`
+
+
 
 
 
