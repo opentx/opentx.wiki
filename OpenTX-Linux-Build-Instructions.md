@@ -1,4 +1,3 @@
-## For Fedora and Linux Mint
 The following instructions describe how to set up the build environment, retrieve the source code and lastly build OpenTX on a Linux machine. Instructions have been made for and and tested on Fedora 20 and Mint 16, since these distributions use different package handlers.
 
 Fedora is the official build environment.
@@ -21,7 +20,7 @@ sudo apt-get install gcc gcc-avr avr-libc build-essential libfox-1.6-dev
 This is what you need to install to build transmitter simulators and binaries for the 9x and 9xr radios.
 You can also build a simulators for the ARM equipped radios, like the Taranis, but you will need some additional components to build the binaries since Taranis has another processor than the 9x. To compile Taranis binaries you need to install both the 9x tool chain from above  and and an ARM tool chain. You do not need the ARM tool chain if you do not intend to build Taranis binaries. The ARM libraries are not available in the normal repository. The easiest way to install them is to fetch them directly from this location: https://launchpad.net/gcc-arm-embedded.
   
-### Do not use version 4.8 or later!
+### Do not use version 4.8 or later
 In December 2013 version 4.8 of the package was released and this version caused problems. Until the problems are solved you must use version 4.7 from September 2013. 
 
 Look for and download a file called **gcc-arm-none-eabi-4_7-2013q3-20130916-linux.tar.bz2**
@@ -70,12 +69,14 @@ git clone https://github.com/opentx/opentx
 Check out the branch you want to use. If you want the latest stable release you should check out master:
 
 ```text
+cd opentx
 git checkout master
 ```
 
 If you want the bleeding edge development you should check out next:
 
 ```text
+cd opentx
 git checkout next
 ```
 
