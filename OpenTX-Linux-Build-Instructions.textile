@@ -1,3 +1,4 @@
+## For Fedora and Linux Mint
 The following instructions describe how to set up the build environment, retrieve the source code and lastly build OpenTX on a Linux machine. Instructions have been made for and and tested on Fedora 20 and Mint 16, since these distributions use different package handlers.
 
 Fedora is the official build environment.
