@@ -1,22 +1,26 @@
 ## The Super Short Version
-* Install winavr, Yagarto, python and PyQT4 packages.
+* Install gcc-arm-none-eabi, winavr, Yagarto, python, and PyQT4 packages.
 * Add the python folder to your PATH
 * Install a git client and use it to clone the https://github.com/opentx/opentx repository
 * run make in the opentx/radio/src folder
 
 ## The Longer Version  
 ### Install the build tools
-Fetch and install winavr, which is  is a suite of executable, open source software development tools for the Atmel AVR series of RISC microprocessors hosted on the Windows platform. It includes the GNU GCC compiler for C and C++. This is the [SourceForge download link](http://sourceforge.net/projects/winavr/files/WinAVR/20100110/WinAVR-20100110-install.exe/download) 
+
+Fetch and install [gcc-arm-none-eabi-4.8](https://launchpad.net/gcc-arm-embedded/4.8/4.8-2013-q4-major/+download/gcc-arm-none-eabi-4_8-2013q4-20131204-win32.exe). This is the tools needed to compile for the more advanced processors in the Taranis and Sky9x boards.
+
+Fetch and install winavr, which is  is a suite of executable, open source software development tools for the Atmel AVR series of RISC microprocessors hosted on the Windows platform. This is what is used for the processors in 9x and 9xr. Use this [SourceForge download link](http://sourceforge.net/projects/winavr/files/WinAVR/20100110/WinAVR-20100110-install.exe/download) 
 
 Fetch and install Yagarto (Yet Another Gnu Arm Toolchain). Here is link to the [the SourceForge project page](http://sourceforge.net/projects/yagarto/).
 
-Fetch and install Python 3.3.4 (or newer). Python is a popular scripting language. The OpenTX build environment uses it for specialized tasks like converting bitmaps between different formats and parsing text files.Here is a link to [Pythons download page](http://www.python.org/downloads/).  
+Fetch and install Python 3.3.4. Python is a popular scripting language. The OpenTX build environment uses it for specialized tasks like converting bitmaps between different formats and parsing text files.Here is a link to [Pythons download page](http://www.python.org/downloads/).  
 After the installation **you must add the python program folder to your path**. If you do not the build process will not find python and terminate.
 
-Fetch and install PyQT4. QT4 is used to convert bitmaps. Here is a link to [the SourceForge download page](http://sourceforge.net/projects/pyqt/files/PyQt4/)
+Fetch and install PyQT4. QT4 is used to convert bitmaps. Use this link to [the SourceForge download page](http://sourceforge.net/projects/pyqt/files/PyQt4/)
 
-Fetch and install a git client. If you want to use the command line git you can get it from the official page [on github](http://msysgit.github.io/).  
-If you prefer a graphical client you have many alternatives. One favorite being [SmartGit/Hg](http://www.syntevo.com/smartgithg/), which is a commercial tool that is free of charge for use with open source projects use like OpenTX.
+Fetch and install a git client. If you want to use git from the command line you can get it from the official page on [github](http://msysgit.github.io/).  
+
+If you prefer a graphical client you have many alternatives. One favorite being [SmartGit/Hg](http://www.syntevo.com/smartgithg/). This is a commercial tool that is free of charge for use with open source projects use like OpenTX.
 
 ### Prepare the source code
 The following text assumes that you have chosen to install command line git. You can naturally do the same in a graphical client.  
