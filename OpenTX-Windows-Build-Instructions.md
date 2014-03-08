@@ -5,6 +5,7 @@
 * run make in the opentx/radio/src folder
 
 ## The Longer Version  
+### Install the build tools
 Fetch and install winavr, which is  is a suite of executable, open source software development tools for the Atmel AVR series of RISC microprocessors hosted on the Windows platform. It includes the GNU GCC compiler for C and C++. This is the [SourceForge download link](http://sourceforge.net/projects/winavr/files/WinAVR/20100110/WinAVR-20100110-install.exe/download) 
 
 Fetch and install Yagarto (Yet Another Gnu Arm Toolchain). Here is link to the [the SourceForge project page](http://sourceforge.net/projects/yagarto/).
