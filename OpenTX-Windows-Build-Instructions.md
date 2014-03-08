@@ -1,10 +1,10 @@
-## The super short version
+## The Super Short Version
 * Install winavr, Yagarto, python and PyQT4 packages.
 * Add the python folder to your PATH
 * Install a git client and use it to clone the https://github.com/opentx/opentx repository
 * run make in the opentx/radio/src folder
 
-## The same, but with mode detail  
+## The Longer Version  
 Fetch and install winavr, which is  is a suite of executable, open source software development tools for the Atmel AVR series of RISC microprocessors hosted on the Windows platform. It includes the GNU GCC compiler for C and C++. This is the [SourceForge download link](http://sourceforge.net/projects/winavr/files/WinAVR/20100110/WinAVR-20100110-install.exe/download) 
 
 Fetch and install Yagarto (Yet Another Gnu Arm Toolchain). Here is link to the [the SourceForge project page](http://sourceforge.net/projects/yagarto/).
