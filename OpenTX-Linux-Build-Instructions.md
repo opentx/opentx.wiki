@@ -3,7 +3,7 @@ The following instructions describe how to set up the build environment, retriev
 Fedora is the official build environment.
 
 ## On Fedora
-** A word of warning - The Fedora build chain will build a Taranis binary, but it will not work in the radio. Work is ongoing to find out why** 
+**A word of warning - The Fedora build chain will build a Taranis binary, but it will not work in the radio. Work is ongoing to find out why** 
 To start with a number of tools and libraries have to be installed. Install them by executing the following command line:
 
 ```text
