@@ -4,21 +4,23 @@ It also means that **you have to install the OpenTX firmware build chain before 
 
 ## Install Build Toolchain
 You need to retrieve the following products ...
- * g++
- * [QT v4.7.4](http://qt.nokia.com/)
+ * subversion 
+ * git
+ * gcc-c++
+ * [QT v4.8](http://qt-project.org/downloads/)
  * [cmake](http://www.cmake.org)
- * [Apache Xerces-C++ v2.8.0](http://xerces.apache.org/)
- * [xsdcxx](http://www.codesynthesis.com/projects/xsd)
+ * [Apache Xerces-C++ v3.1](http://xerces.apache.org/)
+ * [xsd 3.3](http://www.codesynthesis.com/projects/xsd)
  * [SDL v1.2](http://www.libsdl.org/)
  * [Phonon](http://phonon.kde.org/)
 
-### Retrieve packages on Fedora 
+### Retrieve the following packages on Fedora 
 On Fedora the following command retrieves all the needed packages
 ```text
 sudo yum install git svn qt qt-devel cmake patch xsd gcc-c++ SDL-devel phonon phonon-devel
 ```
-### Retrive packages on Ubuntu or Mint
-On the Debian based distributions, the following command retrieves all the needed packages
+### Retrive the following packages on Ubuntu or Mint
+On the Debian based distributions, the following command retrieves all the needed packages (note: A few are probably not needed anymore. ruby and libqtwebkit-dev are removal candidates. But they will not hurt)
 ```text
 sudo apt-get install git subversion gcc-avr avr-libc avrdude build-essential ruby libqtcore4  libqt4-dev qt4-qmake g++ cmake libxerces-c-dev xsdcxx libsdl1.2-dev libusb-1.0-0 libphonon-dev phonon libqtwebkit-dev
 ```
