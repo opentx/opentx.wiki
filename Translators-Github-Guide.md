@@ -37,6 +37,8 @@ Things you should **NEVER** do:
 
 * Push files directly to the master branch
 * Push files directly to the next branch
+
+
 ***
 Things you will often do:
 
@@ -45,11 +47,11 @@ Things you will often do:
 * if you are lost in your work save your changed files somewhere away from git tree. Then delete all
  inside your git tree and start from the beginning - this will save your time.
 
+
 ***
 
 
-All information in this tutorial are based on Linux ruled Computer which I am using. 
-
+##Step by step
 *  Create directory when you are planning to keep your files from git : 
 name it as you want I named it:opentx_git
 
