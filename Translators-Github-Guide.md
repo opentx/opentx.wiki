@@ -1,22 +1,49 @@
-**##OpenTX and OpenTX Companion gtihub +git using tutorial step by step.**
+**An OpenTX and OpenTX Companion translation tutorial**
 
-When you are try to help with translation for both program you are facing into the darkness of git... 
-Let me help you a little – I am not guru of git however I I manage to make pl translation without big mistakes and interference of other developers work. Let's start:
+## Working with Git
+When you want to help out with translations of the OpenTX and/or the OpenTX Companion you will
+have to deal with git. If  you are no familiar with programming, you can see git as a kind of
+database for source code. Each time a source file is changed, it is entered into the datbase and
+used to build the programs. The old versions of the file is however kept intact and can be
+retrieved again. Git is the mechanism that makes it possible to work together on the projects
+without risking the integrity of the project each time a member changes a file.  
+
+It is possible to use many parallell development activities ongoing in the same project by using
+git branches. You can see the branches separate copies of all the documents in the project.  
+When you work in a change, you should do so in a private branch which you create before you start
+changing things. A document may be changed at the same time in two branches and at a later point be
+combined again.   
+Combining branches is called **merging** and is a very common git procedure.  
+When you work with git, you change your files on your local machine and store them in your local git
+repository. Saving a file to your local repository is called **committing**.  
+When you are done you can upload your committed files to the common git server. This is done by
+**pushing** the files to the server. You keep committing and pushing until all the work is completed.
+You then make a request for your working branch to be merged into the next branch. This is called to
+make a **pull requiest**.
+
+###Git Branches 
+The two most important branches are the **master** branch and the **next** branch.  
+The master branch is a historical archive for the latest released version. There is no point in
+changing anything in the master branch, since the release has already been made.  
+The next branch is where all development branches are merged together. It is the "bleeding edge" of
+the development tree. It is however important to make every effort to keep next buildable and functional.
+Therefore files are not changed directly in next. Insted a sub-branch for next is made for each change,
+e.g. a translation update. The changes are made to the subbranch. It is tested and polished until it is
+ready to be included in the mainstram development and lastly marged back into the next branch.
+
 
 ***
+Things you should **NEVER** do: 
 
-The things you must **NEVER** do : 
-
-* use **push git command** when you have branch MASTER active
-* use **push git command** when you have branch NEXT active
-
+* Push files directly to the master branch
+* Push files directly to the next branch
 ***
-The things which are recommended or "must do" :
+Things you will often do:
 
-* use **branch git command** before any push to the server.
+* Create new working branches from the next branch.
+* Change working branch. To change active branch you use: `git checkout BRANCH_NAME`
 * if you are lost in your work save your changed files somewhere away from git tree. Then delete all
  inside your git tree and start from the beginning - this will save your time.
-* To change active branch you use: `git checkout BRANCH_NAME`
 
 ***
 
