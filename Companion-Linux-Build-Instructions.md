@@ -1,3 +1,7 @@
+Please note that there are build dependencies from OpenTX Companion to the OpenTX firmware.   
+This means that the complete OpenTX code base, not just the Companion part, must be available.  
+It also means that **you have to install the OpenTX firmware build chain before you continue**.
+
 ## Install Build Toolchain
 You need to retrieve the following products ...
  * g++
@@ -8,21 +12,38 @@ You need to retrieve the following products ...
  * [SDL v1.2](http://www.libsdl.org/)
  * [Phonon](http://phonon.kde.org/)
 
-###Retrive packages on Ubuntu 11.04, 11.10, 12.04
-All packages are retrieved by this command
-```text
-sudo apt-get install subversion gcc-avr avr-libc avrdude build-essential ruby libqtcore4  libqt4-dev qt4-qmake g++ cmake libxerces-c-dev xsdcxx libsdl1.2-dev libusb-1.0-0 libphonon-dev phonon libqtwebkit-dev
-```
-###Retrieve packages on Fedora - qtwebkit perhaps needs to be added!
+### Retrieve packages on Fedora 
 On Fedora the following command retrieves all the needed packages
 ```text
-sudo yum install qt qt-devel cmake patch xsd svn gcc-c++ sdl-devel phonon phonon-devel
+sudo yum install git svn qt qt-devel cmake patch xsd gcc-c++ SDL-devel phonon phonon-devel
 ```
-##Set up the source code tree structure
-The source code is hosted on GitHub. Fetch a copy of [the latest stable version in a zip file](https://github.com/opentx/opentx/archive/master.zip).  
-You can naturally set up git and fetch branches that are under development, but that is outside of the scope of this tutorial.  
-  
-Unzip the code package at a location of your liking.  
+### Retrive packages on Ubuntu or Mint
+On the Debian based distributions, the following command retrieves all the needed packages
+```text
+sudo apt-get install git subversion gcc-avr avr-libc avrdude build-essential ruby libqtcore4  libqt4-dev qt4-qmake g++ cmake libxerces-c-dev xsdcxx libsdl1.2-dev libusb-1.0-0 libphonon-dev phonon libqtwebkit-dev
+```
+## Set up the source code tree structure
+Navigate to wherever you want to store the source code. Issue the following command (it will take quite a while to complete):
+
+```text
+git clone https://github.com/opentx/opentx
+```
+
+Git has now set up a repository clone in a folder called opentx.  
+Check out the branch you want to use. If you want the latest stable release you should check out master:
+
+```text
+cd opentx
+git checkout master
+```
+
+If you want the bleeding edge development you should check out next:
+
+```text
+cd opentx
+git checkout next
+```  
+
 Enter the opentx/companion folder and create a build folder here:  
 
 ```text
@@ -52,12 +73,18 @@ make clean
 make
 ```
 
-When the build process completes (with no show-stopping errors!) you will have a binary file named "companion".  
+When the build process completes you will have a binary file named "companion".  
 
-You start Companion like this:
+You can start OpenTX Companion in the folder like this:
 
 ```text
 ./companion
+```
+
+Or do a proper installation like this: 
+
+```text
+make install
 ```
 
 ##Enable non-root use of USBASP programmer
