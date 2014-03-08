@@ -1,3 +1,7 @@
+Please note that there are build dependencies from OpenTX Companion to the OpenTX firmware.
+This means that the complete OpenTX code base, not just the Companion part, must be available.
+It also means that **you have to install the OpenTX firmware build chain before you continue**.  
+
 Starting with version 0.20, Companion is compiled for Windows by using Microsoft Visual C++ Express 2010  
 This is a walk though describing how to build Companion on a Windows XP box, should work on Windows 7 to.  
 
@@ -6,7 +10,6 @@ All software was installed in paths with no spaces. I tried installing in paths 
 I also don't like software that installs in the C:\ root directory so I put everything in C:\Programs\
 
 The only exceptions to this where Visual Studio and Qt. These exceptions were made to remain the same as Bertrand and therefore stop problems with the installer creator failing to find files.
-
 
 ##Useful tools
 
