@@ -66,7 +66,8 @@ Navigate to wherever you want to store the source code. Issue the following comm
 git clone https://github.com/opentx/opentx
 ```
 
-Check out the branch you want to use. If you want the latest stable release you should check out master:
+Git has now built a cloned OpenTX repository for you. The first thing you should do is to seelct which branch of the repository you want to use.    
+If you want the latest stable release you should check out master:
 
 ```text
 cd opentx
