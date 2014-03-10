@@ -3,14 +3,12 @@ The following instructions describe how to set up the build environment, retriev
 Fedora is the official build environment.
 
 ## On Fedora
-**A word of warning - The default Fedora arm-none-eabi-gcc packages are installed below. They will build a Taranis binary, but the binary will not work in the radio. Work is ongoing to find out why. Manually installing arm-none-eabi-gcc from launchpad.net like described for Debian/Ubuntu/Mint does seem to work**   
-
 To start with a number of tools and libraries have to be installed. Install them by executing the following command line:
 
 ```text
-yum install git gcc gcc-c++ avr-gcc-c++ arm-none-eabi-gcc-cs-c++ arm-none-eabi-newlib PyQt4 fox-devel avr-libc  
+yum install git gcc gcc-c++ avr-gcc-c++ PyQt4 fox-devel avr-libc  
 ```
-This is all you need to do to be able to build transmitter simulators and binaries for all radios on Fedora.
+This is what you need to install to build all transmitter simulators and binaries for the 9x and 9xr radios on Fedora.
  
 ## On Linux Mint
 
@@ -18,15 +16,18 @@ This is all you need to do to be able to build transmitter simulators and binari
 sudo apt-get install gcc gcc-avr avr-libc build-essential libfox-1.6-dev
 ```
 
-This is what you need to install to build transmitter simulators and binaries for the 9x and 9xr radios.
-You can also build a simulators for the ARM equipped radios, like the Taranis, but you will need some additional components to build the binaries since Taranis has another processor than the 9x. To compile Taranis binaries you need to install both the 9x tool chain from above  and and an ARM tool chain. You do not need the ARM tool chain if you do not intend to build Taranis binaries. The ARM libraries are not available in the normal repository. The easiest way to install them is to fetch them directly from this location: https://launchpad.net/gcc-arm-embedded.
-  
-### Do not use version 4.8 or later
-In December 2013 version 4.8 of the package was released and this version caused problems. Until the problems are solved you must use version 4.7 from September 2013. 
+This is what you need to install to build all transmitter simulators and binaries for the 9x and 9xr radios on Linux Mint (and probably also on Debian/Ubuntu).
 
-Look for and download a file called **gcc-arm-none-eabi-4_7-2013q3-20130916-linux.tar.bz2**
+## Additional tools for ARM radios/boards
+If you want to build firmware for ARM equipped radios and boards, like the Taranis you will need to install the arm-none-eabi-gcc tool chain. **You can not install the default Fedora version available via yum, since the resulting binaries will not work in the Taranis**. 
+The easiest way to install a working arm tool chain is to fetch a package from launchpad.net: https://launchpad.net/gcc-arm-embedded.
 
-Now change to the download directory. Then unpack the file and move it to where you want it. The last thing to do is to add it to the environment variable. Here are the commands that are needed:
+### Which package version should I use?
+In December 2013 version 4.8 of the package was released and this version caused problems on Linux Mint. The build failed. A temporary solution was to keep using 4.7 from September 2013. Since then people have reported success using version 4.8 of the package on Mint and there are no known issues on Fedora. The instructions below are for the 4.7 version. 
+
+Go to https://launchpad.net/gcc-arm-embedded and look for a file called **gcc-arm-none-eabi-4_7-2013q3-20130916-linux.tar.bz2**. Download it.
+
+Unpack the file and move the content to whichever directory you want to keep it in. Some good alternatives are /opt/ and /usr/local/. Then add the installation location to the your PATH variable, so that the binaries are found during compilation. The following commands does exactly that:
 
 ```text
 tar xjvf gcc-arm-none-eabi-4_7-2013q3-20130916-linux.tar.bz2  
@@ -41,7 +42,7 @@ Check that the path works by checking the version of the installed software
 arm-none-eabi-gcc --version
 ```
 
-If you are using 64 bit Linux you will get the following error message:
+If you are using a 64 bit Linux you will get the following error message:
 
 ```text
 -bash: /opt/arm-2013.05/bin/arm-none-eabi-gcc: No such file or directory
@@ -58,7 +59,7 @@ This is free software; see the source for copying conditions.  There is NO
 warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 ```
 
-You are now able to build also Taranis binaries on Linux Mint.
+You are now able to build also Taranis binaries.
 
 ## Prepare the source code
 Navigate to wherever you want to store the source code. Issue the following command (it will take quite a while to complete):
