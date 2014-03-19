@@ -1,5 +1,12 @@
 <h1>Listing of available functions</h1>
 
+<b>General functions</b>
+* getTime()
+* getVersion()
+* getValue()
+* playFile()
+* popupInput()
+
 <b>Module Model</b>
 * model.getTimer()
 * model.setTimer()
