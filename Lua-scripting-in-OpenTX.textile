@@ -160,4 +160,4 @@ return { init=init, run=run }
 </code></pre>
 
 <h2>Other examples</h2>
-"The classical snake game (adapted from the eLua project)":lua/snake.lua
+"The classical snake game, adapted from the eLua project":lua/snake.lua
