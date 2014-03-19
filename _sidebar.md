@@ -21,3 +21,5 @@
 [[OpenTX Compilation Options]]
 
 [[Taranis Hardware Debugging]]
+
+[[Lua scripting in OpenTX]]
