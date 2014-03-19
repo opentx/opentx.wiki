@@ -90,6 +90,8 @@ return { input=inputs, output=outputs, run=run }
 
 This is a template that I made for somebody who wanted to use a switch in order to check the limits of each channel (without any dual rates, expos, offsets etc. applied).
 
+The inserted lines in the mixes are named "A-Cal", which allows the user either to change the switch by calling again the Lua script with another switch, or to remove all inserted lines by selecting "---" as a switch.
+
 !media/snapshot_calib1.png!
 !media/snapshot_calib2.png!
 
