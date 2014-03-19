@@ -2,51 +2,69 @@
 
 <h2>General functions</h2>
 <b>getTime()</b>
-  Return the time since radio start in multiple of 10ms
+Return the time since radio start in multiple of 10ms
 
 <b>getVersion()</b>
-  Return OpenTX version (i.e. 2.0)
+Return OpenTX version (i.e. 2.0)
 
 <b>getValue(source)</b>
-  Return the value of a source, where source maybe a constant (i.e. STICK_RUDDER) or a string (i.e. "altitude")
+Return the value of a source, where source maybe a constant (i.e. STICK_RUDDER) or a string (i.e. "altitude")
 
 <b>playFile(path)</b>
-  Play a file from the SD card
+Play a file from the SD card
 
-<b>popupInput()</b>
+<b>popupInput(title, event, current-value, min, max)</b>
+Raise a popup on screen to ask the user a value
+
+Example:
+<pre><code>
+lcd.lock()
+result = popupInput("Switch", event, swtch, -SWITCH_LAST, +SWITCH_LAST)
+lcd.drawSwitch(62, 24, swtch, 0);
+if result == "OK" then
+    # ... the user pressed Enter
+  elseif result == "CANCEL" then
+    # ... the user pressed Exit
+  else
+    swtch = result
+</code></pre>
 
 <h2>Module Model</h2>
-* model.getTimer()
-* model.setTimer()
-* model.getInputsCount()
-* model.getInput()
-* model.insertInput()
-* model.deleteInput()
-* model.getMixesCount()
-* model.getMix()
-* model.insertMix()
-* model.deleteMix()
-* model.getLogicalSwitch()
-* model.setLogicalSwitch()
-* model.getCustomFunction()
-* model.setCustomFunction()
-* model.getOutput()
-* model.setOutput()
+<b>model.getTimer()</b>
+<b>model.setTimer()</b>
+<b>model.getInputsCount()</b>
+<b>model.getInput()</b>
+<b>model.insertInput()</b>
+<b>model.deleteInput()</b>
+<b>model.getMixesCount()</b>
+<b>model.getMix()</b>
+<b>model.insertMix()</b>
+<b>model.deleteMix()</b>
+<b>model.getLogicalSwitch()</b>
+<b>model.setLogicalSwitch()</b>
+<b>model.getCustomFunction()</b>
+<b>model.setCustomFunction()</b>
+<b>model.getOutput()</b>
+<b>model.setOutput()</b>
 
-<b>Module LCD</b>
-* lcd.lock()
-* lcd.clear()
-* lcd.drawPoint()
-* lcd.drawLine()
-* lcd.drawRectangle()
-* lcd.drawText()
-* lcd.drawSwitch()
-* lcd.drawPixmap()
-* lcd.drawScreenTitle()
+<h2>Module LCD</h2>
+<b>lcd.lock()</b>
+<b>lcd.clear()</b>
+<b>lcd.drawPoint()</b>
+<b>lcd.drawLine()</b>
+<b>lcd.drawRectangle()</b>
+<b>lcd.drawText()</b>
+<b>lcd.drawSwitch()</b>
+<b>lcd.drawPixmap()</b>
+<b>lcd.drawScreenTitle()</b>
 
 <h1>Exemples</h1>
 
 <h2>Exemple 1: Delta mix</h2>
+
+This example shows how to setup a single delta mix, with its configuration pages (2 sources with a weight on each).
+
+!media/snapshot_delta.png!
 
 <pre><code>local inputs = {
                  { "Aileron", SOURCE },
