@@ -1,13 +1,13 @@
 Exemple 1: Delta mix
 
 `local inputs = {
-                 { "Aileron", SOURCE },`
-                 `{ "Elevator", SOURCE },`
-                 `{ "Ail. ratio", VALUE, -100, 100, 0 },`
-                 `{ "Ele. ratio", VALUE, -100, 100, 0 }`
-               `}`
-                 
-`local outputs = { "Elv1", "Elv2" }`
+                 { "Aileron", SOURCE },
+                 { "Elevator", SOURCE },
+                 { "Ail. ratio", VALUE, -100, 100, 0 },
+                 { "Ele. ratio", VALUE, -100, 100, 0 }
+               }
+`                 
+local outputs = { "Elv1", "Elv2" }
 
 `local function run(input1, input2, ratio1, ratio2)`
   `value1 = (getValue(input1) * ratio1) / 100`
