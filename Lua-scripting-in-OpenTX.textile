@@ -1,33 +1,34 @@
 <h1>Listing of available functions</h1>
 
 <b>Module Model</b>
-model.getTimer()
-model.setTimer()
-model.getInputsCount()
-model.getInput()
-model.insertInput()
-model.deleteInput()
-model.getMixesCount()
-model.getMix()
-model.insertMix()
-model.deleteMix()
-model.getLogicalSwitch()
-model.setLogicalSwitch()
-model.getCustomFunction()
-model.setCustomFunction()
-model.getOutput()
-model.setOutput()
+* model.getTimer()
+* model.setTimer()
+* model.getInputsCount()
+* model.getInput()
+* model.insertInput()
+* model.deleteInput()
+* model.getMixesCount()
+* model.getMix()
+* model.insertMix()
+* model.deleteMix()
+* model.getLogicalSwitch()
+* model.setLogicalSwitch()
+* model.getCustomFunction()
+* model.setCustomFunction()
+* model.getOutput()
+* model.setOutput()
 
 <b>Module LCD</b>
-lcd.lock()
-lcd.clear()
-lcd.drawPoint()
-lcd.drawLine()
-lcd.drawRectangle()
-lcd.drawText()
-lcd.drawSwitch()
-lcd.drawPixmap()
-lcd.drawScreenTitle()
+* lcd.lock()
+* lcd.clear()
+* lcd.drawPoint()
+* lcd.drawLine()
+* lcd.drawRectangle()
+* lcd.drawText()
+* lcd.drawSwitch()
+* lcd.drawPixmap()
+* lcd.drawScreenTitle()
+
 <h1>Exemples</h1>
 
 <h2>Exemple 1: Delta mix</h2>
@@ -51,3 +52,4 @@ end
 
 return { input=inputs, output=outputs, run=run }
 </code></pre>
+
