@@ -1,4 +1,8 @@
-Exemple 1: Delta mix
+<h1>Listing of available functions</h1>
+
+<h1>Exemples</h1>
+
+<h2>Exemple 1: Delta mix</h2>
 
 <pre><code>local inputs = {
                  { "Aileron", SOURCE },
