@@ -1,13 +1,20 @@
 <h1>Listing of available functions</h1>
 
-<b>General functions</b>
-* getTime()
-* getVersion()
-* getValue()
-* playFile()
-* popupInput()
+<h2>General functions</h2>
+<b>getTime()</b>
+  Return the time since radio start in multiple of 10ms
 
-<b>Module Model</b>
+<b>getVersion()</b>
+  Return OpenTX version (i.e. 2.0)
+
+<b>getValue(source)</b>
+  Return the value of a source, where source maybe a constant (i.e. STICK_RUDDER) or a string (i.e. "altitude")
+
+<b>playFile()</b>
+
+<b>popupInput()</b>
+
+<h2>Module Model</h2>
 * model.getTimer()
 * model.setTimer()
 * model.getInputsCount()
