@@ -1,7 +1,7 @@
 Exemple 1: Delta mix
 
-`local inputs = {`
-                 `{ "Aileron", SOURCE },`
+`local inputs = {
+                 { "Aileron", SOURCE },`
                  `{ "Elevator", SOURCE },`
                  `{ "Ail. ratio", VALUE, -100, 100, 0 },`
                  `{ "Ele. ratio", VALUE, -100, 100, 0 }`
