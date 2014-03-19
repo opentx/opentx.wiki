@@ -22,11 +22,12 @@ lcd.lock()
 result = popupInput("Switch", event, swtch, -SWITCH_LAST, +SWITCH_LAST)
 lcd.drawSwitch(62, 24, swtch, 0);
 if result == "OK" then
-    # ... the user pressed Enter
-  elseif result == "CANCEL" then
-    # ... the user pressed Exit
-  else
-    swtch = result
+  # the user pressed Enter
+elseif result == "CANCEL" then
+  # the user pressed Exit
+else
+  swtch = result
+end
 </code></pre>
 
 <h2>Module Model</h2>
