@@ -65,7 +65,7 @@ end
 
 This example shows how to setup a single delta mix, with its configuration pages (2 sources with a weight on each).
 
-!media/snapshot_delta.png!
+!lua/snapshot_delta.png!
 
 <pre><code>local inputs = {
                  { "Aileron", SOURCE },
@@ -93,8 +93,8 @@ This is a template that I made for somebody who wanted to use a switch in order 
 
 The inserted lines in the mixes are named "A-CAL", which allows the user either to change the switch by calling again the Lua script with another switch, or to remove all inserted lines by selecting "---" as a switch.
 
-!media/snapshot_calib1.png!
-!media/snapshot_calib2.png!
+!lua/snapshot_calib1.png!
+!lua/snapshot_calib2.png!
 
 <pre><code>local swtch = 0
 
@@ -159,3 +159,4 @@ end
 return { init=init, run=run }
 </code></pre>
 
+<h2>Other examples</h2>
