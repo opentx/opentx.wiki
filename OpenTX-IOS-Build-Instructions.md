@@ -1,31 +1,38 @@
 The following instructions describe how to set up the build environment, retrieve the source code and lastly build OpenTX on a Apple IOS machine. 
 
-## INstall packages
+## Install packages
 
 To start with a number of tools and libraries have to be installed.  
 
 CrossPack AVR for OSX >> http://www.obdev.at/products/crosspack/index.html
 
-GCC-ARM tools >> https://launchpad.net/gcc-arm-embedded
+GCC-ARM tools >> https://launchpad.net/gcc-arm-embedded  
 Get gcc-arm-non...mac.tar.bz2
 
 Get Homebrew >>http://brew.sh
 
-Install homebrew by pasting this line in terminal (not as root) :
-ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
+Install homebrew by pasting this line in terminal (not as root) :  
 
-Installing PyQt4 on OSX 
+```text
+ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
+```
+Installing PyQt4 on OSX   
 http://www.noktec.be/python/how-to-install-pyqt4-on-osx
 
-Download SIP (configure, build and install according to link above)
+Download SIP (configure, build and install according to link above)  
 https://sourceforge.net/projects/pyqt/files/sip/sip-4.15.5/sip-4.15.5.tar.gz/download
 
-Download PyQt4
+Download PyQt4  
 https://sourceforge.net/projects/pyqt/files/PyQt4/PyQt-4.10.4/PyQt-mac-gpl-4.10.4.tar.gz/download
 
-To Build pyQT do not follow the guidance from http://www.noktec.be/python/how-to-install-pyqt4-on-osx instead do:
+To Build pyQT **do not** follow the guidance from http://www.noktec.be/python/how-to-install-pyqt4-on-osx  
 
-python configure-ng.py --sip /opt/local/Library/Frameworks/Python.framework/Versions/2.7/bin/sip (SIP might require tweaking on your system)
+instead do:
+
+```text
+python configure-ng.py --sip /opt/local/Library/Frameworks/Python.framework/Versions/2.7/bin/sip
+```
+(SIP might require tweaking on your system)
 
 This is what you need to install to build binaries 
 **The simulators do not build yet**
