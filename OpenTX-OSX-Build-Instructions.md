@@ -4,19 +4,29 @@ The following instructions describe how to set up the build environment, retriev
 
 To start with a number of tools and libraries have to be installed.  
 
-CrossPack AVR for OSX >> http://www.obdev.at/products/crosspack/index.html
-
-GCC-ARM tools >> https://launchpad.net/gcc-arm-embedded  
+### GCC-ARM tools >> https://launchpad.net/gcc-arm-embedded  
 Get gcc-arm-non...mac.tar.bz2
 
-Get Homebrew >>http://brew.sh
+double click to expand 
+Then in a terminal window 
+```text
+sudo  mv -v gcc-arm-none-eabi-4_8-2013q4/ /usr/local/bin/gcc-arm-none-eabi/
+```
+Alter the path (the command is for BASH, you will need to adapt for other shells)
+```text
+echo 'export PATH=$PATH:/usr/local/bin/gcc-arm-none-eabi/'  >> ~/.bash_profile
+```
+
+### CrossPack AVR for OSX >> http://www.obdev.at/products/crosspack/index.html
+
+### Get & install Homebrew >>http://brew.sh
 
 Install homebrew by pasting this line in terminal (not as root) :  
 
 ```text
 ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 ```
-Installing PyQt4 on OSX   
+### Installing PyQt4 on OSX
 http://www.noktec.be/python/how-to-install-pyqt4-on-osx
 
 Download SIP (configure, build and install according to link above)  
