@@ -16,6 +16,8 @@
 
 [[OpenTX Linux Build Instructions]]
 
+[[OpenTX IOS Build Instructions]]
+
 [[OpenTX Windows Build Instructions]]
 
 [[OpenTX Compilation Options]]
