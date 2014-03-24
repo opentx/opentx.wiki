@@ -27,12 +27,8 @@ To Build pyQT do not follow the guidance from http://www.noktec.be/python/how-to
 
 python configure-ng.py --sip /opt/local/Library/Frameworks/Python.framework/Versions/2.7/bin/sip (SIP might require tweaking on your system)
 
-after having installed SIP
-
-I can make openTX and make PCB=TARANIS
-
 This is what you need to install to build binaries 
-The simulators do not build yet.
+**The simulators do not build yet**
 
 ## Prepare the source code
 Navigate to wherever you want to store the source code. Issue the following command (it will take quite a while to complete):
@@ -61,7 +57,7 @@ Command|Note
 :---|:---
 ``make`` | This builds in a loadable 9x binary file (opentx.bin) with default selections
 ``make PCB=TARANIS``|This builds a loadable Taranis binary file
-``make simu`` | **Does not work yet** This results in an executable 9x simulator that can be started on the PC. To start it enter ``./simu``
+``make simu`` | **This does not work yet!** This results in an executable 9x simulator that can be started on the PC. To start it enter ``./simu``
 ``make simu TRANSLATIONS=SE`` | This results in an executable 9x simulator with Swedish texts that can be started on the PC. Enter ``./simu`` to start it
 ``make simu PCB=TARANIS`` | This results in an executable Taranis simulator that can be started on the PC. To start it enter ``./simu``
 ``make clean`` | Remove compiled files and directories. Good to use when you have messed something up and want a clean start
