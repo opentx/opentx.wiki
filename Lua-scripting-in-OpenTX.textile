@@ -87,7 +87,7 @@ end
 return { input=inputs, output=outputs, run=run }
 </code></pre>
 
-<h2>Exemple 2: Generic Template</h2>
+<h2>Example 2: Generic Template</h2>
 
 This is a template that I made for somebody who wanted to use a switch in order to check the limits of each channel (without any dual rates, expos, offsets etc. applied).
 
