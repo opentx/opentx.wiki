@@ -59,9 +59,9 @@ end
 <b>lcd.drawPixmap()</b>
 <b>lcd.drawScreenTitle()</b>
 
-<h1>Exemples</h1>
+<h1>Examples</h1>
 
-<h2>Exemple 1: Delta mix</h2>
+<h2>Example 1: Delta mix</h2>
 
 This example shows how to setup a single delta mix, with its configuration pages (2 sources with a weight on each).
 
