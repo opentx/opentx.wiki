@@ -1,24 +1,15 @@
-_Brief notes only until I figure out how it all works -- gruvin._
-
-I'm building on OS X 10.7 (Lion). That means my OS is 'too new' for most binary installers of most development libraries -- including Qt4.7.4, who's binary distro only supports up to OS X 10.6, still. *yawn* So it's good old 'compile your own' Unix methods being employed here.
-
-**The biggest challenge** we seem to have right now is getting Qt et al to bundle their shared libraries into a final project that doesn't just crash out when launched. This may be an OS X Lion issue only -- I have no way to test, yet.
-
-That said, Companion will run happily on OS X Lion, if the following procedure is followed in full. Allow up to three hours for the first time you go through this though -- because Qt takes a long, long time to compile.
-
 ##Prerequisites
 
 You will need ...
- * [http://developer.apple.com/xcode/index.php Xcode 4] (Apple Developer Tools)
- * [http://qt.nokia.com/ Qt] (v4.7.4)
- * [http://xerces.apache.org/ Apache Xerces-C++] (v2.8.0)
+ * Apple Xcode
+ * [http://qt.nokia.com/ Qt] (v4.8.4 or later)
+ * [http://xerces.apache.org/] Apache Xerces-C++ (v2.8.0)
  * [cmake](http://www.cmake.org)
+ * [Codesynthesis XSD] (http://www.codesynthesis.com/products/xsd/)
 
 ###Installing Xcode
 
-If you're doing any source compiling or code development on your Mac, then you already have Xcode. If not, you can get started by registering at the [ Apple Developer Site](http://developer.apple.com/devcenter/mac/index.action). Alternatively, you can also obtain Xcode 4 from the Apple App Store.
-
-Xcode 4 is a rather large (4GB!) download. I believe it's free for OS X development, which is what we need here. If not mistaken, you only have to pay an annual membership fee to get the iOS development library. _Somebody check me on this? I'm a paid up member, so not sure._
+Simply get it from the Mac App store, it's free.
  
 ###Installing Qt
 
@@ -38,6 +29,12 @@ MacPorts to the rescue again ...
 sudo port install xercesc
 ```
 
+###Installing Codesynthesis XSD
+
+ * Download [XSD 3.3 for mac] http://www.codesynthesis.com/download/xsd/3.3/macosx/i686/xsd-3.3.0-i686-macosx.tar.bz2
+ * Extract the downloaded archive
+ * Move the extracted folder to /opt/local (you will need to authenticate).
+
 ###Installing CMAKE
 
 MacPorts to the rescue yet again ...
@@ -51,14 +48,15 @@ sudo port install cmake
 
 Finally, we're ready to grab the source files and build Companion itself.
 
-###Check out the Companion source
+###Check out the OpenTX source
 
-See the [project's Source page](http://code.google.com/p/companion9x/source/checkout), as provided by Googlecode.
+Install a git client ( [Atlassian SourceTree] (http://www.sourcetreeapp.com/) is a good choice)
+Go to the [project's Source page](https://github.com/opentx/opentx) and clone the repository into a folder on your hard drive.
 
 ###Prepare a Makefile using CMAKE
 
 ```text
-cd companion9x/trunk/src
+cd opentx/companion/src
 cmake -G 'Unix Makefiles'
 ```
 
