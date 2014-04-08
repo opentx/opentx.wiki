@@ -19,8 +19,6 @@ I used [MacPorts] (http://www.macports.org/) ...
 sudo port install qt4-mac
 ```
 
-*NOTE*: At this stage, we are not set up to be able to use Qt in frameworks mode. Despite Qt's [documentation to the contrary](http://doc.trolltech.com/4.7/deployment-mac.html), MacPorts does NOT in fact build the Qt-frameworks version by default. So we're OK.
-
 ###Installing Apache Xerces-C++
 
 MacPorts to the rescue again ...
@@ -42,7 +40,6 @@ MacPorts to the rescue yet again ...
 ```text
 sudo port install cmake
 ```
-
 
 ##Building Companion
 
