@@ -2,9 +2,9 @@
 
 You will need ...
  * Apple Xcode
- * [http://qt.nokia.com/ Qt] (v4.8.4 or later)
- * [http://xerces.apache.org/] Apache Xerces-C++ (v2.8.0)
- * [cmake](http://www.cmake.org)
+ * [Qt] (http://qt.digia.com/) (v4.8.4 or later)
+ * [Apache Xerces-C++] (http://xerces.apache.org/) (v2.8.0)
+ * [cmake] (http://www.cmake.org)
  * [Codesynthesis XSD] (http://www.codesynthesis.com/products/xsd/)
 
 ###Installing Xcode
@@ -13,7 +13,7 @@ Simply get it from the Mac App store, it's free.
  
 ###Installing Qt
 
-I used [MacPorts](http://www.macports.org/) ...
+I used [MacPorts] (http://www.macports.org/) ...
 
 ```text
 sudo port install qt4-mac
@@ -31,7 +31,7 @@ sudo port install xercesc
 
 ###Installing Codesynthesis XSD
 
- * Download [XSD 3.3 for mac] http://www.codesynthesis.com/download/xsd/3.3/macosx/i686/xsd-3.3.0-i686-macosx.tar.bz2
+ * Download [XSD 3.3 for mac] (http://www.codesynthesis.com/download/xsd/3.3/macosx/i686/xsd-3.3.0-i686-macosx.tar.bz2)
  * Extract the downloaded archive
  * Move the extracted folder to /opt/local (you will need to authenticate).
 
@@ -51,7 +51,7 @@ Finally, we're ready to grab the source files and build Companion itself.
 ###Check out the OpenTX source
 
 Install a git client ( [Atlassian SourceTree] (http://www.sourcetreeapp.com/) is a good choice)
-Go to the [project's Source page](https://github.com/opentx/opentx) and clone the repository into a folder on your hard drive.
+Go to the [project's Source page] (https://github.com/opentx/opentx) and clone the repository into a folder on your hard drive.
 
 ###Prepare a Makefile using CMAKE
 
