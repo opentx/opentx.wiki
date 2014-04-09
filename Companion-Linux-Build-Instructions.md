@@ -4,6 +4,7 @@ It also means that **you have to install the OpenTX firmware build chain before 
 
 ## Install Build Toolchain
 You need to retrieve the following products ...
+ * subversion 
  * git
  * gcc-c++
  * [QT v4.8](http://qt-project.org/downloads/)
@@ -16,12 +17,12 @@ You need to retrieve the following products ...
 ### Retrieve the following packages on Fedora 
 On Fedora the following command retrieves all the needed packages
 ```text
-sudo yum install git qt qt-devel cmake patch xsd gcc-c++ SDL-devel phonon phonon-devel
+sudo yum install git svn qt qt-devel cmake patch xsd gcc-c++ SDL-devel phonon phonon-devel
 ```
 ### Retrive the following packages on Ubuntu or Mint
 On the Debian based distributions, the following command retrieves all the needed packages (note: A few are probably not needed anymore. ruby and libqtwebkit-dev are removal candidates. But they will not hurt)
 ```text
-sudo apt-get install git gcc-avr avr-libc avrdude build-essential ruby libqtcore4  libqt4-dev qt4-qmake g++ cmake libxerces-c-dev xsdcxx libsdl1.2-dev libusb-1.0-0 libphonon-dev phonon libqtwebkit-dev
+sudo apt-get install git subversion gcc-avr avr-libc avrdude build-essential ruby libqtcore4  libqt4-dev qt4-qmake g++ cmake libxerces-c-dev xsdcxx libsdl1.2-dev libusb-1.0-0 libphonon-dev phonon libqtwebkit-dev
 ```
 ## Set up the source code tree structure
 Navigate to wherever you want to store the source code. Issue the following command (it will take quite a while to complete):
