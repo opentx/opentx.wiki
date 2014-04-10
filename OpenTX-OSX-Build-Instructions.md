@@ -14,7 +14,7 @@ sudo  mv -v gcc-arm-none-eabi-4_8-2013q4/ /usr/local/bin/gcc-arm-none-eabi/
 ```
 Alter the path (the command is for BASH, you will need to adapt for other shells)
 ```text
-echo 'export PATH=$PATH:/usr/local/bin/gcc-arm-none-eabi/'  >> ~/.bash_profile
+echo 'export PATH=$PATH:/usr/local/bin/gcc-arm-none-eabi/bin/'  >> ~/.bash_profile
 ```
 
 ### CrossPack AVR for OSX >> http://www.obdev.at/products/crosspack/index.html
