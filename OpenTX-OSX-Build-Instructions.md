@@ -4,19 +4,6 @@ The following instructions describe how to set up the build environment, retriev
 
 To start with a number of tools and libraries have to be installed.  
 
-### GCC-ARM tools >> https://launchpad.net/gcc-arm-embedded  
-Get gcc-arm-non...mac.tar.bz2
-
-double click to expand 
-Then in a terminal window 
-```text
-sudo  mv -v gcc-arm-none-eabi-4_8-2013q4/ /usr/local/bin/gcc-arm-none-eabi/
-```
-Alter the path (the command is for BASH, you will need to adapt for other shells)
-```text
-echo 'export PATH=$PATH:/usr/local/bin/gcc-arm-none-eabi/bin/'  >> ~/.bash_profile
-```
-
 ### CrossPack AVR for OSX >> http://www.obdev.at/products/crosspack/index.html
 
 ### Get & install Homebrew >>http://brew.sh (this is to install qmake)
@@ -28,6 +15,16 @@ ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 ```
 Answer 'yes' to xCode command line tools installation (you might have to install xCode on your system)
 It is apple IDE a great tool which is free
+
+### GCC-ARM tools
+
+In a terminal window 
+```text
+brew tap PX4/homebrew-px4
+brew update
+brew install gcc-arm-none-eabi
+```
+(Instructions copied from [ArduPilot](http://dev.ardupilot.com/wiki/building-px4-with-make-on-mac/))
 
 ### Installing PyQt4 on OSX
 http://www.noktec.be/python/how-to-install-pyqt4-on-osx
