@@ -80,6 +80,11 @@ git checkout next
 ```
 
 ## Build OpenTX Firmware
+First go to the source directory:
+```text
+cd radio/src
+```
+
 Command|Note
 :---|:---
 ``make`` | This builds in a loadable 9x binary file (opentx.bin) with default selections
