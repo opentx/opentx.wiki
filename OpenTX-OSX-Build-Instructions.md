@@ -6,7 +6,8 @@ To start with a number of tools and libraries have to be installed.
 
 ### CrossPack AVR for OSX >> http://www.obdev.at/products/crosspack/index.html
 
-### Get & install Homebrew >>http://brew.sh (this is to install qmake)
+### Get & install Homebrew >>http://brew.sh
+(this is to install qmake, the arm compiler, and pyqt)
 
 Install homebrew by pasting this line in terminal (not as root) :  
 
@@ -27,34 +28,14 @@ brew install gcc-arm-none-eabi
 (Instructions copied from [ArduPilot](http://dev.ardupilot.com/wiki/building-px4-with-make-on-mac/))
 
 ### Installing PyQt4 on OSX
-http://www.noktec.be/python/how-to-install-pyqt4-on-osx
-
-Download SIP (configure, build and install according to link above)  
-https://sourceforge.net/projects/pyqt/files/sip/sip-4.15.5/sip-4.15.5.tar.gz/download
-
-Download PyQt4  
-https://sourceforge.net/projects/pyqt/files/PyQt4/PyQt-4.10.4/PyQt-mac-gpl-4.10.4.tar.gz/download
-
-To install SIP, go were you have downloaded the sip tar.gz and enter the folder and do 
+In a terminal window 
 ```text
-python configure.py -d /Library/Python/2.7/site-packages --arch x86_64
+brew install pyqt
 ```
-To Build pyQT **do not** follow the guidance from http://www.noktec.be/python/how-to-install-pyqt4-on-osx  
+This will install pyqt and sip, which it pyqt depends on.
 
-instead do:
+This is what you need to install to build binaries
 
-```text
-python configure-ng.py
-```
-(SIP might require tweaking on your system)
-then 
-```text
-make
-sudo make install
-```
-
-
-This is what you need to install to build binaries 
 **The simulators do not build yet**
 
 ## Prepare the source code
