@@ -32,7 +32,7 @@ In a terminal window
 ```text
 brew install pyqt
 ```
-This will install pyqt and sip, which it pyqt depends on.
+This will install pyqt and sip, which pyqt depends on.
 
 This is what you need to install to build binaries
 
