@@ -1,3 +1,8 @@
+
+<hr>
+<b>Documentatinon for Lua scripting is currently under development, a working version can be found "here":https://github.com/projectkk2glider/opentx/wiki/Lua-scripting-in-OpenTX</b>
+<hr>
+
 <h1>Listing of available functions</h1>
 
 <h2>General functions</h2>
@@ -77,8 +82,8 @@ This example shows how to setup a single delta mix, with its configuration pages
 local outputs = { "Elv1", "Elv2" }
 
 local function run(input1, input2, ratio1, ratio2)
-  value1 = (getValue(input1) * ratio1) / 100
-  value2 = (getValue(input2) * ratio2) / 100
+  value1 = (input1 * ratio1) / 100   --update: getValue() not needed anymore since 4/22/14 nightly
+  value2 = (input2 * ratio2) / 100
   elevon1 = value1 + value2
   elevon2 = value1 - value2
   return elevon1, elevon2
