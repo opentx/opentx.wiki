@@ -19,7 +19,7 @@ On Fedora the following command retrieves all the needed packages
 ```text
 sudo yum install git svn qt qt-devel cmake patch xsd gcc-c++ SDL-devel phonon phonon-devel
 ```
-### Retrive the following packages on Ubuntu or Mint
+### Retrieve the following packages on Ubuntu or Mint
 On the Debian based distributions, the following command retrieves all the needed packages (note: A few are probably not needed anymore. ruby and libqtwebkit-dev are removal candidates. But they will not hurt)
 ```text
 sudo apt-get install git subversion gcc-avr avr-libc avrdude build-essential ruby libqtcore4  libqt4-dev qt4-qmake g++ cmake libxerces-c-dev xsdcxx libsdl1.2-dev libusb-1.0-0 libphonon-dev phonon libqtwebkit-dev
@@ -115,6 +115,15 @@ then execute
 
 ```text
 sudo restart udev
+```
+
+##Setup SAM-BA for communicating with Sky9x / 9XR-PRO boards on 64bits Fedora
+```text
+sudo yum install tk libX11.i686 libXScrnSaver.i686 libXft.i686
+wget http://downloads.open-tx.org/tools/sam-ba/sam-ba_2.11.zip
+unzip sam-ba_2.11.zip
+cd sam-ba_cdc_cdc_linux/
+./sam-ba 
 ```
 
 ##Joystick support
