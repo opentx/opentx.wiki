@@ -117,7 +117,7 @@ then execute
 sudo restart udev
 ```
 
-##Setup SAM-BA for communicating with Sky9x / 9XR-PRO boards on 64bits Fedora
+##Setup SAM-BA for Sky9x / 9XR-PRO boards on 64bits Fedora
 ```text
 sudo yum install tk libX11.i686 libXScrnSaver.i686 libXft.i686
 wget http://downloads.open-tx.org/tools/sam-ba/sam-ba_2.11.zip
