@@ -24,4 +24,11 @@
 
 [[Taranis Hardware Debugging]]
 
-[[Lua scripting in OpenTX]]
+[[Lua Scripting in OpenTX]]<br>
+&nbsp;&nbsp;[[Lua Model Scripts]]<br>
+&nbsp;&nbsp;[[Lua One-time Scripts]]<br>
+&nbsp;&nbsp;[[Lua Script Reference]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Lua General Functions]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Lua Model Functions]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Lua Display Functions]]<br>
+&nbsp;&nbsp;[[Lua Script Examples]]
