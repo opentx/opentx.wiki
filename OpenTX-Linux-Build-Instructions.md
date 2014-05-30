@@ -53,7 +53,7 @@ The reason is that the ARM tool chain is 32-bit. For 64 bit system, 32 bit libc 
 Here is a link to get you going: [How to use the Mentor Graphics Sourcery ARM toolchain on 64-bit Debian Wheezy](http://www.tomjstokes.com/2013/08/07/how-to-use-the-mentor-graphics-sourcery-arm-toolchain-on-64-bit-debian-wheezy/)
 
 A better option is probably to install an alternative build of the 64 bit ARM tool chain. The source for the tools are the same, it is just the packaging that differs. There are reports of this method working,  but it has not been tested by the OpenTX team:
-[Alternative ARM toolchain] (https://launchpad.net/~terry.guo/+archive/gcc-arm-embeddedWhen) 
+[Alternative ARM toolchain] (https://launchpad.net/~terry.guo/+archive/gcc-arm-embedded) 
 
 When you have installed the needed libraries, or if you are on a 32-bit Linux system, you should get the following version info:
 
