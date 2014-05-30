@@ -48,9 +48,14 @@ If you are using a 64 bit Linux you will get the following error message:
 -bash: /opt/arm-2013.05/bin/arm-none-eabi-gcc: No such file or directory
 ```
 
-The reason is that the ARM tool chain is 32-bit. For 64 bit system, 32 bit libc and libncurses are required to run the ARM tools. Installing these 32-bit libraries on 64-bit Linux is outside of the scope of this tutorial. Here is a link to get you going: [How to use the Mentor Graphics Sourcery ARM toolchain on 64-bit Debian Wheezy](http://www.tomjstokes.com/2013/08/07/how-to-use-the-mentor-graphics-sourcery-arm-toolchain-on-64-bit-debian-wheezy/)
+The reason is that the ARM tool chain is 32-bit. For 64 bit system, 32 bit libc and libncurses are required to run the ARM tools. Installing these 32-bit libraries on 64-bit Linux is outside of the scope of this tutorial.
 
-When you have installed the needed 32-bit libraries, or if you are on a 32-bit Linux system, you should get the following version info:
+Here is a link to get you going: [How to use the Mentor Graphics Sourcery ARM toolchain on 64-bit Debian Wheezy](http://www.tomjstokes.com/2013/08/07/how-to-use-the-mentor-graphics-sourcery-arm-toolchain-on-64-bit-debian-wheezy/)
+
+A better option is probably to install an alternative build of the 64 bit ARM tool chain. The source for the tools are the same, it is just the packaging that differs. There are reports of this method working,  but it has not been tested by the OpenTX team:
+[Alternative ARM toolchain] (https://launchpad.net/~terry.guo/+archive/gcc-arm-embeddedWhen) 
+
+When you have installed the needed libraries, or if you are on a 32-bit Linux system, you should get the following version info:
 
 ```text
 arm-none-eabi-gcc (GNU Tools for ARM Embedded Processors) 4.7.4 20130913 (release) [ARM/embedded-4_7-branch revision 202601]
