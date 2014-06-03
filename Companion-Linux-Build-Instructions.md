@@ -30,7 +30,7 @@ At the time of writing cmake 2.8.12 is not included in the Debian/Ubuntu/Mint re
 cmake -version
 ```
 
-If the result is less than 2.8.11 you need to do the following
+If the result is less than 2.8.12 you need to do the following
 
 ```text
 wget http://www.cmake.org/files/v2.8/cmake-2.8.12.tar.gz
