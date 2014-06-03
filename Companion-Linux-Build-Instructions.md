@@ -24,6 +24,28 @@ On the Debian based distributions, the following command retrieves all the neede
 ```text
 sudo apt-get install git subversion gcc-avr avr-libc avrdude build-essential ruby libqtcore4  libqt4-dev qt4-qmake g++ cmake libxerces-c-dev xsdcxx libsdl1.2-dev libusb-1.0-0 libphonon-dev phonon libqtwebkit-dev
 ```
+### Install cmake 2.8.12
+At the time of writing cmake 2.8.12 is not included in the Debian/Ubuntu/Mint repositories. The Companion build however requires at least this version. It will no doubt be available soon, but until then, you have to build it manually. Start by checking your installed version:
+```text
+cmake -version
+```
+
+If the result is less than 2.8.11 you need to do the following
+
+```text
+wget http://www.cmake.org/files/v2.8/cmake-2.8.12.tar.gz
+tar xzf cmake-2.8.12.tar.gz
+cd cmake-2.8.12
+./configure --prefix=/opt/cmake
+make
+make install
+```
+
+Check the version again to establish that you have really installed version 2.8.12
+```text
+cmake -version
+```
+
 ## Set up the source code tree structure
 Navigate to wherever you want to store the source code. Issue the following command (it will take quite a while to complete):
 
