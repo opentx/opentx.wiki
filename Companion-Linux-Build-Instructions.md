@@ -38,7 +38,7 @@ tar xzf cmake-2.8.12.tar.gz
 cd cmake-2.8.12
 ./configure --prefix=/opt/cmake
 make
-make install
+sudo make install
 ```
 
 Check the version again to establish that you have really installed version 2.8.12
