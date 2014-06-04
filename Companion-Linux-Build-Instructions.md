@@ -36,7 +36,7 @@ If the result is less than 2.8.12 you need to do the following
 wget http://www.cmake.org/files/v2.8/cmake-2.8.12.tar.gz
 tar xzf cmake-2.8.12.tar.gz
 cd cmake-2.8.12
-./configure --prefix=/opt/cmake
+./configure
 make
 sudo make install
 ```
