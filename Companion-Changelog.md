@@ -1,3 +1,32 @@
+###Version 2.0.0
+
+* A large number of bugs fixed related to application settings. 
+* Model edit dialog rewritten and improved. 
+* Model Wizard function added 
+* Icon themes introduced. Five themes available. 
+* Icons scalable in four different sizes. 
+* About dialog rewritten and improved.
+* Contributors dialog rewritten and improved. 
+* Splash screen editor rewritten and improved. 
+* Settings dialog split up in it's logical parts. 
+* Writing of eeprom data for other firmware types than OpenTX removed.
+* Support introduced for copying firmware to radios with bootloaders. 
+* Support for 9XR Pro transmitter. 
+* Support for Taranis Plus transmitter. 
+* OpenTX terminology updated and corrected. 
+* Functionality for burning firmware, reading and writing settings improved and updated. 
+* Numerous GUI improvements in all unlisted areas. 
+* Finish language support added. 
+* Dutch language support added (currently disabled since the contributor gave up before he finished the translation) 
+* Introduced consistent functionality for adding and handling radio profiles. A number of bugs corrected in this area. 
+* Introduced support for OpenTX 2.0 eeprom format and conversion from earlier formats. 
+* Two separate OpenTX simulators combined into one. 
+* OpenTX Simulator split off into separate application. 
+* Icon support and installation on Linux corrected (it did not work at all on Ubuntu and derivatives) 
+* New application icon. 
+* Splash screen handling corrected on Linux (the Splash screen would never display). 
+* And a lot of other improvements lost in the mist of time... 
+
 ###Version 1.52
 
 * Fix crash when writing certain EEPROMS
