@@ -27,12 +27,13 @@ brew install gcc-arm-none-eabi
 ```
 (Instructions copied from [ArduPilot](http://dev.ardupilot.com/wiki/building-px4-with-make-on-mac/))
 
-### Installing PyQt4 on OSX
+### Installing Python and PyQt4 on OSX
 In a terminal window 
 ```text
+brew install python
 brew install pyqt
 ```
-This will install pyqt and sip, which pyqt depends on.
+This will install python, pyqt and sip, which pyqt depends on.
 
 This is what you need to install to build binaries
 
