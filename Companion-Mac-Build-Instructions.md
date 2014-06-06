@@ -3,6 +3,7 @@
 You will need ...
  * Apple Xcode
  * [Qt] (http://qt.digia.com/) (v4.8.4 or later)
+ * [PyQt4 Python Qt4 binding]
  * [Apache Xerces-C++] (http://xerces.apache.org/) (v2.8.0)
  * [cmake] (http://www.cmake.org)
  * [Codesynthesis XSD] (http://www.codesynthesis.com/products/xsd/)
@@ -16,7 +17,7 @@ Simply get it from the Mac App store, it's free.
 I used [MacPorts] (http://www.macports.org/) ...
 
 ```text
-sudo port install qt4-mac
+sudo port install qt4-mac py-pyqt4
 ```
 
 ###Installing Apache Xerces-C++
