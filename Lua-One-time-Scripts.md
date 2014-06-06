@@ -57,7 +57,7 @@ end
 
 local function run(event)
   lcd.lock()
-  result = popupInput("Switch", event, swtch, -SW_Last, SW_Last)
+  result = popupInput("Switch", event, swtch, -SWSRC_LAST, SWSRC_LAST)
   lcd.drawSwitch(62, 24, swtch, 0);
   if result == "OK" then
     removeTemplate()
