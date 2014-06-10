@@ -15,10 +15,31 @@ Simply get it from the Mac App store, it's free.
  
 ###Installing Qt
 
-I used [MacPorts] (http://www.macports.org/) ...
+You can use [MacPorts] (http://www.macports.org/) but in order for Companion to play back sounds then Qt must be configured with "phonon" and "phonon backend" support. By default the MacPorts version does not.
 
+Edit the "Portfile":
 ```text
-sudo port install qt4-mac py-pyqt4
+sudo port edit qt4-mac
+```
+
+Change the configure options from:
+
+_-no-phonon_
+_-no-phonon-backend_
+
+To:
+
+_-phonon_
+_-phonon-backend_
+
+Now install your edited version:
+```text
+sudo port install qt4-mac
+```
+
+And the python binding:
+```text
+sudo port install py-pyqt4
 ```
 
 ###Installing Apache Xerces-C++
