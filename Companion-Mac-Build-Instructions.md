@@ -6,6 +6,7 @@ You will need ...
  * PyQt4 Python Qt4 binding
  * [Apache Xerces-C++] (http://xerces.apache.org/) (v2.8.0)
  * [cmake] (http://www.cmake.org)
+ * Atmel avr-gcc
  * [Codesynthesis XSD] (http://www.codesynthesis.com/products/xsd/)
 
 ###Installing Xcode
@@ -34,12 +35,12 @@ sudo port install xercesc
  * Extract the downloaded archive
  * Move the extracted folder to /opt/local (you will need to authenticate).
 
-###Installing CMAKE
+###Installing CMAKE and avr-gcc
 
 MacPorts to the rescue yet again ...
 
 ```text
-sudo port install cmake
+sudo port install cmake avr-gcc
 ```
 
 ##Building Companion
