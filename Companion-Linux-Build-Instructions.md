@@ -13,6 +13,8 @@ You need to retrieve the following products ...
  * [xsd 3.3](http://www.codesynthesis.com/projects/xsd)
  * [SDL v1.2](http://www.libsdl.org/)
  * [Phonon](http://phonon.kde.org/)
+ * [Python](http://www.python.org/)
+ * [PyQt4]
 
 ### Retrieve the following packages on Fedora 
 On Fedora the following command retrieves all the needed packages
@@ -22,7 +24,7 @@ sudo yum install git svn qt qt-devel cmake patch xsd gcc-c++ SDL-devel phonon ph
 ### Retrieve the following packages on Ubuntu or Mint
 On the Debian based distributions, the following command retrieves all the needed packages (note: A few are probably not needed anymore. ruby and libqtwebkit-dev are removal candidates. But they will not hurt)
 ```text
-sudo apt-get install git subversion gcc-avr avr-libc avrdude build-essential ruby libqtcore4  libqt4-dev qt4-qmake g++ cmake libxerces-c-dev xsdcxx libsdl1.2-dev libusb-1.0-0 libphonon-dev phonon libqtwebkit-dev
+sudo apt-get install git subversion gcc-avr avr-libc avrdude build-essential ruby libqtcore4  libqt4-dev qt4-qmake g++ cmake libxerces-c-dev xsdcxx libsdl1.2-dev libusb-1.0-0 libphonon-dev phonon libqtwebkit-dev python-qt4 python-qt4-dev
 ```
 ### Install cmake 2.8.12
 At the time of writing cmake 2.8.12 is not included in the Debian/Ubuntu/Mint repositories. The Companion build however requires at least this version. It will no doubt be available soon, but until then, you have to build it manually. Start by checking your installed version:
