@@ -14,7 +14,7 @@ You need to retrieve the following products ...
  * [SDL v1.2](http://www.libsdl.org/)
  * [Phonon](http://phonon.kde.org/)
  * [Python](http://www.python.org/)
- * [PyQt4]
+ * [PyQt4](http://www.riverbankcomputing.co.uk/software/pyqt/intro)
 
 ### Retrieve the following packages on Fedora 
 On Fedora the following command retrieves all the needed packages
