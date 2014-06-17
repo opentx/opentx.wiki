@@ -10,7 +10,7 @@
 * Fixed haptic repeat in custom functions not exported by Companion
 * Fixed that the Companion file transfer dialog did not close automatically
 * Fixed Default audio volume at zero when creating new Models and Settings file
-* Fixed that 6 Position Switch values changed from S21..S26 to !L32 when downloading from Tx
+* Fixed that all 6 Position Switch values changed to !L32 when downloading from Tx
 * Fixed EEPROM Backup/Restore problem on 9X128 (variant not used correctly)
 * New Taranis start screens added to library
 * Fixed that channel limits went up to 150% when extended limits were enabled
