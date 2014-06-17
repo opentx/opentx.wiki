@@ -1,3 +1,11 @@
+###Version 2.0.2
+
+* OSX Package available.
+
+###Version 2.0.1
+
+* TBD 
+
 ###Version 2.0.0
 
 * A large number of bugs fixed related to application settings. 
