@@ -17,7 +17,6 @@
 * Model edit fix: Offset in Taranis Inputs was missing
 * Fixed A3 and A4 V2 value bug in Logical Switches (Companion only)
 * Fixed faulty import of inputs when profile were Taranis and EEPROM were 9X
-* 
 * Cosmetics fixes (Translations, Spelling etc.)
 
 
