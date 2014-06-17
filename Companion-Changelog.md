@@ -1,10 +1,33 @@
 ###Version 2.0.2
 
 * OSX Package available.
+* Removed possibility for model name buffer overflow in Wizard
+* Fixed accidental mouse wheel scrolling with the mouse over input fields (QT problem)
+* Fixed disappearing global variables after Companion edit
+* Fixed faulty cross trim display in Companion model edit
+* Added all curve types to stock 9X M128
+* Fix for curve values corruption in Companion model editor (Only Taranis worked)
+* Fixed haptic repeat in custom functions not exported by Companion
+* Fixed that the Companion file transfer dialog did not close automatically
+* Fixed Default audio volume at zero when creating new Models and Settings file
+* Fixed that 6 Position Switch values changed from S21..S26 to !L32 when downloading from Tx
+* Fixed EEPROM Backup/Restore problem on 9X128 (variant not used correctly)
+* New Taranis start screens added to library
+* Fixed that channel limits went up to 150% when extended limits were enabled
+* Model edit fix: Offset in Taranis Inputs was missing
+* Fixed A3 and A4 V2 value bug in Logical Switches (Companion only)
+* Fixed faulty import of inputs when profile were Taranis and EEPROM were 9X
+* 
+* Cosmetics fixes (Translations, Spelling etc.)
+
 
 ###Version 2.0.1
 
-* TBD 
+* Fixed problem where Companion 2 would hang while opening certain 1.52 eepe files.
+* Fixed that Sky9x transmitters where not recognized by Companion 2.0.0
+* The Wizard can no longer create single servo elevon setups (an impossible setup)
+* Correction for timer countdown beep not handled correctly
+* Cosmetics fixes (Translations, Spelling etc.)
 
 ###Version 2.0.0
 
