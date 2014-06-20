@@ -3,11 +3,16 @@ OpenTX 2.0 added support for Lua (current version 5.2.2) user scripts.
 Lua is a lightweight multi-paradigm programming language designed as a scripting language. More at [Wikipedia](http://en.wikipedia.org/wiki/Lua_%28programming_language%29)
 
 
-There are two types of Lua scripts used in openTX:
-* **Model scripts** - these are run periodically and continuously, similar to mixers
-* **One-time scripts** - these run one time when user selects/executes them from the menu
+There are several types of Lua scripts used in openTX. More general information about Lua scripts can be found on page http://www.open-tx.org/lua-instructions.html
 
-Lua scripts must be placed on SD card in folder `/SCRIPTS` and have an extension `.lua`. Maximum Lua script file name length is TODO characters.
+Lua scripts must be placed on SD card in correct folders and have an extension `.lua`. Maximum Lua script file name length is TODO characters.
+The script folders have been reorganized in OpenTX 2.0.3. The folder structure looks like this:
+* `/SCRIPTS/WIZARD/` - For the Wizard script
+* `/SCRIPTS/MIXES/` - For model scripts
+* `/SCRIPTS/FUNCTIONS/` - For function scripts
+* `/SCRIPTS/«modelname»/telemXX.lua` - For telemetry scripts (planned for 2.0.4) 
+* `/SCRIPTS/TEMPLATES/` - For template scripts
+
 
 Documentation is divided into sub-pages:
 * [[Lua Model Scripts]] describes continuously running model scripts
