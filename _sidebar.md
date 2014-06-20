@@ -32,3 +32,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[[Lua Model Functions]]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[[Lua Display Functions]]<br>
 &nbsp;&nbsp;[[Lua Script Examples]]
+
+[[OpenTX USB Joystick]]
