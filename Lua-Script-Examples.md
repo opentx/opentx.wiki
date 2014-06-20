@@ -84,6 +84,7 @@ Setup screens:
 
 ![ff](media/lua/ex1_4.png)
 
+This script must be placed onto SD card into folder `/SCRIPTS/MIXES/`. Script must be activated and its inputs and outputs set in `Model settings` `Custom scripts` page.
 
 This example shows battery voltage (A2) is 11.2 Volts, detected cell count was 3 and calculated voltage for one cell is 3.73 Volts. Script output Vcel is multiplied by 10, so 3.73V is outputted as 37.3.
 
