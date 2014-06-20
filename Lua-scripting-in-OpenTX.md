@@ -17,7 +17,9 @@ The script folders have been reorganized in OpenTX 2.0.3. The folder structure l
 Documentation is divided into sub-pages:
 * [[Lua Model Scripts]] describes continuously running model scripts
 * [[Lua One-time Scripts]] describes one-time running general scripts
-* [[Lua Script Reference]] detailed reference of openTX Lua implementation and interface
+* [[Lua Function Scripts]] describes function scripts
+* [[Lua Telemetry Scripts]] describes telemetry scripts
+* [[Lua Script Reference]] detailed reference of OpenTX Lua implementation and interface
   * [[Lua General Functions]] general purpose functions
   * [[Lua Model Functions]] model manipulation functions
   * [[Lua Display Functions]] LCD display functions
