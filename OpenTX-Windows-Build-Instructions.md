@@ -1,3 +1,8 @@
+## A word of warning 2014-06-26 
+Things have recently changed in the build files that have broken the environment described below. These instructions no longer work to set up a working environment for several variants of the firmware.
+
+Use Linux instead.
+
 ## The Super Short Version
 * Install gcc-arm-none-eabi, winavr, Yagarto, python, and PyQT4 packages.
 * Add the python folder to your PATH
