@@ -33,6 +33,9 @@ See also:
 
 ## Anatomy of model script
 
+### Location of model scripts
+Place them on SD card in folder `/SCRIPTS/MIXES/`
+
 ### Lifetime of model script
 * script is loaded from SD card when model is selected
 * script **init** function is called
