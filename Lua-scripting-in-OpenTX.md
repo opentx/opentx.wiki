@@ -10,7 +10,7 @@ The script folders have been reorganized in OpenTX 2.0.3. The folder structure l
 * `/SCRIPTS/WIZARD/` - For the Wizard script
 * `/SCRIPTS/MIXES/` - For model scripts
 * `/SCRIPTS/FUNCTIONS/` - For function scripts
-* `/SCRIPTS/«modelname»/telemXX.lua` - For telemetry scripts (planned for 2.0.4) 
+* `/SCRIPTS/«modelname»/telemXX.lua` - For telemetry scripts
 * `/SCRIPTS/TEMPLATES/` - For template scripts
 
 
