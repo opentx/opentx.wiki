@@ -62,7 +62,9 @@ The **run** function is the function that is periodically called for the entire 
                             The actual values of event are usually not important inside
                             Lua script, the event is mainly used as one of parameters 
                             for the popupInput() function.
-    Return value:    0      if output table is empty (i.e. script has no output)
+
+    Return value:    0      script will continue execution (run function will be 
+                            called again
                      !=0    script is terminated (ends execution)
 ```
 
