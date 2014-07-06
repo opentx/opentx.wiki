@@ -7,7 +7,7 @@ You need to retrieve the following products ...
  * subversion 
  * git
  * gcc-c++
- * [QT v4.8](http://qt-project.org/downloads/)
+ * [QT v4.8.4](http://qt-project.org/downloads/)
  * [cmake](http://www.cmake.org)
  * [Apache Xerces-C++ v3.1](http://xerces.apache.org/)
  * [xsd 3.3](http://www.codesynthesis.com/projects/xsd)
@@ -23,6 +23,7 @@ sudo yum install git svn qt qt-devel cmake patch xsd gcc-c++ SDL-devel phonon ph
 ```
 ### Retrieve the following packages on Ubuntu or Mint
 On the Debian based distributions, the following command retrieves all the needed packages (note: A few are probably not needed anymore. ruby and libqtwebkit-dev are removal candidates. But they will not hurt)
+NOTE: QT4 may need to be updated from the link above
 ```text
 sudo apt-get install git subversion gcc-avr avr-libc avrdude build-essential ruby libqtcore4  libqt4-dev qt4-qmake g++ cmake libxerces-c-dev xsdcxx libsdl1.2-dev libusb-1.0-0 libphonon-dev phonon libqtwebkit-dev python-qt4 python-qt4-dev
 ```
