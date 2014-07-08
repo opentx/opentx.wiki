@@ -31,21 +31,33 @@ Supported source constants are:
 
 | name |
 |------|
-|STICK_RUDDER|
-|STICK_ELEVATOR|
-|STICK_THROTTLE|
-|STICK_AILERON|
-eg getValue(STICK_AILERON)
+|MIXSRC_FIRST_INPUT|
+|MIXSRC_Rud|
+|MIXSRC_Ele|
+|MIXSRC_Thr|
+|MIXSRC_Ail|
+|MIXSRC_SA|
+|MIXSRC_SB|
+|MIXSRC_SC|
+|MIXSRC_SD|
+|MIXSRC_SE|
+|MIXSRC_SF|
+|MIXSRC_CH1|
+eg getValue(MIXSRC_Ail)
 
 Supported source names are:
 
 | name | value | examle |
 |------|-------|--------|
-| "altitude" | barometric altutude in meters | 120.56 |
+| "altitude" | barometric altitude in meters | 120.56 |
+| "altitude-max" | max barometric altitude in meters | 120.56 |
+| "vario" | vario speed in m/s | 120.56 |
+| "tx-voltage" | Tx voltage in V | 120.56 |
+| "rpm" | RPMs | 120.56 |
 | "latitude" | GPS latitude in degrees, North is positive | 45.5667 |
 | "longitude" | GPS longitude in degrees, East is positive | 120.5677 |
-| "pilot latitude" | first GPS value (usually pilot position) format same as "latitude" |-12.567 |
-| "pilot longitude" | first GPS value (usually pilot position) format same as "longitude" | -0.567 |
+| "pilot-latitude" | first GPS value (usually pilot position) format same as "latitude" |-12.567 |
+| "pilot-longitude" | first GPS value (usually pilot position) format same as "longitude" | -0.567 |
 Names are case sensitive
 eg getValue("altitude")
 
