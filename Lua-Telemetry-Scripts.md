@@ -12,7 +12,7 @@ Example: `/SCRIPTS/Extra/telem0.lua` would be first custom telemetry screen for 
 ### Lifetime of telemetry script
 * script is loaded from SD card and executed when the model is loaded.
 * script **init** function is called
-* script **background** function is periodically called when custom telemetry screen **is not visible**
+* if defined script **background** function is periodically called when custom telemetry screen **is not visible**
 * script **run** function is periodically called when custom telemetry screen **is visible**
 * script is stopped and disabled if it misbehaves (too long runtime, error in code, low memory)
 * all telemetry scripts are stopped while one-time script is running (see [[Lua One-time scripts]])
@@ -21,7 +21,7 @@ Example: `/SCRIPTS/Extra/telem0.lua` would be first custom telemetry screen for 
 ### Script interface definition
 Every script must include a **return** statement at the end, that defines its interface to the rest of OpenTX code. This statement defines:
 * script **init** function (optional)
-* script **background** function
+* script **background** function (optional)
 * script **run** function
 
 For example:
