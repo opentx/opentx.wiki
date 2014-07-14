@@ -21,7 +21,7 @@ Example: `/SCRIPTS/Extra/telem0.lua` would be first custom telemetry screen for 
 ### Script interface definition
 Every script must include a **return** statement at the end, that defines its interface to the rest of OpenTX code. This statement defines:
 * script **init** function (optional)
-* script **background** function (optional)
+* script **background** function (optional from OpenTX 2.0.6)
 * script **run** function
 
 For example:
