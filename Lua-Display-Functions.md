@@ -20,6 +20,14 @@ Clears LCD screen
 ``` 
 
 
+#### lcd.getLastPos()
+Returns x position of last drawn text
+```
+    Parameters:      none
+    Return value:    x postion
+``` 
+
+
 #### lcd.drawPoint(x, y)
 Draws a single pixel at (x,y) position
 ```
@@ -45,6 +53,31 @@ Draws a rectangle from top left corner (x,y) of specified width and height
     Return value:    none
 ```
 
+#### lcd.drawFilledRectangle(x, y, width, height, flags)
+Draws a filled rectangle from top left corner (x,y) of specified width and height and style
+```
+    Parameters:      <x,y>    (numbers) top left corner position, same as lcd.drawPoint()
+                     width    (number) width in pixels
+                     height   (number) height in pixels
+                     flags    (number) rectangle style:
+                                 0 -     square corners
+                                 ROUND - rounded corners
+    Return value:    none
+```
+
+
+#### lcd.drawGauge(x, y, width, height, value, max)
+Draws a horisontal gauge (bar) from top left corner (x,y) of specified width and height
+```
+    Parameters:      <x,y>    (numbers) top left corner position, same as lcd.drawPoint()
+                     width    (number) width in pixels
+                     height   (number) height in pixels
+                     value    (number) value to display
+                     max      (number) maximum value (this represents 100% or full bar)
+    Return value:    none
+```
+
+
 #### lcd.drawText(x, y, text, att)
 Draws a text begginging at (x,y)
 ```
@@ -65,6 +98,7 @@ Draws a text begginging at (x,y)
 ```
 Notice: 
 * TODO codes for special characters
+
 
 
 #### lcd.drawSwitch(x, y, switch, att)
