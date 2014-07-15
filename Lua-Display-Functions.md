@@ -100,10 +100,6 @@ Draws a text beginning at (x,y)
 Notice: 
 * TODO codes for special characters
 
-  { "drawTimer", luaLcdDrawTimer },
-  { "drawNumber", luaLcdDrawNumber },
-  { "drawChannel", luaLcdDrawChannel },
-
 #### lcd.drawTimer(x, y, time, flags)
 Draws a timer at (x,y)
 ```
@@ -135,22 +131,38 @@ Draws current value and unit for specified telemetry filed  at (x,y)
                      field    (number or string) defines which telemetry field is displayed:
                                  <number>  field defined by its field id number
                                  <string>  field defined by its name 
+                     flags    (number) flags from lcd.drawText() 
 
     Return value:    none
+
+    field values:   TODO mapping between field number and telemetry sources
 ```
 
 
-#### lcd.drawSwitch(x, y, switch, att)
+#### lcd.drawSwitch(x, y, switch, flags)
 Draws a text representation of switch at (x,y)
 ```
     Parameters:      <x,y>    (numbers) top left text position, same as lcd.drawPoint()
                      switch   (number) number of switch to display, negative number
                               displays negated switch 
-                     att      (number) text attribute TODO
+                     flags    (number) in addition to flags from lcd.drawText() 
     Return value:    none
 
     switch values:   TODO mapping between switch number 
 ```
+
+#### lcd.drawSource(x, y, source, flags)
+Draws text representation of specified mixer source at (x,y)
+```
+    Parameters:      <x,y>    (numbers) top left text position, same as lcd.drawPoint()
+                     source   (number) defines which source is displayed
+                     flags    (number) flags from lcd.drawText() 
+
+    Return value:    none
+
+    switch values:   TODO mapping between source number 
+```
+
 
 #### lcd.drawPixmap(x, y, path)
 Draws a bitmap at (x,y)
@@ -171,3 +183,4 @@ Draws a title bar
 
     Return value:    none
 ```
+
