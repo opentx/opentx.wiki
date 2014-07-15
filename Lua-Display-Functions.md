@@ -78,27 +78,66 @@ Draws a horisontal gauge (bar) from top left corner (x,y) of specified width and
 ```
 
 
-#### lcd.drawText(x, y, text, att)
-Draws a text begginging at (x,y)
+#### lcd.drawText(x, y, text, flags)
+Draws a text beginning at (x,y)
 ```
     Parameters:      <x,y>    (numbers) top left text position, same as lcd.drawPoint()
                      text     (string) text to display
-                     att      (number) text attribute TODO
+                     flags    (number) defines display style
     Return value:    none
 
-    att values:      0        normal font
+    flags values:    0        normal font
+                     XXLSIZE  extra large font
                      DBLSIZE  dobule size font
                      MIDSIZE  mid size font
                      SMLSIZE  small font
                      INVERS   inverted display
                      BLINK    blinking text
 
-    All att values can be combined together using "or" operator 
+    All flags values can be combined together using "+" operator 
     although DBLSIZE, MIDSIZE and SMLSIZE kind of contradict them self
 ```
 Notice: 
 * TODO codes for special characters
 
+  { "drawTimer", luaLcdDrawTimer },
+  { "drawNumber", luaLcdDrawNumber },
+  { "drawChannel", luaLcdDrawChannel },
+
+#### lcd.drawTimer(x, y, time, flags)
+Draws a timer at (x,y)
+```
+    Parameters:      <x,y>    (numbers) top left text position, same as lcd.drawPoint()
+                     time     (number) timer value in seconds
+                     flags    (number) display style:
+                                 0 normal style
+                                 DBLSIZE  big font 
+                                 MIDSIZE  medium font
+    Return value:    none
+```
+
+#### lcd.drawNumber(x, y, value, flags)
+Draws a number at (x,y)
+```
+    Parameters:      <x,y>    (numbers) top left text position, same as lcd.drawPoint()
+                     value    (number) timer value in seconds
+                     flags    (number) in addition to flags from lcd.drawText() 
+                                 PREC1    divide number by 10 and display with one decimal place
+                                 PREC2    divide number by 100 and display with two decimal places
+                                 LEFT     left aligned (default is right alignment)
+    Return value:    none
+```
+
+#### lcd.drawChannel(x, y, field, flags)
+Draws current value and unit for specified telemetry filed  at (x,y)
+```
+    Parameters:      <x,y>    (numbers) top left text position, same as lcd.drawPoint()
+                     field    (number or string) defines which telemetry field is displayed:
+                                 <number>  field defined by its field id number
+                                 <string>  field defined by its name 
+
+    Return value:    none
+```
 
 
 #### lcd.drawSwitch(x, y, switch, att)
