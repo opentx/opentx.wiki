@@ -96,6 +96,9 @@ git checkout next
 ```
 
 ## Build OpenTX Firmware
+
+Move to `radio/src` directory an execute `make` from there. Use appropriate make options to build desired version of OpenTX firmware.
+
 Command|Note
 :---|:---
 ``make`` | This builds in a loadable 9x binary file (opentx.bin) with default selections
