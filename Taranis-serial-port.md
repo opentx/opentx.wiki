@@ -1,0 +1,29 @@
+# Taranis serial port
+
+Inside Taranis battery bay look like this:
+
+[[media/taranis-battery-bay-connections.jpg]]
+
+* left - battery connector
+* middle - SD card slot
+* right - **serial port connector**
+
+### Taranis serial port pinout
+Pins from left to right:
+
+| name | function | PC connection |
+| -----|----------|----------------|
+| GND  | ground | connect to pin 5 of PC serial port (ground) |
+| VHAIN ??? | not sure what is this pin's funciton | |
+| UART_T  | transmit line from Taranis | connect to pin 2 of PC serial port (RX line) |
+| UART_R  | receive line of Taranis | connect to pin 3 of PC serial port (TX line) |
+
+### Port settings
+All modes use 8 data bits, 1 stop bit, no parity and no flow control. The baud rate depends on what the serial port is set to (Radios setup, page 7/8, Serial port setting)
+
+| setting | speed [bps] | description |
+|---------|-------|-------------|
+| S-Port-Mirror | 57600 | outputs all SPrort received telemetry |
+| Telemetry  | 9600 | receives telemetry stream on this port, output none |
+| Debug  | 115200 | only enabled in OpenTX debug builds - debug output |
+
