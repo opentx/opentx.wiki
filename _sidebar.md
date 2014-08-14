@@ -20,4 +20,6 @@
 
 [[Taranis Hardware Debugging]]
 
+[[Taranis Serial Port]]
+
 [[OpenTX USB Joystick]]
