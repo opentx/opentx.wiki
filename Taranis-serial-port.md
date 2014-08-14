@@ -1,5 +1,3 @@
-# Taranis serial port
-
 Inside Taranis battery bay look like this:
 
 [[media/taranis-battery-bay-connections.jpg]]
