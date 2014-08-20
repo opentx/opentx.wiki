@@ -27,3 +27,10 @@ All modes use 8 data bits, 1 stop bit, no parity and no flow control. The baud r
 | Telemetry  | 9600 | receives telemetry stream on this port, output none |
 | Debug  | 115200 | only enabled in OpenTX debug builds - debug output |
 
+### Electrical interface
+Taranis serial port uses RS-232 polarity for RX and TX signals, but it won't output full RS-232 voltage levels (from -15V to +15V) on TX line. The RX input is RS-232 tolerant. Still it will work with most standard serial adapters (even USB serial adapters).
+
+| logical level | RS-232 standard | Taranis level |
+|---------------|-----------------|---------------|
+| 0 | 15V | 3.3V |
+| 1 | -15V | 0V (this might be error, I remember measuring negative voltage) |
