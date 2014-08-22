@@ -33,4 +33,4 @@ Taranis serial port uses RS-232 polarity for RX and TX signals, but it won't out
 | logical level | RS-232 standard | Taranis level |
 |---------------|-----------------|---------------|
 | 0 | 15V | 3.3V |
-| 1 | -15V | 0V (this might be error, I remember measuring negative voltage) |
+| 1 | -15V | 0V  |
