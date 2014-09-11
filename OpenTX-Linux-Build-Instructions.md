@@ -30,7 +30,7 @@ If you want to build firmware for ARM equipped radios and boards, like the Taran
 The easiest way to install a working arm tool chain is to fetch a package from launchpad.net: https://launchpad.net/gcc-arm-embedded.
 
 ### Which package version should I use?
-The compiler we use on the compilation server is now the 4.8-2014-q2-update.
+The compiler we use on the compilation server is now the 4_7-2014q2
 
 In December 2013 version 4.8 of the package was released and this version caused problems on Linux Mint. The build failed. A temporary solution was to keep using 4.7 from September 2013. Since then people have reported success using version 4.8 of the package on Mint and there are no known issues on Fedora. The instructions below are for the 4.7 version. 
 
