@@ -62,18 +62,18 @@ C:\Programs\CMake\bin
 
 ###Nokia Qt
 
-http://download.qt-project.org/official_releases/qt/4.8/4.8.5/qt-win-opensource-4.8.5-vs2010.exe
+http://download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-opensource-windows-x86-vs2010-4.8.6.exe
 
 This is the Qt Libraries for Visual Studio 2010 (not the SDK)
 
-Run qt-win-opensource-4.8.5-vs2010.exe
+Run qt-win-opensource-4.8.6-vs2010.exe
 
 *Installer choices*
-  * Install path c:\Qt\4.8.5-vc 
+  * Install path c:\Qt\4.8.6-vc 
   * File Associations - You can decide (not needed for Companion)
 Add the following to the PATH environmental variable
 
-C:\Qt\4.8.5-vc\bin
+C:\Qt\4.8.6-vc\bin
 
 ###NSIS
 
