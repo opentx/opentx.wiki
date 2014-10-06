@@ -12,7 +12,7 @@ To start with a number of tools and libraries have to be installed.
 Install homebrew by pasting this line in terminal (not as root) :  
 
 ```text
-ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 Answer 'yes' to xCode command line tools installation (you might have to install xCode on your system)
 It is apple IDE a great tool which is free
