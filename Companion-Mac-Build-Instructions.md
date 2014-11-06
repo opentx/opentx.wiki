@@ -12,6 +12,10 @@ You will need ...
 ###Installing Xcode
 
 Simply get it from the Mac App store, it's free.
+
+After installing Xcode make sure to install the command line tools with xcode-select --install
+
+You can accept the license on the command line with sudo xcodebuild -license
  
 ###Installing Qt
 
