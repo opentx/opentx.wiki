@@ -17,6 +17,8 @@ Simply get it from the Mac App store, it's free.
 
 You can use [MacPorts] (http://www.macports.org/) but in order for Companion to play back sounds then Qt must be configured with "phonon" and "phonon backend" support. By default the MacPorts version does not.
 
+Note: comments in qt4-mac suggest the below is outdated and that sudo port install phonon is the right way.
+
 Edit the "Portfile":
 ```text
 sudo port edit qt4-mac
