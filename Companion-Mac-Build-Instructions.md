@@ -6,16 +6,22 @@ You will need ...
  * PyQt4 Python Qt4 binding
  * [Apache Xerces-C++] (http://xerces.apache.org/) (v2.8.0)
  * [cmake] (http://www.cmake.org)
- * Atmel avr-gcc
+ * ~~Atmel avr-gcc~~ (this is not needed in my opinion)
  * [Codesynthesis XSD] (http://www.codesynthesis.com/products/xsd/)
 
 ###Installing Xcode
 
 Simply get it from the Mac App store, it's free.
 
-After installing Xcode make sure to install the command line tools with xcode-select --install
+After installing Xcode make sure to install the command line tools with 
+```
+xcode-select --install
+```
 
-You can accept the license on the command line with sudo xcodebuild -license
+You can accept the license on the command line with 
+```
+sudo xcodebuild -license
+```
  
 ###Installing Qt
 
@@ -47,6 +53,11 @@ And the python binding:
 ```text
 sudo port install py-pyqt4
 ```
+Then you need to tell the system to use the Python from the **MacPorts** collection:
+```
+sudo port select --set python python27
+```
+
 
 ###Installing Apache Xerces-C++
 
@@ -62,12 +73,12 @@ sudo port install xercesc
  * Extract the downloaded archive
  * Move the extracted folder to /opt/local (you will need to authenticate).
 
-###Installing CMAKE and avr-gcc
+###Installing CMAKE ~~and avr-gcc~~
 
 MacPorts to the rescue yet again ...
 
 ```text
-sudo port install cmake avr-gcc
+sudo port install cmake
 ```
 
 ##Building Companion
@@ -82,8 +93,10 @@ Go to the [project's Source page] (https://github.com/opentx/opentx) and clone t
 ###Prepare a Makefile using CMAKE
 
 ```text
-cd opentx/companion/src
-cmake -G 'Unix Makefiles'
+cd opentx/companion/
+mkdir build
+cd build
+cmake -G 'Unix Makefiles' ../src
 ```
 
 Finally, we're ready to compile ...
