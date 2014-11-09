@@ -34,3 +34,14 @@ Taranis serial port uses RS-232 polarity for RX and TX signals, but it won't out
 |---------------|-----------------|---------------|
 | 0 | 15V | 3.3V |
 | 1 | -15V | 0V  |
+
+### Taranis module port pinout
+
+From top to bottom:
+| name | function | PC connection |
+| -----|----------|----------------|
+| PPM  | PPM/PXX/DSM output |  |
+| HEARTBEAT | SBUS/CPPM input | |
+| BATT  | Switched battery voltage |  |
+| GND  | ground |  |
+| SPORT  | telemetry output |  |
