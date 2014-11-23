@@ -6,7 +6,7 @@
 
 [[Companion Linux Build Instructions]]
 
-[[Companion Mac Build Instructions]]
+[[Companion OSX Build Instructions]]
 
 [[Companion Windows Build Instructions]]
 
