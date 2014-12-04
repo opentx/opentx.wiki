@@ -1,5 +1,7 @@
 [[Home]]
 
+[[OpenTX Developer Guide]]
+
 [[Github Issue Workflow]]
 
 [[Translators Github Guide]]
