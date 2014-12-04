@@ -1,3 +1,5 @@
+*This page is work in progress..*
+
 This page describes OpenTX source code organization, the system architecture and basic concepts used. This information is intended for future developers to help them get started with contributing to OpenTX. See also [[Github issue workflow]].
 
 The OpenTX github project consist of two sub-projects:
