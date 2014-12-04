@@ -1,6 +1,6 @@
 # OpenTX Development Wiki
 Welcome to the OpenTX development wiki  
-This wiki contains technical information regarding softare development.   
+This wiki contains technical information regarding software development.   
 If you are looking for OpenTX or Companion release documentation or documents like user manuals, you should look at the [OpenTX web site](http://open-tx.org).  
 
 
