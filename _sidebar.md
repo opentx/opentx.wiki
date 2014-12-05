@@ -26,11 +26,3 @@
 
 [[OpenTX USB Joystick]]
 
-
-~~~.c
-static void delay(int n)
-{
-    int i;
-    for(i=0; i<n; i++);
-}
-~~~
