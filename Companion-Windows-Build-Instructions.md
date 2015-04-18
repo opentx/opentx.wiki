@@ -91,9 +91,8 @@ C:\Programs\NSIS\bin
 
 ###Xerces 
 
-http://xerces.apache.org/mirrors.cgi#binary
-
-You want V3.1.1 for Visual Studio 10
+You want V3.1.1 for Visual Studio 10:
+http://archive.apache.org/dist/xerces/c/3/binaries/xerces-c-3.1.1-x86-windows-vc-10.0.zip
 
 Unzip the contents of the zip to "C:\Programs\"
 
