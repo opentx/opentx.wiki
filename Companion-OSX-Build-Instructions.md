@@ -114,11 +114,3 @@ open companion.app
 ```
 
 You can also locate 'companion' (of type Application) in Finder and double-click that to launch it -- or copy the application to /Applications, if you like.
-
-At the time of this writing, we do not yet have an icon file to make the application look pretty. I'm sure there will be one soon though.
-
-###IMPORTANT
-
-The above process does _not_ bundle the required Xerces or Qt shared library files into the Companion application. Therefore, this compiled version of Companion *will _only_ run on OS X systems where Xerces-C++ and Qt4 have been installed _using MacPorts_*, as detailed above. (It needs to be MacPorts rather than Fink or the Qt binary install from Nokia, because the libraries need to be located in `/opt/local/lib`.)
-
-We are working on getting Qt bundling to work -- or to at make it an option. For now though, at least not bundling the Xerces-C++ and Qt4 library files does keep Companion's download size much smaller and thus more portable.
