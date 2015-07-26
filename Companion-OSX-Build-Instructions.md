@@ -7,7 +7,6 @@ You will need ...
  * [Apache Xerces-C++] (http://xerces.apache.org/) (v2.8.0)
  * SDL
  * [cmake] (http://www.cmake.org)
- * ~~Atmel avr-gcc~~ (this is not needed in my opinion)
  * [Codesynthesis XSD] (http://www.codesynthesis.com/products/xsd/)
 
 ###Installing Xcode
@@ -59,7 +58,7 @@ sudo port install xercesc
  * Extract the downloaded archive
  * Move the extracted folder to /opt/local (you will need to authenticate).
 
-###Installing CMAKE ~~and avr-gcc~~
+###Installing CMAKE
 
 MacPorts to the rescue yet again ...
 
