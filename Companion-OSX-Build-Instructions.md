@@ -5,6 +5,7 @@ You will need ...
  * [Qt] (http://qt.digia.com/) (v4.8.4 or later)
  * PyQt4 Python Qt4 binding
  * [Apache Xerces-C++] (http://xerces.apache.org/) (v2.8.0)
+ * SDL
  * [cmake] (http://www.cmake.org)
  * ~~Atmel avr-gcc~~ (this is not needed in my opinion)
  * [Codesynthesis XSD] (http://www.codesynthesis.com/products/xsd/)
@@ -25,28 +26,13 @@ sudo xcodebuild -license
  
 ###Installing Qt
 
-You can use [MacPorts] (http://www.macports.org/) but in order for Companion to play back sounds then Qt must be configured with "phonon" and "phonon backend" support. By default the MacPorts version does not.
-
-Note: comments in qt4-mac suggest the below is outdated and that sudo port install phonon is the right way.
-
-Edit the "Portfile":
-```text
-sudo port edit qt4-mac
-```
-
-Change the configure options from:
-
-_-no-phonon_
-_-no-phonon-backend_
-
-To:
-
-_-phonon_
-_-phonon-backend_
-
-Now install your edited version:
 ```text
 sudo port install qt4-mac
+```
+
+Phonon:
+```text
+sudo port install phonon
 ```
 
 And the python binding:
@@ -79,6 +65,14 @@ MacPorts to the rescue yet again ...
 
 ```text
 sudo port install cmake
+```
+
+###Installing SDL
+
+MacPorts again ...
+
+```text
+sudo port install libsdl
 ```
 
 ##Building Companion
