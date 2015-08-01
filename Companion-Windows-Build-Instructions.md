@@ -131,6 +131,7 @@ Unzip the contents to "C:\Programs\msinttypes\"
 http://sourceforge.net/projects/mingw/
 
 Download the installer, then choose these packages:
+- msys-base
 - msys-make
 - msys-patch
 
