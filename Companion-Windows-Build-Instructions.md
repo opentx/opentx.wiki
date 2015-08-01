@@ -45,8 +45,7 @@ Run vc-web.exe
   * Install Microsoft Silverlight - You can decide (not needed for Companion)
   * Install Microsoft SQL Server - You can decide (not needed for Companion)
 
-_It's possible to use Visual Studio Express 2012 (I didn't try the 2013 nor 2015 versions). But in this case you will need to download Qt binaries from there (they are not officially supported):_
-  _* http://tver-soft.org/qt64_
+_It's possible to use Visual Studio Express 2012 (I didn't try the 2013 nor 2015 versions). But in this case you will need to download Qt binaries from there (they are not officially supported): http://tver-soft.org/qt64_
 
 ###CMake
 
