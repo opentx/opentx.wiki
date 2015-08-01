@@ -19,10 +19,15 @@ You need to retrieve the following products ...
  * [PyQt4](http://www.riverbankcomputing.co.uk/software/pyqt/intro)
 
 ### Retrieve the following packages on Fedora 
-On Fedora the following command retrieves all the needed packages
+On Fedora >= 22 the following command retrieves all the needed packages
+```text
+sudo dnf install git svn qt qt-devel cmake patch xsd gcc-c++ SDL-devel phonon phonon-devel
+```
+On Fedora < 22
 ```text
 sudo yum install git svn qt qt-devel cmake patch xsd gcc-c++ SDL-devel phonon phonon-devel
 ```
+
 ### Retrieve the following packages on Ubuntu or Mint
 On the Debian based distributions, the following command retrieves all the needed packages (note: A few are probably not needed anymore. ruby and libqtwebkit-dev are removal candidates. But they will not hurt)
 NOTE: QT4 may need to be updated from the link above
