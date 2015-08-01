@@ -124,21 +124,15 @@ http://msinttypes.googlecode.com/files/msinttypes-r26.zip
 
 Unzip the contents to "C:\Programs\msinttypes\"
 
-###Patch
+###MinGW
 
-http://gnuwin32.sourceforge.net/packages/patch.htm
+http://sourceforge.net/projects/mingw/
 
-Get the "Complete package, except sources"
+Download the installer, then choose these packages:
+- msys-make
+- msys-patch
 
-*Installer choices*
-  * Install directory C:\Programs\patch\
-  * Full installation
-  * Start Menu folder - You can decide (not needed for Companion)
-  * Additional tasks - You can decide (not needed for Companion)
-
-Add the following to the PATH environmental variable
-
-C:\Programs\patch\bin
+Add the msys binary directory to your path, i.e. "C:\MinGW\msys\1.0\bin"
 
 ###LibSDL
 
