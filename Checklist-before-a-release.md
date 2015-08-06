@@ -17,6 +17,6 @@ At each release I keep forgetting something, so now I will have a check list ...
 
 Additional steps:
 
-1. Create and upload Debian 23 and 64 bit Companion installation packages 
+1. Create and upload Debian 32 and 64 bit Companion installation packages 
 
 1. Create and upload OSX version of Companion installation package
