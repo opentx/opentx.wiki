@@ -10,18 +10,11 @@ yum install git gcc gcc-c++ avr-gcc-c++ PyQt4 fox-devel avr-libc
 ```
 This is what you need to install to build all transmitter simulators and binaries for the 9x and 9xr radios on Fedora.
  
-## On Linux Mint
-
-```text
-sudo apt-get install gcc gcc-avr avr-libc build-essential libfox-1.6-dev
-```
-
-## On Ubuntu
+## On Debian / Ubuntu / Linux Mint
 
 ```text
 sudo apt-get install gcc gcc-avr avr-libc build-essential libfox-1.6-dev python-qt4
 ```
-
 
 This is what you need to install to build all transmitter simulators and binaries for the 9x and 9xr radios on Linux Mint (and probably also on Debian/Ubuntu).
 
