@@ -23,7 +23,7 @@ This mode is built in into the STM32 CPU that is in the radio. It is a part of t
 
 In this mode, with appropriate software, one can have a full control over the whole FLASH area of the Taranis radio. The FLASH is the non-volattile storage space where OpenTX firmware gets written. 
 
-The OpenTX Companion (with appropriate driver) can use this mode and can read and write OpenTX firmware to the radio. In this mode the whole 
+The OpenTX Companion (with appropriate driver) can use this mode and can read and write OpenTX firmware to the radio. In this mode the whole OpenTX firmware gets written to the radio, that means that both OpenTX Bootloader and OpenTX main radio firmware get written. So for example this mode is a fast way to change both the OpenTX Bootloader and the main firwmare to the same version.
 
 To get into this mode, **turn the Taranis radio off**. In some cases (bad previous firmware) the radio can not be powered of. It may appear powered of, but in fact it might still be on, because the power is ultimately controlled by the CPU inside the radio and not the mechanical switch. In such cases remove the battery from the radio. This insures that the radio is trully off.
 
@@ -57,7 +57,17 @@ If you have your _udev_ rules set right (they should be if Companion is installe
 
 ## 2. The OpenTX Bootloader 
 
-This is the Bootloader written by OpenTX team and is a part of OpenTX firmware. It lies at the begging of each firmware file and is only invoked by the special radio power on method. The name is perhaps too similar to the bootloader from case 1. and this often leads to user confusion.
+This is the OpenTX Bootloader written by OpenTX team and is a part of OpenTX firmware. The name is perhaps too similar to the STM Bootloader from case 1. and this often leads to user confusion.
+
+In this mode the radio will present itself to the computer as two disk drives. The first one is _virtual_, meaning its contents are not existing in file form on the radio. This drive will contain two files: EEPROM.BIN and FIRMWARE.BIN.
+
+EEPROM.BIN file has the contents of the radio EEPROM which is used to store all radio settings and all model settings. Reading and writing this file enables Companion to download models and settings from the radio and to upload them back.
+
+FIRMWARE.BIN file represents the FLASH storage area of the radio where the OpenTX firmware is stored. Writing into this is used by the Companion to flash the radio with the new version of OpenTX firmware. The limitation of this mode is that only the OpenTX main radio firmware part is written/flashed. The OpenTX Bootloader part stays unchanged, because the OpenTX Bootloader is currently the active program and can not erase/overwrite itself. This is also to prevent users from inadvertently overwriting their working OpenTX Bootloader with some other non-working version. So if user upgrades firmware in this mode, only the OpenTX main radio firmware part gets upgraded. The OpenTX Bootloader can be upgraded via SD card, more on that later.
 
 
+
+
+
+## Upgrading OpenTX Bootloader via SD card
 
