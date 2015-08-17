@@ -2,7 +2,11 @@
 
 Users are often confused by the various ways the Taranis radio can connect to computers via USB port. The terminology is also confusing since we are talking about two different bootloaders. This page is an attempt to clear things up.
 
-## The OpenTX firmware 
+This instruction are valid for OpentTX 2.0 and newer versions.
+
+## Some basic explanations first
+
+### The OpenTX firmware 
 
 The OpenTX radio firmware is usually down-loadable by the OpenTX Companion program and is distributed in a file form with a `.bin` extension. This file is made of two parts:
 * The first part (32kB) is the OpenTX Bootloader.
@@ -13,11 +17,11 @@ Which part of the radio firmware is invoked depends on the way the Taranis radio
 * Any other switch/trim combination - the OpenTX main firmware is started, this is the normal mode.
 
 
-
+## Three modes of USB connection
 
 The Taranis radio has three ways of connecting to computer by USB port, each gives different end result:
 
-## 1. The factory installed STM32 DFU Bootloader
+### Mode 1: The factory installed STM32 DFU Bootloader
 
 This mode is built in into the STM32 CPU that is in the radio. It is a part of the "silicon firmware" and can not be erased or damaged in any way. This is a good thing and means that Taranis radio can not be "bricked". This mode should always work regardless of what the user has done/flashed to the radio.
 
@@ -38,11 +42,11 @@ Product: "STM32  BOOTLOADER"
 
 How to use this mode depends on the operating system used on the computer:
 
-### Windows
+#### Windows
 
 The device manager will recognize the new device and will try to install a new driver for it. The correct driver for this mode is **Zadig**. More details http://open-txu.org/home/undergraduate-courses/fund-of-opentx/using-zadig/
 
-### Linux and MAC
+#### Linux and MAC
 
 The kernel should recognize the device by itself. You will see this in `dmesg`:
 ```
@@ -55,7 +59,7 @@ Aug 16 16:22:35 mambo kernel: [80267.747211] usb 2-1.8: Manufacturer: STMicroele
 If you have your _udev_ rules set right (they should be if Companion is installed) the user will be able to access this new device with the program called **dfu-util**. 
 
 
-## 2. The OpenTX Bootloader 
+### Mode 2: The OpenTX Bootloader 
 
 This is the OpenTX Bootloader written by OpenTX team and is a part of OpenTX firmware. The name is perhaps too similar to the STM Bootloader from case 1. and this often leads to user confusion.
 
@@ -77,11 +81,11 @@ Product: "FrSky Taranis Bootloader"
 SerialNumber: "00000000001B"
 ``` 
 
-### Note for Windows users having trouble seeing the two drives
+#### Note for Windows users having trouble seeing the two drives
 
 I have seen a couple of incidents where user somehow got Zadig driver installed for this mode. In such case the best thing to do is to connect the radio in this mode, go to the Windows Device Manager, find the Taranis radio device and **delete** its driver. After the USB reconnection of the radio the Windows should now install built-in driver again and two disk drives should appear.
 
-## 3. The OpenTX main firmware USB mode
+### Mode 3: The OpenTX main firmware USB mode
 
 This mode is used when the normally started Taranis radio is connected to the computer via USB cable. The USB symbol appears on the radio LCD in the top bar of the main screen. What kind of USB device the radio represents in this mode is dependent on the options that user chooses when he downloads the OpenTX radio firmware in Companion:
 
@@ -97,27 +101,28 @@ Product: "FrSky Taranis Joystick"
 
 * in future we will have other modes available...
 
+## Other ways of upgrading Taranis firmware
 
-## Upgrading OpenTX Bootloader via SD card
+This methods only work for OpenTX version 2.0 or newer. The radio must also function, it must have a working OpenTX Bootloader and main firmware already installed. Otherwise there is no other option but to use the Mode 1.
 
-This is a way to update the OpenTX Bootloader on the Taranis radio without using the case 1. - the DFU/Zadig.
+### Upgrading OpenTX Bootloader via SD card
 
-Steps to upgrade:
-* Download the OpenTX firmware via Companion and remember where you saved it.
-* Copy that file (it will have `.bin` extension) to the SD card that is in the radio in the `FIRMWARES` directory. **Make sure that the file name is no longer than 32 characters**! Rename it if it is longer otherwise the file will not be visible on the radio. You have two methods of getting the new firmware file on the SD card:
-  * use OpenTX Bootloader mode, USB cable and the drive that appears on the computer.
-  * or take out the SD card from the Taranis radio, put it in a SD card reader and access it that way.
-* With the SD card installed in the radio and the new firmware on it, turn on the radio normally. Long press MENU key and navigate to the SD CARD page. Navigate into FIRMWARES directory, select the new firmware file and with ENT key select option "Flash BootLoader". This will overwrite the Bootloader part of the radio FLASH with the new version from the selected file.
-
-## Upgrading OpenTX main radio firmware via SD card
-
-This is a way to upgrade the OpenTX main radio firmware (without using USB cable connection). Some of the steps are very similar to the instructions in previous section. In fact the same file on the SD card can be used for both steps.
+This is a way to update the OpenTX Bootloader on the Taranis radio without USB connection.
 
 Steps to upgrade:
 * Download the OpenTX firmware via Companion and remember where you saved it.
-* Copy that file (it will have `.bin` extension) to the SD card that is in the radio in the `FIRMWARES` directory. **Make sure that the file name is no longer than 32 characters**! Rename it if it is longer otherwise the file will not be visible on the radio. You have two mehods of getting the new firmware file on the SD card:
-  * use OpenTX Bootloader mode, USB cable and the drive that appears on the computer.
-  * or take out the SD card from the Taranis radio, put it in a SD card reader and access it that way.
+* Turn off the Taranis radio and take out the SD card, put it in a SD card reader and connect to computer.
+* Copy downloaded file (it will have `.bin` extension) to the SD card into the `FIRMWARES` directory. **Make sure that the file name is no longer than 32 characters**! Rename it if it is longer otherwise the file will not be visible on the radio. 
+* With the SD card installed back in the radio and the new firmware on it, turn on the radio normally. Long press the MENU key and navigate to the SD CARD page. Navigate into FIRMWARES directory, select the new firmware file and with ENT key select option "Flash BootLoader". This will overwrite the Bootloader part of the radio FLASH with the new version from the selected file.
+
+### Upgrading OpenTX main radio firmware via SD card
+
+This is a way to upgrade the OpenTX main radio firmware without USB connection. Some of the steps are very similar to the instructions in previous section. In fact the same file on the SD card can be used for both steps.
+
+Steps to upgrade:
+* Download the OpenTX firmware via Companion and remember where you saved it.
+* Turn off the Taranis radio and take out the SD card, put it in a SD card reader and connect to computer.
+* Copy downloaded file (it will have `.bin` extension) to the SD card into the `FIRMWARES` directory. **Make sure that the file name is no longer than 32 characters**! Rename it if it is longer otherwise the file will not be visible on the radio. 
 * With the SD card installed in the radio and the new firmware on it, turn on the radio in OpenTX Bootloader (both horizontal trims held inwards while switching on). 
 * Select option "Write Firmware"
 * Select the new firmware file and then hold ENT key to start writing it.
