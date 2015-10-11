@@ -46,6 +46,8 @@ How to use this mode depends on the operating system used on the computer:
 
 The device manager will recognize the new device and will try to install a new driver for it. The correct driver for this mode is **Zadig**. More details http://open-txu.org/home/undergraduate-courses/fund-of-opentx/using-zadig/
 
+Some users have problems with USB connections especially when using USB 3.0 ports. The page https://github.com/libusb/libusb/wiki/Windows might hold a solution for them.
+
 #### Linux and MAC
 
 The kernel should recognize the device by itself. You will see this in `dmesg`:
