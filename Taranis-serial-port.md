@@ -24,7 +24,7 @@ All modes use 8 data bits, 1 stop bit, no parity and no flow control. The baud r
 
 | setting | speed [bps] | description |
 |---------|-------|-------------|
-| S-Port-Mirror | 57600 | outputs all SPrort received telemetry |
+| S-Port-Mirror | 57600 | outputs all SPort received telemetry |
 | Telemetry  | 9600 | receives telemetry stream on this port, output none |
 | Debug  | 115200 | only enabled in OpenTX debug builds - debug output |
 
