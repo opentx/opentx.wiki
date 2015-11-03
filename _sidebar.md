@@ -2,6 +2,8 @@
 
 [[OpenTX Developer Guide]]
 
+[[OpenTX code style guide]]
+
 [[Github Issue Workflow]]
 
 [[Translators Github Guide]]
