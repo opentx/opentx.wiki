@@ -2,7 +2,7 @@
 
 [[OpenTX Developer Guide]]
 
-[[OpenTX code style guide]]
+[[OpenTX Code Style Guide]]
 
 [[Github Issue Workflow]]
 
