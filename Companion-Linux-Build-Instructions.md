@@ -1,8 +1,6 @@
-Please note that there are build dependencies from OpenTX Companion to the OpenTX firmware.   
-This means that the complete OpenTX code base, not just the Companion part, must be available.  
-It also means that **you have to install the OpenTX firmware build chain before you continue**.
+Please note that there are build dependencies from OpenTX Companion to the OpenTX firmware. This means that the complete OpenTX code base, not just the Companion part, must be available. It also means that **you have to install the OpenTX firmware build chain before you continue**.
 
-Additional note:  If you are building a new version of the companion software, you will need to copy the hex file from radio/src to where ever you keep your firmware files to be written to the radio.
+Additional note:  If you are building a new version of the Companion software, you will need to copy the hex file from radio/src to where ever you keep your firmware files to be written to the radio.
 
 ## Install Build Toolchain
 You need to retrieve the following products ...
