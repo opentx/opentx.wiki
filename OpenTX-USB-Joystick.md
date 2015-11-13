@@ -1,7 +1,7 @@
 OpenTX 2.0 on Taranis radio acts as a USB Joystick when connected to a personal computer. 
 
 ### How to activate
-* Power up Tranis (do not acitvate Bootloader)
+* Power up Taranis (do not activate Bootloader)
 * Clear all warnings
 * Connect USB cable, USB connect symbol appears.
 * USB Joystick device should be available on computer.
