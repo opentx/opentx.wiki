@@ -162,7 +162,17 @@ Some people have reported issues getting the Taranis Radios to be detected, rega
 Below, are some notes and suggestions that may assist with troubleshooting
 
 #### MAC
-Some users have reported problems with USB connections on various Mac platforms. Some users of the MacBook Air have [reported](https://github.com/opentx/opentx/issues/3295) that direct connection fails. While this may be an issue around the STM32 and USB 3.0 chipsets, valid work arounds include using a Cinema or Thunderbolt Display's USB ports, or using a third party [USB hub](http://www.amazon.com/gp/product/B00DQFGH80?redirect=true&ref_=s9_simh_gw_g147_i2_r)
+Some users have reported problems with USB connections on various Mac platforms. For example, some users of the MacBook Air have [reported](https://github.com/opentx/opentx/issues/3295) that direct connection fails. While this may be an issue around the STM32 and USB 3.0 chipsets, valid work arounds include using a Cinema or Thunderbolt Display's USB ports, or using a third party [USB hub](http://www.amazon.com/gp/product/B00DQFGH80?redirect=true&ref_=s9_simh_gw_g147_i2_r)
+
+Reported problematic chipsets:
+
+````
+Model: MacBook Air 13" (Early 2015)
+Chipset: BRCM20702 USB 3.0
+Product ID: 0x4500
+Vendor: 0x0a5c  (Broadcom Corp.)
+Version: 1.0
+````
 
 #### Windows
 Some users have problems with USB connections especially when using USB 3.0 ports. The page https://github.com/libusb/libusb/wiki/Windows might hold a solution for them.
