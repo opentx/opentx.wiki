@@ -46,8 +46,6 @@ How to use this mode depends on the operating system used on the computer:
 
 The device manager will recognize the new device and will try to install a new driver for it. The correct driver for this mode is **Zadig**. More details http://open-txu.org/home/undergraduate-courses/fund-of-opentx/using-zadig/
 
-Some users have problems with USB connections especially when using USB 3.0 ports. The page https://github.com/libusb/libusb/wiki/Windows might hold a solution for them.
-
 #### Linux and MAC
 
 The kernel should recognize the device by itself. You will see this in `dmesg`:
@@ -156,3 +154,15 @@ There is a way to use the Taranis radio and OpenTX Companion without the USB con
 * The radio now has in its EEPROM the new setup that you just created in the OpenTX Companion. Restart the radio in normal mode to use it.
 
 Each time you want to add something in Companion I suggest you repeat the whole process. This way ensures that you don't loose radio calibration settings and any model trim or other changes since the radio was last edited with Companion. 
+
+## Troubleshooting
+
+Some people have reported issues getting the Taranis Radios to be detected, regardless of any of the above methods. It should be noted that if the factory installed boot loader (using Mode 1) isn't recognized by your machine, it is not a problem with OpenTX. The STM32 firmware isn't touched by OpenTX, and thus should always work. Thus this points likely to incompatibility between your computer's USB chipset and whatever firmware is embedded into the STM32 chip in the Taranis.
+
+Below, are some notes and suggestions that may assist with troubleshooting
+
+#### MAC
+Some users have reported problems with USB connections on various Mac platforms. Some users of the MacBook Air have [reported](https://github.com/opentx/opentx/issues/3295) that direct connection fails. While this may be an issue around the STM32 and USB 3.0 chipsets, valid work arounds include using a Cinema or Thunderbolt Display's USB ports, or using a third party [USB hub](http://www.amazon.com/gp/product/B00DQFGH80?redirect=true&ref_=s9_simh_gw_g147_i2_r)
+
+#### Windows
+Some users have problems with USB connections especially when using USB 3.0 ports. The page https://github.com/libusb/libusb/wiki/Windows might hold a solution for them.
