@@ -23,7 +23,7 @@ In a terminal window
 ```text
 brew tap PX4/homebrew-px4
 brew update
-brew install gcc-arm-none-eabi
+brew install gcc-arm-none-eabi xerces-c xsd
 ```
 (Instructions copied from [ArduPilot](http://dev.ardupilot.com/wiki/building-px4-with-make-on-mac/))
 
