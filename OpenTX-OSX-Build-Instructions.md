@@ -17,13 +17,13 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 Answer 'yes' to xCode command line tools installation (you might have to install xCode on your system)
 It is apple IDE a great tool which is free
 
-### GCC-ARM tools
+### GCC-ARM tools and essential build tools
 
 In a terminal window 
 ```text
 brew tap PX4/homebrew-px4
 brew update
-brew install gcc-arm-none-eabi xerces-c xsd
+brew install gcc-arm-none-eabi xerces-c xsd cmake
 ```
 If you get assertion errors in gcc during compilation try a different gcc version (e.g. ```brew install cc-arm-none-eabi-49```)
 
