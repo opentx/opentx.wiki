@@ -1,3 +1,5 @@
+(For building 2.2 companion see the OpenTX build instructions on OS X)
+
 ##Prerequisites
 
 You will need ...
