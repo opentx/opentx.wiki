@@ -25,7 +25,14 @@ brew tap PX4/homebrew-px4
 brew update
 brew install gcc-arm-none-eabi xerces-c xsd
 ```
-(Instructions copied from [ArduPilot](http://dev.ardupilot.com/wiki/building-px4-with-make-on-mac/))
+If you get assertion errors in gcc during compilation try a different gcc version (e.g. ```brew install cc-arm-none-eabi-49```)
+
+(Instructions based on [ArduPilot](http://dev.ardupilot.com/wiki/building-px4-with-make-on-mac/))
+
+If you want to build Companion or the simulator also install Qt and SDL
+```
+brew install sdl qt5
+```
 
 ### Installing Python and PyQt4 on OSX
 In a terminal window 
@@ -77,3 +84,24 @@ Command|Note
 ``make clean`` | Remove compiled files and directories. Good to use when you have messed something up and want a clean start
 
 Play around with the different build options. You find them listed in the [[OpenTX Compilation Options]] page.
+
+## Build OpenTX 2.2 Firmware (next)
+Create a directory for the build, for example directly in the opentx folder
+```
+cd opentx
+mkdir build
+cd build
+```
+Run cmake with the configuration options pointing to OpenTX's source directory. You might adjust the path ```/usr/local/Cellar/qt5/5.6.0``` to match your local installation.
+
+```
+cmake -DPCB=TARANIS -DPCBREV=PCBPLUS -DHELI=YES -DCMAKE_PREFIX_PATH=/usr/local/Cellar/qt5/5.6.0 ..
+```
+
+Build the firmware:
+
+```
+make -j4 firmware
+```
+
+If you want to build everything including the companion 
