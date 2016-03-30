@@ -68,7 +68,7 @@ cd opentx
 git checkout next
 ```
 
-## Build OpenTX Firmware
+## Build OpenTX Firmware (2.1)
 First go to the source directory:
 ```text
 cd radio/src
@@ -104,4 +104,8 @@ Build the firmware:
 make -j4 firmware
 ```
 
-If you want to build everything including the companion 
+If you want to build everything including the companion use 
+
+```
+make
+```
