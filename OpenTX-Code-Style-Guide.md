@@ -9,7 +9,7 @@ Use two spaces for indentation. The only exception is the Makefile where the syn
 * The beginning curly brace goes on the next line
 * The name of the function (if composed of several words) uses lower case first word and Capital case for other words.
 * The parameters and other variables follow the same syntax as function names.
-* Start the functions on one module with the same keyword if it makes sense. For example all functions dealing with sd card start with `sd - ie `sdOpen()`, `sdClose()`
+* Start the functions on one module with the same keyword if it makes sense. For example all functions dealing with sd card start with `sd` - e.g. `sdOpen()`, `sdClose()`
 
 Example:
 ```c
