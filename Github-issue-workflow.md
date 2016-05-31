@@ -17,7 +17,10 @@ You have been warned.
 * Each committer starts by creating a local version of the master repository.
 * New ideas as well as bug reports are called **issues**. Before any work is started there must be an issue in the **issue list** of OpenTX. The issue list is hosted on the web by GitHub. The issue is used to discuss the problem/idea with others and report back progress. Easch issue has a unique OpenTX **issue number**.
 * When a commiter decides to start work on resolving an issue in the project, he first assigns himself to the issue.
-* He then creates an issue branch in the remote master repository by branching the branch called **next**. This is easiest to do by using the Web interface on Github. 
+* He then creates an issue branch in the remote master repository by branching from the appropriate branch. This is easiest to do by using the Web interface on Github. 
+  * If issue is marked as milestone 2.1.x branch from master 
+  * If issue is marked milestone 2.2, then branch from next branch
+
 * The new branch should be called something like **committergitname/name_of_the_isue_123** (if 123 is the issue number)
 * The next step is to fetch the new branch to the local repository.
 * Changes are made and tested within the branch in the local repository.
@@ -28,6 +31,7 @@ You have been warned.
 * When the change is accepted by one of the administrators, it is merged into the next branch. 
 * The administrator removes the issue branch from the remote repository.
 * The administrator closes the issue in the issue list. 
+* When the solution is merged into master then you port it to the next (2.2.) branch.
 
 ## Git Clients. 
 The git command line interface is a complete mess. Nothing like the logical subversion svn commands.  Using a graphical client is a must.  
