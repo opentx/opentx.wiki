@@ -1,0 +1,71 @@
+See also [[Companion Linux Build Instructions]]
+
+OpenTX 2.2 uses cmake for all parts of the project (radio firmware and Companion). In addition to the packages required by the previous versions of OpenTX a Qt5 development environment is needed.
+
+### On Ubuntu 14.04 following packages need to be installed:
+```text
+sudo apt-get install qt5-default qttools5-dev-tools qtmultimedia5-dev qttools5-dev
+```
+
+## OpenTX 2.2 compilation
+
+### Preparation of build directory
+* create a new folder inside `opentx` folder (which contains folders `companion`, `radio`)
+* move into that folder and execute cmake configuration command with appropriate options
+* run make, optionally defining which target(s) to build
+
+Short example for Tranis Plus radio:
+```
+$ cd opentx
+opentx $ mkdir build-taranis-debug && cd $_
+opentx/build-taranis-debug $ cmake -DPCB=TARANIS -DPCBREV=REVPLUS -DGVARS=YES -DLUA=YES -DDEBUG=YES -DCMAKE_BUILD_TYPE=Debug ../
+-- The C compiler identification is GNU 4.8.5
+-- The CXX compiler identification is GNU 4.8.5
+-- Check for working C compiler: /usr/bin/cc
+-- Check for working C compiler: /usr/bin/cc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++
+-- Check for working CXX compiler: /usr/bin/c++ -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- OpenTX 2.2.0
+-- Looking for SDL 
+-- Looking for include file pthread.h
+-- Looking for include file pthread.h - found
+-- Looking for pthread_create
+-- Looking for pthread_create - not found
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - found
+-- Found Threads: TRUE  
+SDL Include Path: /usr/include/SDL
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/cc
+USING -std=gnu++11
+WARNING: can't find gtests source, gtest target will not be available!
+-- Looking for QT lupdate 
+-- /usr/bin/lupdate
+QT lupdate: /usr/bin/lupdate
+-- Configuring done
+-- Generating done
+-- Build files have been written to: opentx/build-taranis-debug
+```
+
+Build firmware for the radio:
+```
+opentx/build-taranis-debug $ make firmware
+```
+
+Build Companion and simulator for Tranis Plus:
+```
+opentx/build-taranis-debug $ make companion22 opentx-taranisplus-simulator
+```
+
+Flash the radio with dfu-util (and build firmware if necessary):
+```
+opentx/build-taranis-debug $ make flash
+```
+
+
