@@ -22,6 +22,8 @@
 
 [[OpenTX Compilation Options]]
 
+[[OpenTX 2.2 Build Instructions]]
+
 [[Taranis Hardware Debugging]]
 
 [[Taranis Serial Port]]
