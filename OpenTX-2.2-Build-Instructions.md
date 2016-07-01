@@ -68,4 +68,29 @@ Flash the radio with dfu-util (and build firmware if necessary):
 opentx/build-taranis-debug $ make flash
 ```
 
+### Hints
+
+To see the actual commands that are executed by make use `VERBOSE=1` parameter with `make` command:
+```
+opentx/build-taranis-debug $ make firmware VERBOSE=1
+```
+
+***
+
+Cmake remembers (caches) all options, therefore this:
+```
+$ cmake -DPCB=TARANIS ../
+$ cmake -DLUA=YES ../
+$ cmake -DLUA=NO ../
+```
+is equivalent to:
+```
+cmake -DPCB=TARANIS -DLUA=NO
+```
+
+***
+To see all available cmake options use:
+```
+$ cmake -LH ../
+```
 
