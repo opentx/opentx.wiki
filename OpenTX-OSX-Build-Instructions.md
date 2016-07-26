@@ -23,9 +23,9 @@ In a terminal window
 ```text
 brew tap PX4/homebrew-px4
 brew update
-brew install gcc-arm-none-eabi xerces-c xsd cmake
+brew install gcc-arm-none-eabi xerces-c xsd cmake fox
 ```
-If you get assertion errors in gcc during compilation try a different gcc version (e.g. ```brew install cc-arm-none-eabi-49```)
+If you get assertion errors in gcc during compilation try a different gcc version (e.g. ```brew remove gcc-arm-none-eabi``` and ```brew install gcc-arm-none-eabi-49```)
 
 (Instructions based on [ArduPilot](http://dev.ardupilot.com/wiki/building-px4-with-make-on-mac/))
 
@@ -78,7 +78,7 @@ Command|Note
 :---|:---
 ``make`` | This builds in a loadable 9x binary file (opentx.bin) with default selections
 ``make PCB=TARANIS``|This builds a loadable Taranis binary file
-``make simu`` | **This does not work yet!** This results in an executable 9x simulator that can be started on the PC. To start it enter ``./simu``
+``make simu`` | This results in an executable 9x simulator that can be started on the PC. To start it enter ``./simu``
 ``make simu TRANSLATIONS=SE`` | This results in an executable 9x simulator with Swedish texts that can be started on the PC. Enter ``./simu`` to start it
 ``make simu PCB=TARANIS`` | This results in an executable Taranis simulator that can be started on the PC. To start it enter ``./simu``
 ``make clean`` | Remove compiled files and directories. Good to use when you have messed something up and want a clean start
