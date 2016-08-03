@@ -18,7 +18,7 @@ Short example for Tranis Plus radio:
 ```
 $ cd opentx
 opentx $ mkdir build-taranis-debug && cd $_
-opentx/build-taranis-debug $ cmake -DPCB=TARANIS -DPCBREV=REVPLUS -DGVARS=YES -DLUA=YES -DDEBUG=YES -DCMAKE_BUILD_TYPE=Debug ../
+opentx/build-taranis-debug $ cmake -DPCB=X9D+ -DGVARS=YES -DLUA=YES -DDEBUG=YES -DCMAKE_BUILD_TYPE=Debug ../
 -- The C compiler identification is GNU 4.8.5
 -- The CXX compiler identification is GNU 4.8.5
 -- Check for working C compiler: /usr/bin/cc
@@ -79,13 +79,13 @@ opentx/build-taranis-debug $ make firmware VERBOSE=1
 
 Cmake remembers (caches) all options, therefore this:
 ```
-$ cmake -DPCB=TARANIS ../
+$ cmake -DPCB=X9D ../
 $ cmake -DLUA=YES ../
 $ cmake -DLUA=NO ../
 ```
 is equivalent to:
 ```
-cmake -DPCB=TARANIS -DLUA=NO
+cmake -DPCB=XD9 -DLUA=NO
 ```
 
 ***
