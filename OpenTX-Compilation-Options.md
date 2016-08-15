@@ -33,7 +33,7 @@ To compile the firmware here is the syntax:
 | HELI | NO | YES | Heli support and menus  |
 | NAVIGATION | NO | POT1, POT2, POT3,<br>POTS, ROTENC</br> | Use only POT1/2/3 in menus navigation <br>or all POTS, or Rotary encoder |
 | PCB | 9X | 9X128, 9XR, 9XR128, <br>9XR2561, GRUVIN9X, </br>MEGA2560, SKY9X,<br>TARANIS</br> | Stock 9X/9XR or with Atmega 128, <br>gruvin9x, ersky9x, X9D boards |
-| PCBREV | REV1</b> (gruvin9x) <br><b>REVC</b> (ersky9x)</br> | REV0, REVA, REVB | Revision of the board <br>(ersky9x REVC/B/A or gruvin9x REV1/0) |
+| PCBREV | REV1</b> (gruvin9x) <br><b>REVC</b> (ersky9x)</br> <br><b>REVPLUS</b> (X9D+)</br>| REV0, REVA, REVB | Revision of the board <br>(ersky9x REVC/B/A or gruvin9x REV1/0) <br> (REVPLUS is used for the Taranis Plus) |
 | PPM_CENTER_ADJUSTABLE | NO | YES | Adjustable PPM center for servos in limits menu	PPM_LIMITS_SYMETRICAL | NO | YES | Symetrical PPM limits for servos in limits menu |
 | PPM_UNIT | PERCENT_PREC1 | PERCENT_PREC0, US | Units for PPM center in % or µs with precision 0 or 1  |
 | PWM_BACKLIGHT | NO | YES | Fade IN/OUT Backlight using PWM |
