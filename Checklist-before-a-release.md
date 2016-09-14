@@ -10,8 +10,6 @@ At each release I keep forgetting something, so now I will have a check list ...
 
 1.  Close the milestone
 
-1.  Send an email to the mailing list
-
 1.  Add a Post on the open-tx website
 
 
