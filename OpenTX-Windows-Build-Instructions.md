@@ -1,4 +1,4 @@
-## For 2.0 AND 2.1 only:
+## For 2.0 and 2.1 only:
 ### Install VC++ 10  
 vc_web.exe  
 Launch VC10 and close it again  
