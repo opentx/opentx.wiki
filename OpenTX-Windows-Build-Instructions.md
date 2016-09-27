@@ -93,7 +93,7 @@ Checkout branch "next"
 ## Building Companion:  
 Create companion build directory, e.g. c:\opentx-22\companion-build  
 Navigate to that folder and prepare the build:  
-`cmake -G "Visual Studio 10" ../code/ -DCMAKE_PREFIX_PATH=C:\Qt\Qt5.5.1\5.5\msvc2013`   
+`cmake -G "Visual Studio 10" ../code/ -DCMAKE_PREFIX_PATH=C:\Qt\Qt5.7.0\5.7\msvc2015`   
 Open OpenTX.sln in Visual Studio  
 Select "Release" in the dropdown on top that may show "Debug" by default  
 Right-click "ALL_BUILD" in the solution explorer and click "Build".  
@@ -103,7 +103,7 @@ You will find companion-windows-2.2.x.exe in folder "C:\opentx-22\companion-buil
 ## Building firmware:  
 Create firmware build directory, e.g. c:\opentx-22\firmware-build  
 Navigate to that folder and prepare the build for the radio type you want to target and its options, e.g  
-`cmake -G "MinGW Makefiles" ../code/ -DCMAKE_PREFIX_PATH=C:\Qt\Qt5.5.1\5.5\msvc2013 -DPCB=TARANIS -DPCBREV=REVPLUS -DHELI=YES -DGVARS=YES -DTRANSLATIONS=EN -DLUA=YES -DMIXERS_MONITOR=YES -DTIMERS=3`  
+`cmake -G "MinGW Makefiles" ../code/ -DCMAKE_PREFIX_PATH=C:\Qt\Qt5.7.0\5.7\msvc2015 -DPCB=TARANIS -DPCBREV=REVPLUS -DHELI=YES -DGVARS=YES -DTRANSLATIONS=EN -DLUA=YES -DMIXERS_MONITOR=YES -DTIMERS=3`  
 CMake will complain about sh.exe being in the path. Ignore it and just run the same command a 2nd time, it will work.   
 Start build with `mingw32-make -j 4 firmware` (replace 4 with the number of cores on your processor for best performance)  
 You will find "firmware.bin" ready to flash using companion in that same folder!  
