@@ -2,7 +2,7 @@
 ### Install VC++ 10  
 vc_web.exe  
 Launch VC10 and close it again  
-Install VS10 SP1  
+Install VS10 SP1: https://www.microsoft.com/en-us/download/details.aspx?id=23691
 
 ### Install QT 4.8.7 for VS2010  
 http://download.qt.io/official_releases/qt/4.8/4.8.7/qt-opensource-windows-x86-vs2010-4.8.7.exe
@@ -107,4 +107,3 @@ Navigate to that folder and prepare the build for the radio type you want to tar
 CMake will complain about sh.exe being in the path. Ignore it and just run the same command a 2nd time, it will work.   
 Start build with `mingw32-make -j 4 firmware` (replace 4 with the number of cores on your processor for best performance)  
 You will find "firmware.bin" ready to flash using companion in that same folder!  
-
