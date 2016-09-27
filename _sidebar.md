@@ -12,8 +12,6 @@
 
 [[Companion OSX Build Instructions]]
 
-[[Companion Windows Build Instructions]]
-
 [[OpenTX Linux Build Instructions]]
 
 [[OpenTX OSX Build Instructions]]
