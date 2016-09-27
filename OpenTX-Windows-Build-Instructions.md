@@ -91,17 +91,19 @@ Clone https://github.com/opentx/opentx.git in a folder, e.g. c:\opentx-22\code
 Checkout branch "next"  
 
 ## Building Companion:  
-Create companion build directory, e.g. c:\opentx-22\companion-build  
+Create companion build directory, e.g. c:\opentx\companion-build  
+Select the correct branch using your git client (`2.0` for 2.0, `master` for 2.1, `next` for 2.2)  
 Navigate to that folder and prepare the build:  
 `cmake -G "Visual Studio 10" ../code/ -DCMAKE_PREFIX_PATH=C:\Qt\Qt5.7.0\5.7\msvc2015`   
 Open OpenTX.sln in Visual Studio  
 Select "Release" in the dropdown on top that may show "Debug" by default  
 Right-click "ALL_BUILD" in the solution explorer and click "Build".  
 Right-click "installer" in the solution explorer and click "Build".  
-You will find companion-windows-2.2.x.exe in folder "C:\opentx-22\companion-build\companion", which you can now launch and install!  
+You will find companion-windows-2.2.x.exe in folder "C:\opentx\companion-build\companion", which you can now launch and install!  
 
 ## Building firmware:  
-Create firmware build directory, e.g. c:\opentx-22\firmware-build  
+Create firmware build directory, e.g. c:\opentx\firmware-build  
+Select the correct branch using your git client (`2.0` for 2.0, `master` for 2.1, `next` for 2.2)  
 Navigate to that folder and prepare the build for the radio type you want to target and its options, e.g  
 `cmake -G "MinGW Makefiles" ../code/ -DCMAKE_PREFIX_PATH=C:\Qt\Qt5.7.0\5.7\msvc2015 -DPCB=TARANIS -DPCBREV=REVPLUS -DHELI=YES -DGVARS=YES -DTRANSLATIONS=EN -DLUA=YES -DMIXERS_MONITOR=YES -DTIMERS=3`  
 CMake will complain about sh.exe being in the path. Ignore it and just run the same command a 2nd time, it will work.   
