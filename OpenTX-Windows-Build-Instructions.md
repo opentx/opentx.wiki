@@ -105,7 +105,7 @@ You will find companion-windows-2.2.x.exe in folder "C:\opentx\companion-build\c
 Create firmware build directory, e.g. c:\opentx\firmware-build  
 Select the correct branch using your git client (`2.0` for 2.0, `master` for 2.1, `next` for 2.2)  
 Navigate to that folder and prepare the build for the radio type you want to target and its options, e.g  
-`cmake -G "MinGW Makefiles" ../code/ -DCMAKE_PREFIX_PATH=C:\Qt\Qt5.7.0\5.7\msvc2015 -DPCB=TARANIS -DPCBREV=REVPLUS -DHELI=YES -DGVARS=YES -DTRANSLATIONS=EN -DLUA=YES -DMIXERS_MONITOR=YES -DTIMERS=3`  
+`cmake -G "MinGW Makefiles" ../code/ -DCMAKE_PREFIX_PATH=C:\Qt\Qt5.7.0\5.7\msvc2015 -DPCB=X9D -DHELI=YES -DGVARS=YES -DTRANSLATIONS=EN -DLUA=YES -DMIXERS_MONITOR=YES -DTIMERS=3`  
 CMake will complain about sh.exe being in the path. Ignore it and just run the same command a 2nd time, it will work.   
 Start build with `mingw32-make -j 4 firmware` (replace 4 with the number of cores on your processor for best performance)  
 You will find "firmware.bin" ready to flash using companion in that same folder!  
