@@ -67,8 +67,8 @@ Unzip SDL-x.x.xx-win32.zip to "C:\Programs\SDL\" (x.x.xx represents version numb
 Navigate to "C:\Programs\SDL\lib\x86" or if you have a 64bit system "C:\Programs\SDL\lib\x64". Select all the files in this directory, copy them, go one directory level up, paste them.  
 
 ### MSinttypes   
-http://msinttypes.googlecode.com/files/msinttypes-r26.zip   
-Unzip the contents to "C:\Programs\msinttypes\"  
+https://github.com/chemeris/msinttypes  
+Copy the 2 files to "C:\Programs\msinttypes\"  
 
 ### PThreads  
 ftp://sourceware.org/pub/pthreads-win32/pthreads-w32-2-8-0-release.exe  
