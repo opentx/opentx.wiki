@@ -145,7 +145,7 @@ wget -q http://ftp.de.debian.org/debian/pool/main/g/gcc-avr/gcc-avr_4.7.2-2_amd6
 
 # add the PATH to .bashrc (works for bash)
 if ! grep -q gcc-arm-none-eabi ~/.bashrc ; then
-  echo '[ -x /opt/gcc-arm-none-eabi/bin/arm-none-eabi-gcc ] && PATH=/opt/gcc-arm-none-eabi/bin:/opt/opentx/radio/util:${PATH}' ~/.bashrc
+  echo '[ -x /opt/gcc-arm-none-eabi/bin/arm-none-eabi-gcc ] && PATH=/opt/gcc-arm-none-eabi/bin:/opt/opentx/radio/util:${PATH}' >>~/.bashrc
 fi
 
 PATH=/opt/gcc-arm-none-eabi/bin:/opt/opentx/radio/util:${PATH}
