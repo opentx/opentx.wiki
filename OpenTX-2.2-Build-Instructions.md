@@ -94,3 +94,6 @@ To see all available cmake options use:
 $ cmake -LH ../
 ```
 
+***
+If you have problems building - try a fresh checkout. compiling 2.1 leaves files that mess 2.2 build.
+
