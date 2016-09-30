@@ -1,10 +1,28 @@
 See also [[Companion Linux Build Instructions]]
 
-OpenTX 2.2 uses cmake for all parts of the project (radio firmware and Companion). In addition to the packages required by the previous versions of OpenTX a Qt5 development environment is needed.
+OpenTX 2.2 uses cmake for all parts of the project (radio firmware and Companion). **In addition** to the packages required by the previous versions of OpenTX a Qt5 development environment is needed.
 
 ### On Ubuntu 14.04 following packages need to be installed:
 ```text
 sudo apt-get install qt5-default qttools5-dev-tools qtmultimedia5-dev qttools5-dev
+```
+
+### On MAC OS X the following packages need to be installed:
+```text
+brew install qt5
+```
+If cmake complains about qt5 you have to add the path to qt5 libs - the example from below with -DCMAKE_PREFIX_PATH added:
+```
+opentx/build-taranis-debug $ cmake -DPCB=X9D+ -DGVARS=YES -DLUA=YES -DDEBUG=YES -DCMAKE_BUILD_TYPE=Debug ../
+ -DCMAKE_PREFIX_PATH=/usr/local/Cellar/qt5/5.6.1-1
+```
+you can find the path with:
+```
+opentx/build-taranis-debug $ brew info qt5
+qt5: stable 5.6.1-1 (bottled), HEAD [keg-only]
+Version 5 of the Qt framework
+https://www.qt.io/
+/usr/local/Cellar/qt5/5.6.1-1 (7,494 files, 315.6M)
 ```
 
 ## OpenTX 2.2 compilation
