@@ -103,7 +103,7 @@ $ cmake -DLUA=NO ../
 ```
 is equivalent to:
 ```
-cmake -DPCB=XD9 -DLUA=NO
+cmake -DPCB=X9D -DLUA=NO
 ```
 
 ***
