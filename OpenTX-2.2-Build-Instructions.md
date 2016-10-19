@@ -120,7 +120,7 @@ If you have problems building - try a fresh checkout. compiling 2.1 leaves files
 * Get QT and install it. Should create a dir like ``Qt/5.7/clang_64`` that has the QT libraries.
 
 * Build the dependencies: libusb, libsdl and dfu-util. You need to build these by hand since Homebrew does not allow setting ``MACOSX_DEPLOYMENT_TARGET`` 
-  ** libusb
+  * libusb
 ```
 wget https://github.com/libusb/libusb/releases/download/v1.0.20/libusb-1.0.20.tar.bz2
 export MACOSX_DEPLOYMENT_TARGET=10.9
@@ -130,7 +130,7 @@ cd libusb-1.0.20
 make
 sudo make install
 ```
-** dfu-util
+  * dfu-util
 ```
 wget https://downloads.sourceforge.net/project/dfu-util/dfu-util-0.9.tar.gz
 export MACOSX_DEPLOYMENT_TARGET=10.9
@@ -140,7 +140,7 @@ cd dfu-util-0.9
 make 
 sudo make install
 ```
-** libSDL
+  * libSDL
 ```
 wget https://www.libsdl.org/release/SDL-1.2.15.tar.gz
 tar xfv SDL-1.2.15.tar.gz
