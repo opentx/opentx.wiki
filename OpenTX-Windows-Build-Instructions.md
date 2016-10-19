@@ -110,7 +110,7 @@ CMake will complain about sh.exe being in the path. Ignore it and just run the s
 Start build with `mingw32-make -j 4 firmware` (replace 4 with the number of cores on your processor for best performance)  
 You will find "firmware.bin" ready to flash using companion in that same folder!  
 
-## Building firmware 2.1 or 2.0 (ARM only):  
+## Building firmware 2.1 or 2.0:  
 Navigate to the radio source directory e.g. c:\opentx-21\code\radio\src  
 Make sure the enviroment is clean:  
 ```
