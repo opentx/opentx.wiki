@@ -118,4 +118,4 @@ del /s *.o
 make clean
 ```
 Run the build for the radio type you want to target and its options, e.g `mingw32-make PCB=TARANIS PCBREV=REVPLUS HELI=YES GVARS=YES TRANSLATIONS=EN LUA=YES MIXERS_MONITOR=YES`  
-You will find "firmware.bin" ready to flash using companion in that same folder!  
+You will find "opentx.bin" ready to flash using companion in that same folder!  
