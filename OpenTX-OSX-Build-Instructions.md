@@ -109,3 +109,68 @@ If you want to build everything including the companion use
 ```
 make
 ```
+
+
+# Building a release (for 10.9+)
+* Install Xcode and Xcode command line tools
+* Get QT and install it. Should create a dir like ``Qt/5.7/clang_64`` that has the QT libraries.
+
+* Install build time only dependencies via homebrew (http://brew.sh):
+         
+          /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+          brew install cmake pyqt
+
+* Build the dependencies that will later be included with Companion: libusb, libsdl and dfu-util. You need to build these by hand since Homebrew does not allow setting ``MACOSX_DEPLOYMENT_TARGET`` 
+  * libusb
+          
+          wget https://github.com/libusb/libusb/releases/download/v1.0.20/libusb-1.0.20.tar.bz2
+          export MACOSX_DEPLOYMENT_TARGET=10.9
+          tar xfv libusb-1.0.20.tar.bz2
+          cd libusb-1.0.20
+          ./configure
+          make
+          sudo make install
+   
+  * dfu-util
+
+          wget https://downloads.sourceforge.net/project/dfu-util/dfu-util-0.9.tar.gz
+          export MACOSX_DEPLOYMENT_TARGET=10.9
+          tar xfv dfu-util-0.9.tar.gz
+          cd dfu-util-0.9
+          ./configure
+          make 
+          sudo make install
+  * libSDL
+
+          wget https://www.libsdl.org/release/SDL-1.2.15.tar.gz
+          tar xfv SDL-1.2.15.tar.gz
+          export MACOSX_DEPLOYMENT_TARGET=10.9
+          cd SDL-1.2.15
+          wget 'https://bugzilla-attachments.libsdl.org/attachment.cgi?id=1320' -O patch1
+          wget 'https://bugzilla-attachments.libsdl.org/attachment.cgi?id=1324' -O patch2
+          wget 'https://hg.libsdl.org/SDL/raw-rev/91ad7b43317a' -O patch3
+          patch -p1 < patch1
+          patch -p1 < patch2
+          patch -p1 < patch3
+          ./configure --without-x 
+          make
+          sudo make install
+
+* (Optional) Check libraries/binaries for the minimal OS X version
+
+          otool -l /usr/local/lib/libusb-1.0.0.dylib |grep -A 3 MIN_MACOS
+                cmd LC_VERSION_MIN_MACOSX
+            cmdsize 16
+            version 10.9
+                sdk 10.11
+
+* Clone OpenTX
+
+          git clone -b next https://github.com/opentx/opentx ~/opentx
+
+* Build release
+
+          mkdir -p ~/out/
+           ~/opentx/tools/build-companion.sh ~/opentx ~/out/ test
+
+* in `~/out/` a complete dmg should be present (```opentx-companion-2.2.0test.dmg```)
