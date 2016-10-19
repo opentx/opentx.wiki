@@ -118,7 +118,7 @@ make
 * Install build time only dependencies via homebrew (http://brew.sh):
          
           /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-          brew install cmake pyqt
+          brew install cmake pyqt pkg-config
 
 * Build the dependencies that will later be included with Companion: libusb, libsdl and dfu-util. You need to build these by hand since Homebrew does not allow setting ``MACOSX_DEPLOYMENT_TARGET`` 
   * libusb
@@ -130,6 +130,8 @@ make
           ./configure
           make
           sudo make install
+          cd ..
+          
    
   * dfu-util
 
