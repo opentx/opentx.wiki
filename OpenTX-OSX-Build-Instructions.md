@@ -23,7 +23,7 @@ In a terminal window
 ```text
 brew tap PX4/homebrew-px4
 brew update
-brew install gcc-arm-none-eabi xerces-c xsd cmake fox
+brew install gcc-arm-none-eabi xerces-c xsd cmake fox dfu-util
 ```
 If you get assertion errors in gcc during compilation try a different gcc version (e.g. ```brew remove gcc-arm-none-eabi``` and ```brew install gcc-arm-none-eabi-49```)
 
@@ -34,13 +34,13 @@ If you want to build Companion or the simulator also install Qt and SDL
 brew install sdl qt5
 ```
 
-### Installing Python and PyQt4 on OSX
+### Installing Python and PyQt5 on OSX
 In a terminal window 
 ```text
 brew install python
-brew install pyqt
+brew install pyqt5 --with-python
 ```
-This will install python, pyqt and sip, which pyqt depends on.
+This will install python, pyqt5 and sip, which pyqt depends on.
 
 This is what you need to install to build binaries
 
