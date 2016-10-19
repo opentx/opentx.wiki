@@ -87,25 +87,35 @@ https://www.sourcetreeapp.com
 Answer Yes to global configuration file creation, skip setup, no SSH key  
 Add "C:\Users\[YOURUSERNAME]\AppData\Local\Atlassian\SourceTree\git_local\bin" to PATH  
 
-Clone https://github.com/opentx/opentx.git in a folder, e.g. c:\opentx-22\code  
-Checkout branch "next"  
+Clone https://github.com/opentx/opentx.git in a folder, e.g. c:\opentx\code
 
 ## Building Companion:  
+Check out the correct branch using your git client (`2.0` for 2.0, `master` for 2.1, `next` for 2.2)  
 Create companion build directory, e.g. c:\opentx\companion-build  
-Select the correct branch using your git client (`2.0` for 2.0, `master` for 2.1, `next` for 2.2)  
 Navigate to that folder and prepare the build:  
-`cmake -G "Visual Studio 10" ../code/ -DCMAKE_PREFIX_PATH=C:\Qt\Qt5.7.0\5.7\msvc2015`   
+For 2.2: `cmake -G "Visual Studio 14" ../code/ -DCMAKE_PREFIX_PATH=C:\Qt\Qt5.7.0\5.7\msvc2015`   
+For 2.1 and 2.0: `cmake -G "Visual Studio 10" ../code/ -DCMAKE_PREFIX_PATH=C:\Qt\4.8.7`   
 Open OpenTX.sln in Visual Studio  
 Select "Release" in the dropdown on top that may show "Debug" by default  
 Right-click "ALL_BUILD" in the solution explorer and click "Build".  
 Right-click "installer" in the solution explorer and click "Build".  
-You will find companion-windows-2.2.x.exe in folder "C:\opentx\companion-build\companion", which you can now launch and install!  
+You will find companion-windows-x.y.z.exe in folder "C:\opentx\companion-build\companion" (2.2) or in "C:\opentx\companion-build" (2.1 and 2.0), which you can now launch and install!  
 
-## Building firmware:  
-Create firmware build directory, e.g. c:\opentx\firmware-build  
+## Building firmware 2.2:  
 Select the correct branch using your git client (`2.0` for 2.0, `master` for 2.1, `next` for 2.2)  
+Create firmware build directory, e.g. c:\opentx\firmware-build  
 Navigate to that folder and prepare the build for the radio type you want to target and its options, e.g  
 `cmake -G "MinGW Makefiles" ../code/ -DCMAKE_PREFIX_PATH=C:\Qt\Qt5.7.0\5.7\msvc2015 -DPCB=X9D -DHELI=YES -DGVARS=YES -DTRANSLATIONS=EN -DLUA=YES -DMIXERS_MONITOR=YES -DTIMERS=3`  
 CMake will complain about sh.exe being in the path. Ignore it and just run the same command a 2nd time, it will work.   
 Start build with `mingw32-make -j 4 firmware` (replace 4 with the number of cores on your processor for best performance)  
+You will find "firmware.bin" ready to flash using companion in that same folder!  
+
+## Building firmware 2.1 or 2.0:  
+Navigate to the radio source directory e.g. c:\opentx-21\code\radio\src  
+Make sure the enviroment is clean:  
+```
+del /s *.o
+make clean
+```
+Run the build for the radio type you want to target and its options, e.g `mingw32-make PCB=TARANIS PCBREV=REVPLUS HELI=YES GVARS=YES TRANSLATIONS=EN LUA=YES MIXERS_MONITOR=YES`  
 You will find "firmware.bin" ready to flash using companion in that same folder!  
