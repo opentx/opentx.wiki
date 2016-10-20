@@ -44,48 +44,16 @@ This will install python, pyqt5 and sip, which pyqt depends on.
 
 This is what you need to install to build binaries
 
-**The simulators do not build yet**
-
 ## Prepare the source code
 Navigate to wherever you want to store the source code. Issue the following command (it will take quite a while to complete):
 
 ```text
-git clone https://github.com/opentx/opentx
+git clone -b next https://github.com/opentx/opentx
 ```
 
-Git has now built a cloned OpenTX repository for you. The first thing you should do is to select which branch of the repository you want to use.    
-If you want the latest stable release you should check out master:
+Git has now built a cloned OpenTX repository for you and switch directly to the next branch. 
 
-```text
-cd opentx
-git checkout master
-```
-
-If you want the bleeding edge development you should check out next:
-
-```text
-cd opentx
-git checkout next
-```
-
-## Build OpenTX Firmware (2.1)
-First go to the source directory:
-```text
-cd radio/src
-```
-
-Command|Note
-:---|:---
-``make`` | This builds in a loadable 9x binary file (opentx.bin) with default selections
-``make PCB=TARANIS``|This builds a loadable Taranis binary file
-``make simu`` | This results in an executable 9x simulator that can be started on the PC. To start it enter ``./simu``
-``make simu TRANSLATIONS=SE`` | This results in an executable 9x simulator with Swedish texts that can be started on the PC. Enter ``./simu`` to start it
-``make simu PCB=TARANIS`` | This results in an executable Taranis simulator that can be started on the PC. To start it enter ``./simu``
-``make clean`` | Remove compiled files and directories. Good to use when you have messed something up and want a clean start
-
-Play around with the different build options. You find them listed in the [[OpenTX Compilation Options]] page.
-
-## Build OpenTX 2.2 Firmware (next)
+## Build OpenTX 2.2 Firmware and companion
 Create a directory for the build, for example directly in the opentx folder
 ```
 cd opentx
@@ -110,8 +78,14 @@ If you want to build everything including the companion use
 make
 ```
 
+If you want to build a disk image (dmg)
+```
+make package
+```
 
-# Building a release (for 10.9+)
+# Building a release
+Warning the steps are quite tidious and *only* required if you want to build Companion/Disk Image that runs on older version of Mac OS X than your own development machine Mac OS X. For development and personal use it is fine to just use packages from homebrew. Also using `MACOSX_DEPLOYMENT_TARGET` can somtetimes lead to strange errors.
+
 * Install Xcode and Xcode command line tools
 * Get QT and install it. Should create a dir like ``Qt/5.7/clang_64`` that has the QT libraries.
 
