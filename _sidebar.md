@@ -10,11 +10,14 @@
 
 [[Companion Linux Build Instructions]]
 
-[[Companion OSX Build Instructions]]
+[[Companion 2.1 OSX Build Instructions]]
 
 [[OpenTX Linux Build Instructions]]
 
-[[OpenTX OSX Build Instructions]]
+[[OpenTX 2.1 OSX Build Instructions]]
+
+[[OpenTX 2.2 OSX Build Instructions]]
+
 
 [[OpenTX Windows Build Instructions]]
 
