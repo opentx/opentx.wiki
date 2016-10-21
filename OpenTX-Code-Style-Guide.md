@@ -54,3 +54,25 @@ Example:
     // some code (usually multiple lines)
   }
 ```
+
+### Enumerator Names
+
+Enumerators (for both scoped and unscoped enums) should be named like constants: ENUM_NAME.
+
+Example:
+```c
+enum Analogs {
+  STICK,
+  TX_VOLTAGE,
+};  
+```
+
+### Macro Names
+
+They should be named with all capitals and underscores.
+
+Example:
+```c
+#define ROUND(x) ...
+#define PI_ROUNDED 3.0
+```
