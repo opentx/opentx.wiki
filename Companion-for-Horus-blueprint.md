@@ -3,7 +3,6 @@
 ## New
 Open new modellist window the main control will be tree view. Default values applied to radio settings, categories and models list empty.
 
-
 ## Read Models and Settings from Radio
 User navigates to the drive/folder where the RADIO and MODELS directories reside (where the SD card from the radio is mounted). The returned path is used to read:
  * radio settings are read from <path>/RADIO/radio.bin
@@ -21,6 +20,10 @@ User navigates to the file with the new extension (perhaps .eepe2). This file co
 
 ## Save
 User gives the new filename and path to save to. Companino construct the new .eepe2 file from the new modellist window and writes the file. 
+
+## Simulation
+Create full radio directory structure from the current model-list in a temporary directory and use that path as an argument to the simulator. We will need to modify the simpgmspace file functions to open radio/model settings file from this location and other files (like sounds) from the normal location (user defined SD card image).
+
 
 # Storage model
 
