@@ -34,6 +34,11 @@ Create full radio directory structure from the current model-list in a temporary
 
  * Contents and structure of the archive: basically just follow the layout that is used on the radio. Optionally we could add one additional file for the version if needed).
 
+Candidate libraries for working with archives:
+ * https://github.com/libarchive/libarchive
+ * https://github.com/paulharris/miniz
+ * http://quazip.sourceforge.net/
+ * https://bitbucket.org/wbenny/ziplib/wiki/Home
 
 
 ## New model-list window
