@@ -70,7 +70,7 @@ Now we have copy of Master branch.
 * But we need to get NEXT branch as well.
 In my opinion the easiest way to do this is following command :
 
-
+ `cd opentx`
  `git checkout -b next origin/next`
 
 This command creates branch NEXT in our computer and “connect” it to ORIGIN/NEXT from github, gets all files and switch(_checkout_) to it. Now our active local branch is _NEXT_
