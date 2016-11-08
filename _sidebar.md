@@ -6,7 +6,7 @@
 
 [[Github Issue Workflow]]
 
-[[Translators Github Guide]]
+[[OpenTX Git Development Workflow]]
 
 [[Companion Linux Build Instructions]]
 

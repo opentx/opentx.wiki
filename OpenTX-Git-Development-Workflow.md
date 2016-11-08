@@ -1,16 +1,26 @@
-**An OpenTX and OpenTX Companion translation tutorial**
+**OpenTX Git development workflow guide**
 
 ## Working with Git
-When you want to help out with translations of the OpenTX and/or the OpenTX Companion you will
-have to deal with git. If  you are no familiar with programming, you can see git as a kind of
-database for source code. Each time a source file is changed, it is entered into the datbase and
-used to build the programs. The old versions of the file is however kept intact and can be
+When you want to help out with coding for the OpenTX project you will
+have to deal with the git source control system. If you are not familiar with programming, you can see git as a kind of
+database for source code. Each time a source file is changed, it is entered into the database and
+used to build the programs. The old versions of the file are however kept intact and can be
 retrieved again. Git is the mechanism that makes it possible to work together on the projects
 without risking the integrity of the project each time a member changes a file.  
 
-It is possible to use many parallell development activities ongoing in the same project by using
-git branches. You can see the branches separate copies of all the documents in the project.  
-When you work in a change, you should do so in a private branch which you create before you start
+### Git forks
+In Git lingo, a **fork** is simply a duplicate copy of a repository (project). When you create a fork you're making 
+your very own copy of the entire project, to which you can do anything you want, unlike the main repository 
+to which you would not have write access. Github makes it very easy to create a fork, 
+and keep a link to the original repository it was created from to allow submitting work to it easily.  
+On OpenTX we recommend new and/or inexperienced developers to initially create their own fork to work in. 
+Eventually once they get used to the process and our coding conventions we will give them write access 
+to the main repository.
+
+### Git Branches  
+It is possible to have many parallel development activities going on in the same project by using
+git branches. You can see the branches as separate copies of all the documents in the project.  
+When you work on a change, you should do so in a private branch which you create before you start
 changing things. A document may be changed at the same time in two branches and at a later point be
 combined again.   
 Combining branches is called **merging** and is a very common git procedure.  
@@ -18,38 +28,47 @@ When you work with git, you change your files on your local machine and store th
 repository. Saving a file to your local repository is called **committing**.  
 When you are done you can upload your committed files to the common git server. This is done by
 **pushing** the files to the server. You keep committing and pushing until all the work is completed.
-You then make a request for your working branch to be merged into the next branch. This is called to
-make a **pull requiest**.
+You then make a request for your working branch to be merged into the next branch. This is called making 
+a **pull request**.
 
-###Git Branches 
-The two most important branches are the **master** branch and the **next** branch.  
-The master branch is a historical archive for the latest released version. There is no point in
-changing anything in the master branch, since the release has already been made.  
-The next branch is where all development branches are merged together. It is the "bleeding edge" of
-the development tree. It is however important to make every effort to keep next buildable and functional.
-Therefore files are not changed directly in next. Insted a sub-branch for next is made for each change,
-e.g. a translation update. The changes are made to the subbranch. It is tested and polished until it is
-ready to be included in the mainstram development and lastly marged back into the next branch.
+The two most important branches in OpenTX are the `master` branch and the `next` branch.  
+The `master` branch holds the current major release version, and will typically only receive bugfixes 
+and minor changes. The `next` branch is the work in progress for the next upcoming major release, and 
+is the "bleeding edge" of the development tree.  
+After a new major release the focus is initially on the `master` branch to fix bugs and finish implementing
+new features that had been planned for that release. When that gets sufficiently "stable" i.e. there is not 
+much more to do the `next` branch will be split from the current status, the `master` branch will be switched to 
+"maintenance" status i.e. no more features, only bugfixes, and development focus will move onto `next`.  
+When you want to do changes it is important to talk with the developers first and describe your intentions to 
+know which of the branches they should target.  
+After the split any changes made in `master` that are to live on in future versions need to also be manually 
+applied to `next`. This may be a straightforward process of doing the exact same changes in case the affected 
+functionality is still identical in both branches, referred to as a **cherry-pick** in git, or involve major recoding 
+work in case there have already been changes in the underlying functions.  
+In a similar way, some work done in `next` may be **back-ported** into `master` if it is deemed to be important.  
 
+## Summary:
 
-***
-Things you should **NEVER** do: 
+- You will start by creating your own **fork** of OpenTX on Github
+- You will **clone** that fork into a local repository on your own computer using a Git client
+- You will add the main OpenTX repository as a second **remote** for your local repository
 
-* Push files directly to the master branch
-* Push files directly to the next branch
+When you want to work on a particular thing:
+- You will **checkout** either the `master` or `next` branch depending on what your work should be based on 
+following discussion with the OpenTX developers
+- You will **pull** the current status of OpenTX's branch into yours to start from where things are standing in the main project
+- You will create a **branch** in your local repository, based on the checked out branch
+- You will code your feature/change, possibly in several steps, **committing** your work to your branch regularly
+- You will **push** the new commits from your local repository to your Github fork online regularly
+- Once you are finished with your work, you will open a **pull request** between your branch and the branch it was 
+based on in the main OpenTX repo
+- You will get comments, advice, requests about your work, which may require you to code/commit/push changes, which will 
+automatically update the existing pull request
+- When the OpenTX developers are happy with your work they will **merge** the pull request, thereby including your work 
+into the main codebase
+- Time to party!
 
-
-***
-Things you will often do:
-
-* Create new working branches from the next branch.
-* Change working branch. To change active branch you use: `git checkout BRANCH_NAME`
-* if you are lost in your work save your changed files somewhere away from git tree. Then delete all
- inside your git tree and start from the beginning - this will save your time.
-
-
-***
-
+__________________ **TODO**  _____________________________
 
 ##Step by step
 *  Create directory when you are planning to keep your files from git : 
