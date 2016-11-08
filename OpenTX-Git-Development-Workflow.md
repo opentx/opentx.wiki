@@ -1,5 +1,3 @@
-**OpenTX Git development workflow guide**
-
 ## Working with Git
 When you want to help out with coding for the OpenTX project you will
 have to deal with the git source control system. If you are not familiar with programming, you can see git as a kind of
@@ -26,10 +24,10 @@ combined again.
 Combining branches is called **merging** and is a very common git procedure.  
 When you work with git, you change your files on your local machine and store them in your local git
 repository. Saving a file to your local repository is called **committing**.  
-When you are done you can upload your committed files to the common git server. This is done by
+When you are done you can upload your committed files to the github server by
 **pushing** the files to the server. You keep committing and pushing until all the work is completed.
-You then make a request for your working branch to be merged into the next branch. This is called making 
-a **pull request**.
+You then make a request for your working branch to be merged into the original project's repository. 
+This is called making a **pull request**.
 
 The two most important branches in OpenTX are the `master` branch and the `next` branch.  
 The `master` branch holds the current major release version, and will typically only receive bugfixes 
