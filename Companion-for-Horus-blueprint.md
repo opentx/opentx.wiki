@@ -39,7 +39,7 @@ Candidate libraries for working with archives:
  * https://github.com/paulharris/miniz
  * http://quazip.sourceforge.net/
  * https://bitbucket.org/wbenny/ziplib/wiki/Home
- * https://nih.at/libzip/index.html
+ * https://nih.at/libzip/index.html (C++ wrapper http://markand.bitbucket.org/libzip/index.html)
 
 
 ## New model-list window
