@@ -151,6 +151,7 @@ fi
 PATH=/opt/gcc-arm-none-eabi/bin:/opt/opentx/radio/util:${PATH}
 
 cd /opt
+rm -r opentx
 git clone https://github.com/opentx/opentx
 cd opentx
 git checkout next
