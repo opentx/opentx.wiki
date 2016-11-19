@@ -159,7 +159,7 @@ git checkout next
 mkdir build-myradio && cd build-myradio
 
 cmake -DTRANSLATIONS=NL -DMULTIMODULE=YES -DUSB=MASSSTORAGE -DDANGEROUS_MODULE_FUNCTIONS=YES -DPCB=HORUS -DGVARS=YES -DLUA=YES -DCMAKE_BUILD_TYPE=Debug -DALLOW_NIGHTLY_BUILDS=YES -DHELI=NO ../
-make -j4
+make -j4 firmware
 
 cmake -LH ../
 
