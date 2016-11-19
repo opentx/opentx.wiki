@@ -156,10 +156,19 @@ git clone https://github.com/opentx/opentx
 cd opentx
 git checkout next
 
-mkdir build-myradio && cd build-myradio
+mkdir horus && cd horus
 
 cmake -DTRANSLATIONS=NL -DMULTIMODULE=YES -DUSB=MASSSTORAGE -DDANGEROUS_MODULE_FUNCTIONS=YES -DPCB=HORUS -DGVARS=YES -DLUA=YES -DCMAKE_BUILD_TYPE=Debug -DALLOW_NIGHTLY_BUILDS=YES -DHELI=NO ../
 make -j4 firmware
+
+cd ..
+
+mkdir x9d+ && cd x9d+ 
+
+
+cmake -DTRANSLATIONS=NL -DMULTIMODULE=YES -DDANGEROUS_MODULE_FUNCTIONS=YES -DPCB=X9D+ -DGVARS=YES -DLUA=YES -DCMAKE_BUILD_TYPE=Debug -DALLOW_NIGHTLY_BUILDS=YES -DHELI=NO ../
+make -j4 firmware
+
 
 cmake -LH ../
 
