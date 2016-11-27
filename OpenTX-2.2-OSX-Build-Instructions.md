@@ -63,7 +63,7 @@ cd build
 Run cmake with the configuration options pointing to OpenTX's source directory. You might adjust the path ```/usr/local/Cellar/qt5/5.6.0``` to match your local installation.
 
 ```
-cmake -DPCB=XD9+ -DHELI=YES -DCMAKE_PREFIX_PATH=/usr/local/Cellar/qt5/5.6.0 ..
+cmake -DPCB=X9D+ -DHELI=YES -DCMAKE_PREFIX_PATH=/usr/local/Cellar/qt5/5.6.0 ..
 ```
 
 Build the firmware:
