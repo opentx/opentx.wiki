@@ -116,6 +116,17 @@ Warning the steps are quite tidious and *only* required if you want to build Com
           ./configure
           make 
           sudo make install
+
+  * avrdude
+
+          wget http://download.savannah.gnu.org/releases/avrdude/avrdude-6.3.tar.gz
+          export MACOSX_DEPLOYMENT_TARGET=10.9
+          tar xfv avrdude-6.3.tar.gz
+          cd avrdude-6.3
+          ./configure
+          make 
+          sudo make install
+
   * libSDL
 
           wget https://www.libsdl.org/release/SDL-1.2.15.tar.gz
