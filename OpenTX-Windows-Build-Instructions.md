@@ -29,10 +29,12 @@ https://sourceforge.net/projects/winavr/files/WinAVR/
 ### Install Visual Studio Community 2015  
 https://go.microsoft.com/fwlink/?LinkId=691978&clcid=0x409
 
+Select "Custom" installation, under "Programming languages" select "Visual C++". You can unselect "Microsoft Foundation Classes for C++" in the child elements to save about 2GB.
+
 ### Install QT 5.7.0 for VS2015  
 http://download.qt.io/official_releases/qt/5.7/5.7.0/qt-opensource-windows-x86-msvc2015-5.7.0.exe
 
-You only need "Ct\Qt 5.7\msvs2015 32-bit", the other libs and tools can be unselected.
+You only need "Qt\Qt 5.7\msvc2015 32-bit", the other libs and tools can be unselected.
 
 ## Common tools needed for all of 2.0, 2.1 and 2.2 (everything can be installed at the same time)  
 ### Install mingw-get-setup  
@@ -81,8 +83,8 @@ Set extraction directory to "C:\Programs\pthreads\"
 http://softagalleria.net/dirent.php  
 Unzip the contents to "C:\Programs\dirent"  
 
-### Install NSIS 2.50:  
-http://nsis.sourceforge.net/Download  
+### Install NSIS 2.51:  
+https://sourceforge.net/projects/nsis/files/NSIS%202/2.51/ 
 
 ### Install Sourcetree (or another git client of your choice):  
 https://www.sourcetreeapp.com  
