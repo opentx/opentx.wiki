@@ -32,6 +32,8 @@ https://go.microsoft.com/fwlink/?LinkId=691978&clcid=0x409
 ### Install QT 5.7.0 for VS2015  
 http://download.qt.io/official_releases/qt/5.7/5.7.0/qt-opensource-windows-x86-msvc2015-5.7.0.exe
 
+You only need "Ct\Qt 5.7\msvs2015 32-bit", the other libs and tools can be unselected.
+
 ## Common tools needed for all of 2.0, 2.1 and 2.2 (everything can be installed at the same time)  
 ### Install mingw-get-setup  
 https://sourceforge.net/projects/mingw/files/  
