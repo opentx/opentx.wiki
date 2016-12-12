@@ -68,6 +68,7 @@ Select "Add path to environment variable"
 http://www.libsdl.org/download-1.2.php  
 Download the Win32 Visual C++ Development Libraries  
 Unzip SDL-x.x.xx-win32.zip to "C:\Programs\SDL\" (x.x.xx represents version number, get the latest)  
+
 Only if you want to be able to build 2.0 and 2.1: Navigate to "C:\Programs\SDL\lib\x86" or if you have a 64bit system "C:\Programs\SDL\lib\x64". Select all the files in this directory, copy them, go one directory level up, paste them.  
 
 ### MSinttypes   
@@ -82,6 +83,8 @@ Set extraction directory to "C:\Programs\pthreads\"
 ### Dirent  
 http://softagalleria.net/dirent.php  
 Unzip the contents to "C:\Programs\dirent"  
+
+Only if you want to build 2.0: Copy "C:\Programs\dirent\include\dirent.h" into "C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\include"
 
 ### Install NSIS 2.51:  
 https://sourceforge.net/projects/nsis/files/NSIS%202/2.51/ 
