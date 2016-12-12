@@ -68,6 +68,7 @@ Select "Add path to environment variable"
 http://www.libsdl.org/download-1.2.php  
 Download the Win32 Visual C++ Development Libraries  
 Unzip SDL-x.x.xx-win32.zip to "C:\Programs\SDL\" (x.x.xx represents version number, get the latest)  
+Only if you want to be able to build 2.0 and 2.1: Navigate to "C:\Programs\SDL\lib\x86" or if you have a 64bit system "C:\Programs\SDL\lib\x64". Select all the files in this directory, copy them, go one directory level up, paste them.  
 
 ### MSinttypes   
 https://github.com/chemeris/msinttypes/tree/7636cabe55318824dc702d15b69711f5d7c30250
