@@ -18,8 +18,16 @@ sudo apt-get install gcc gcc-avr avr-libc build-essential libfox-1.6-dev python-
 
 This is what you need to install to build all transmitter simulators and binaries for the 9x and 9xr radios on Linux Mint (and probably also on Debian/Ubuntu).
 
+###Updated ARM Toolchain Information For Ubuntu
+Now there is working version gcc-arm-none-eabi in ubuntu 16.04LTS, just install it too
+```text
+sudo apt-get install gcc-arm-none-eabi
+```
+Then you can build Taranis bin file using make PCB=TARANIS
+
 ## Additional tools for ARM radios/boards
 If you want to build firmware for ARM equipped radios and boards, like the Taranis you will need to install the arm-none-eabi-gcc tool chain. **You can not install the default Fedora version available via yum, since the resulting binaries will not work in the Taranis**. 
+
 The easiest way to install a working arm tool chain is to fetch a package from launchpad.net: https://launchpad.net/gcc-arm-embedded.
 
 ### Which package version should I use?
@@ -106,7 +114,7 @@ Command|Note
 Play around with the different build options. You find them listed in the [[OpenTX Compilation Options]] page.
 
 
-## Set and Forget install on Debian/Ubuntu
+## [Obselete]Set and Forget install on Debian/Ubuntu
 
 ```text
 sudo apt-get update && \
