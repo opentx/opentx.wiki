@@ -1,7 +1,6 @@
 The following instructions describe how to set up the build environment, retrieve the source code and lastly build OpenTX on a Apple IOS machine.
 
-### Install packages
-
+### Install packages
 You need to install Xcode from the Store. It's free, you have time to take a big cup of coffee.
 
 Then a number of tools and libraries have to be installed.  
