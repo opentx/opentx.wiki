@@ -23,6 +23,7 @@ In a terminal window
 ```text
 brew tap PX4/homebrew-px4
 brew update
+brew cask install xquartz
 brew install gcc-arm-none-eabi cmake homebrew/x11/fox dfu-util
 ```
 If you get assertion errors in gcc during compilation try a different gcc version (e.g. ```brew remove gcc-arm-none-eabi``` and ```brew install gcc-arm-none-eabi-49```)
