@@ -8,7 +8,7 @@ sudo apt-get install qt5-default qttools5-dev-tools qtmultimedia5-dev qttools5-d
 ```
 
 ### On Arch Linux following packages need to be installed:
-```text
+```sh
 sudo pacman -S qt5 fox
 ```
 
