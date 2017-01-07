@@ -69,11 +69,7 @@ cmake -DPCB=X9D+ -DHELI=YES -DCMAKE_PREFIX_PATH=/usr/local/Cellar/qt5/5.6.0 ..
 
 You can find the path with:
 ```
-opentx/build-taranis-debug $ brew info qt5
-qt5: stable 5.6.1-1 (bottled), HEAD [keg-only]
-Version 5 of the Qt framework
-https://www.qt.io/
-/usr/local/Cellar/qt5/5.6.1-1 (7,494 files, 315.6M)
+brew info qt5
 ```
 
 Build the firmware:
