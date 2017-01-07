@@ -43,6 +43,7 @@ Run it and select packages:
 - mingw32-base  
 - mingw32-gcc-g++ (bin/dev)  
 - msys-grep  
+- msys-coreutils
 
 File -> Apply changes  
 - Manually add "C:\MinGW\bin" to PATH  
