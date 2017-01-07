@@ -1,12 +1,15 @@
-The following instructions describe how to set up the build environment, retrieve the source code and lastly build OpenTX on a Apple IOS machine. 
+The following instructions describe how to set up the build environment, retrieve the source code and lastly build OpenTX on a Apple IOS machine.
 
-## Install packages
+## Install packages
 
-To start with a number of tools and libraries have to be installed.  
+You need to install Xcode from the Store. It's free, you have time to take a big cup of coffee.
 
-### CrossPack AVR for OSX >> http://www.obdev.at/products/crosspack/index.html
+Then a number of tools and libraries have to be installed.  
 
-### Get & install Homebrew >>http://brew.sh
+### CrossPack AVR for OSX
+Download it from there: http://www.obdev.at/products/crosspack/index.html
+
+### Get & install Homebrew (http://brew.sh)
 (this is to install qmake, the arm compiler, and pyqt)
 
 Install homebrew by pasting this line in terminal (not as root) :  
@@ -14,8 +17,7 @@ Install homebrew by pasting this line in terminal (not as root) :
 ```text
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
-Answer 'yes' to xCode command line tools installation (you might have to install xCode on your system)
-It is apple IDE a great tool which is free
+Answer 'yes' to Xcode command line tools installation
 
 ### GCC-ARM tools and essential build tools
 
