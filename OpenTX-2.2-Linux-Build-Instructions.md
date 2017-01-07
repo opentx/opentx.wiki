@@ -7,7 +7,7 @@ OpenTX 2.2 uses cmake for all parts of the project (radio firmware and Companion
 sudo apt-get install qt5-default qttools5-dev-tools qtmultimedia5-dev qttools5-dev
 ```
 
-### On Arch Linux following packages need to be installed:
+### On Arch Linux / Manjaro following packages need to be installed:
 ```bash
 sudo pacman -S qt5 fox
 ```
