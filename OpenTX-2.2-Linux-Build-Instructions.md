@@ -7,24 +7,6 @@ OpenTX 2.2 uses cmake for all parts of the project (radio firmware and Companion
 sudo apt-get install qt5-default qttools5-dev-tools qtmultimedia5-dev qttools5-dev
 ```
 
-### On MAC OS X the following packages need to be installed:
-```text
-brew install qt5
-```
-If cmake complains about qt5 you have to add the path to qt5 libs - the example from below with -DCMAKE_PREFIX_PATH added:
-```
-opentx/build-taranis-debug $ cmake -DPCB=X9D+ -DGVARS=YES -DLUA=YES -DDEBUG=YES -DCMAKE_BUILD_TYPE=Debug ../
- -DCMAKE_PREFIX_PATH=/usr/local/Cellar/qt5/5.6.1-1
-```
-you can find the path with:
-```
-opentx/build-taranis-debug $ brew info qt5
-qt5: stable 5.6.1-1 (bottled), HEAD [keg-only]
-Version 5 of the Qt framework
-https://www.qt.io/
-/usr/local/Cellar/qt5/5.6.1-1 (7,494 files, 315.6M)
-```
-
 ## OpenTX 2.2 compilation
 
 ### Preparation of build directory
@@ -32,7 +14,7 @@ https://www.qt.io/
 * move into that folder and execute cmake configuration command with appropriate options
 * run make, optionally defining which target(s) to build
 
-Short example for Tranis Plus radio:
+Short example for Taranis Plus radio:
 ```
 $ cd opentx
 opentx $ mkdir build-taranis-debug && cd $_
@@ -76,7 +58,7 @@ Build firmware for the radio:
 opentx/build-taranis-debug $ make firmware
 ```
 
-Build Companion and simulator for Tranis Plus:
+Build Companion and simulator for Taranis Plus:
 ```
 opentx/build-taranis-debug $ make companion22 opentx-taranisplus-simulator
 ```
@@ -95,7 +77,7 @@ opentx/build-taranis-debug $ make firmware VERBOSE=1
 
 ***
 
-Cmake remembers (caches) all options, therefore this:
+CMake remembers (caches) all options, therefore this:
 ```
 $ cmake -DPCB=X9D ../
 $ cmake -DLUA=YES ../
@@ -107,7 +89,7 @@ cmake -DPCB=X9D -DLUA=NO
 ```
 
 ***
-To see all available cmake options use:
+To see all available CMake options use:
 ```
 $ cmake -LH ../
 ```
