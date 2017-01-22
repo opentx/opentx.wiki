@@ -9,7 +9,7 @@ sudo apt-get install qt5-default qttools5-dev-tools qtmultimedia5-dev qttools5-d
 
 ### On Arch Linux / Manjaro following packages need to be installed:
 ```bash
-sudo pacman -S qt5 fox
+sudo pacman -S qt5 fox gtest
 ```
 
 ## OpenTX 2.2 compilation
