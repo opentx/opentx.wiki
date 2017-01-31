@@ -83,7 +83,7 @@ SerialNumber: "00000000001B"
 
 #### Note for Windows users having trouble seeing the two drives
 
-I have seen a couple of incidents where user somehow got Zadig driver installed for this mode. In such case the best thing to do is to connect the radio in this mode, go to the Windows Device Manager, find the Taranis radio device and **delete** its driver. After the USB reconnection of the radio the Windows should now install built-in driver again and two disk drives should appear.
+I have seen a couple of incidents where user somehow got Zadig driver installed for this mode. In such case the best thing to do is to connect the radio in this mode, go to the Windows Device Manager, find the Taranis radio device and **delete** its driver. After the USB reconnection of the radio the Windows should now install built-in driver again and two (one on Horus) disk drives should appear.
 
 ### Mode 3: The OpenTX main firmware USB mode
 
