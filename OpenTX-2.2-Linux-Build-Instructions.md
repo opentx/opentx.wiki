@@ -1,6 +1,23 @@
 See also [[Companion Linux Build Instructions]]
 
-OpenTX 2.2 uses cmake for all parts of the project (radio firmware and Companion). **In addition** to the packages required by the previous versions of OpenTX a Qt5 development environment is needed.
+## System preparation
+
+OpenTX 2.2 uses cmake for all parts of the project (radio firmware and Companion).
+
+### On Ubuntu 16.04 following packages need to be installed:
+The command listed here will install all packages that are needed to build **OpenTX Companion and firmware** for all radios. You can run this command from the fresh Ubuntu 16.04 or Linux Mint 18.x installation or any other already
+used system based on Ubuntu 16.04.
+```text
+sudo apt-get install cmake gcc gcc-avr avr-libc build-essential \
+    libfox-1.6-dev libsdl1.2-dev \
+    qt5-default qttools5-dev-tools qtmultimedia5-dev qttools5-dev libqt5svg5-dev \
+    gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib 
+```
+
+Optionally install also these packages to get ability to make **Google tests** and use **OpenTX Git repository**:
+```text
+sudo apt-get install git libgtest-dev
+```
 
 ### On Ubuntu 14.04 following packages need to be installed:
 ```text
