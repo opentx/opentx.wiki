@@ -10,9 +10,11 @@
 
 [[Companion Linux Build Instructions]]
 
-[[Companion 2.1 OSX Build Instructions]]
+[[Companion OSX Build Instructions]]
 
-[[OpenTX Linux Build Instructions]]
+[[OpenTX 2.1 Linux Build Instructions]]
+
+[[OpenTX 2.2 Linux Build Instructions]]
 
 [[OpenTX 2.1 OSX Build Instructions]]
 
@@ -22,8 +24,6 @@
 [[OpenTX Windows Build Instructions]]
 
 [[OpenTX Compilation Options]]
-
-[[OpenTX 2.2 Build Instructions]]
 
 [[Taranis Hardware Debugging]]
 
