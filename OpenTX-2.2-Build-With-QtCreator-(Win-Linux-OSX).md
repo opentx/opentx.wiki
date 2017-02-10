@@ -104,17 +104,21 @@ After the build, the results will all be in the build folder previously configur
 
 **Windows**: To run Companion/Simulator from this folder you'll first need to copy some extra DLLs from Qt installation. Simplest method is to just build the `install` target as mentioned above, which does it all for you.
 
-Not much else to say here except for when it doesn't work... which will need be in a separate "troubleshooting" section (WIP).  
+Not much else to say here except for when it doesn't work... which will need to be in a separate "troubleshooting" section (WIP).  
 
 ## Adding Firmware Build Target
 
 This is pretty straight-forward once you have the main project set up.  First you'll need the compiler(s) ("toolchain(s)") for the radio firmware you want to build.
+
+### Prerequisites
 
 **ARM** (Taranis, Horus, SKY9X, AR9X, 9XRPRO): GNU ARM Embedded Toolchain v4.7 (https://launchpad.net/gcc-arm-embedded/4.7/4.7-2014-q2-update)
 
 **AVR** (Other 9X radios, MEGA2560, etc): AVR GCC Toolchain (v4.7 if you can find it) (http://avr-eclipse.sourceforge.net/wiki/index.php/The_AVR_GCC_Toolchain).  (You can also get the AVR toolchain as part of any Arduino IDE installation, which may be a good option esp. for Windows.)
 
 Install one or both.  "Installing" is basically unpacking the files into some folder, although some downloads include basic installers which do that for you. Use folder paths w/out spaces to avoid headaches later on.
+
+### Configure QtCreator
 
 Now, back in QtCreator, in the project configuration screen there is a section for setting up the **Build Environment** (at the bottom).  Expand that, and find the `PATH` entry.  Edit the `PATH` to add the full path(s) to the `bin` folder(s) of your ARM/AVR toolchain(s).  For example: `c:\Programs\gcc\4.7\bin` or `/usr/opt/gcc-arm/bin`.  The `bin` folder you want to point to will contain `arm-none-eabi-gcc[.exe]` for ARM or `avr-gcc[.exe]` for AVR.
 
