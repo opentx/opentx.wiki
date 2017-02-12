@@ -17,7 +17,7 @@ You will obviously need the OpenTX code itself -- download an archive from GitHu
 
 ## Common
 
-1. CMake (https://cmake.org/download/).
+1. CMake v3+ (https://cmake.org/download/).
 1. Python (v2 or v3).
 1. PyQt4 or PyQt5 to match the Python version.
 1. SDL developer library v1.2 (https://www.libsdl.org/download-1.2.php) - optional to support sound in radio simulators.
@@ -26,7 +26,7 @@ You will obviously need the OpenTX code itself -- download an archive from GitHu
 
 1. Standard gcc-dev tools (compiler & binutils)
 
-(E.g. `apt-get install cmake gcc build-essential libsdl1.2-dev`)
+(E.g. `apt-get install gcc build-essential libsdl1.2-dev`)
 
 ## OS X
 
@@ -34,8 +34,7 @@ You will obviously need the OpenTX code itself -- download an archive from GitHu
 
 ## Windows
 
-1. `dirent` headers (http://softagalleria.net/dirent.php) (unzip to somewhere w/out spaces, eg. `c:\Programs\dirent`).
-1. `grep` utility (http://gnuwin32.sourceforge.net/packages/grep.htm - get the _Binaries_ package and just copy `grep.exe` from inside `bin` folder to somewhere in your PATH, eg. `C:\Windows`).
+No additional requirements!  (Shocking, I know.)
 
 # Qt Download and Install
 
