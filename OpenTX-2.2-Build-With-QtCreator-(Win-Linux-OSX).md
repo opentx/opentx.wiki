@@ -1,5 +1,4 @@
-
-**DRAFT version, WIP**
+**NOTE: this document is still evolving, though all the existing information should be correct.**
 
 # Introduction
 
@@ -13,13 +12,13 @@ Also on Windows we're focusing on using the MinGW-w64 compiler which has a numbe
 
 Of course it wouldn't be a true "developer experience" if you didn't need to install some more stuff first.  :)  Naturally this varies by OS, and exact details for each package can be found elsewhere in this wiki or the Internets (more links to be added here).
 
-You will obviously need the OpenTX code itself -- download an archive from GitHub or use your favorite Git client to clone. Make sure you have the right branch selected (if downloading) or checked out (if cloning). 
+You will obviously need the **OpenTX code** itself -- download an archive from GitHub or use your favorite Git client to clone. Make sure you have the right branch selected (if downloading) or checked out (if cloning). 
 
 ## Common
 
 1. CMake v3+ (https://cmake.org/download/).
-1. Python (v2 or v3).
-1. PyQt4 or PyQt5 to match the Python version.
+1. Python (v2 or v3) (https://www.python.org/downloads/).
+1. PyQt4 or PyQt5 to match the Python version (https://sourceforge.net/projects/pyqt/files/).
 1. SDL developer library v1.2 (https://www.libsdl.org/download-1.2.php) - optional to support sound in radio simulators.
 
 ## Linux
@@ -30,7 +29,8 @@ You will obviously need the OpenTX code itself -- download an archive from GitHu
 
 ## OS X
 
-1. XCode Command Line Tools (http://osxdaily.com/2014/02/12/install-command-line-tools-mac-os-x/) (you do NOT need the full multi-GB XCode package, but you can use that if you want or have it already).
+1. XCode Command Line Tools ([instructions](http://osxdaily.com/2014/02/12/install-command-line-tools-mac-os-x/) or [Google it](https://www.google.com/search?q=XCode+Command+Line+Tools))  
+Note that you do NOT need the full multi-GB XCode package, but you can use that if you want or have it already.
 
 ## Windows
 
@@ -52,8 +52,8 @@ Run the Qt installer.  If you selected the "online" version, then when it comes 
   * **Linux**: "Desktop gcc 64-bit"
   * **OS X**: "Desktop clang-64"
   * **Windows**: "MinGW _x.y.z_ 32 bit"  (where _x.y.z_ is a version number, eg. "5.3.0")
-1. In "Qt->Tools" section, "Qt Creator _x.y.z_" should already be selected (and probably can't be un-selected anyway)
-1. **Windows**: In "Qt->Tools" select "MinGW _x.y.z_" where again _x.y.z_ matches the Qt version you selected in step 1 (usually the highest version number, 5.3.0 at time of writing).
+1. In "Qt->Tools" section, "Qt Creator" should already be selected (and probably can't be deselected anyway)
+1. **Windows**: In "Qt->Tools" select "MinGW _x.y.z_" where again _x.y.z_ matches the version you selected in step 1 (usually the highest version number, 5.3.0 at time of writing). Note this is the MinGW version, not Qt version.
 
 The above choices are all that are required, though you could add other stuff if you want.  Proceed with the installation and exit the installer once done.  To update or change installed packages in the future, run the "Qt Maintenance Tool" program which gets installed with the other Qt bits.
 
@@ -67,7 +67,7 @@ First we'll verify that the compiler and Qt libraries are installed and discover
 1. Navigate to Tools -> Options -> Build & Run.
 1. In the "CMake" tab make sure your cmake executable was auto-detected, otherwise add it manually and set it as default.
 1. In the "Kits" tab there should be the Qt library version(s) you just installed all ready to go under "Auto-detected" category. Eg. "Desktop Qt 5.7.1 MinGW 32bit".
-1. If you see the right Kit in the list and there are no red error icons showing then you're all set. Otherwise, you will need to correct these manually... That's a whole other topic but in brief you want to check the "Qt Versions" and "Compilers" tabs to see if anything is missing or mis-configured.
+1. If you see the right Kit in the list and there are no red error icons showing then you're all set. Otherwise, you will need to correct these manually... That's a whole other topic but in brief you want to check the "Qt Versions" and "Compilers" tabs to see if anything is missing or misconfigured.
   * If the Kits/Versions/Compilers list is really messed up then it is most likely that something went wrong with the installation. Perhaps a re-install or update using the Maintenance Tool may help.  It should really all "just work" out of the box, so to speak.
 
 ## Open & Configure OpenTX project
@@ -119,7 +119,7 @@ Install one or both.  "Installing" is basically unpacking the files into some fo
 
 ### Configure QtCreator
 
-Now, back in QtCreator, in the project configuration screen there is a section for setting up the **Build Environment** (at the bottom).  Expand that, and find the `PATH` entry.  Edit the `PATH` to add the full path(s) to the `bin` folder(s) of your ARM/AVR toolchain(s).  For example: `c:\Programs\gcc\4.7\bin` or `/usr/opt/gcc-arm/bin`.  The `bin` folder you want to point to will contain `arm-none-eabi-gcc[.exe]` for ARM or `avr-gcc[.exe]` for AVR.
+Now, back in QtCreator, in the project configuration screen there is a section for setting up the **Build Environment** (at the bottom).  Expand that, and find the `PATH` entry.  Edit the `PATH` to add the full path(s) to the `bin` folder(s) of your ARM/AVR toolchain(s).  For example: `c:\Programs\gcc\4.7\bin` or `/opt/gcc-arm/4.7/bin`.  The `bin` folder you want to point to will contain `arm-none-eabi-gcc[.exe]` for ARM or `avr-gcc[.exe]` for AVR.
 
 Once you edit the `PATH` variable, QtCreator will automatically re-run CMake.  After this, the `firmware` target should now be available in the list of other targets you can build (it will also automatically be included if you build the `all` target).  If it's not, check the CMake output for any warnings or errors.
 
