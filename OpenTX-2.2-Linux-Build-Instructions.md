@@ -22,6 +22,7 @@ sudo apt-get install git libgtest-dev
 ### On Ubuntu 14.04 following packages need to be installed:
 ```text
 sudo apt-get install qt5-default qttools5-dev-tools qtmultimedia5-dev qttools5-dev
+sudo apt-get install python3-pyside.qtwebkit
 ```
 
 ### On Arch Linux / Manjaro following packages need to be installed:
