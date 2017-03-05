@@ -32,6 +32,11 @@ sudo pacman -S qt5 fox gtest
 
 ## OpenTX 2.2 compilation
 
+### Getting the source code
+```bash
+git clone --recursive -b next https://github.com/opentx/opentx.git
+```
+
 ### Preparation of build directory
 * create a new folder inside `opentx` folder (which contains folders `companion`, `radio`)
 * move into that folder and execute cmake configuration command with appropriate options
@@ -119,5 +124,4 @@ $ cmake -LH ../
 
 ***
 If you have problems building - try a fresh checkout. compiling 2.1 leaves files that mess 2.2 build.
-
 
