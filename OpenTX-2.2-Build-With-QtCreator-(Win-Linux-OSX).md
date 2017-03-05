@@ -12,7 +12,9 @@ Also on Windows we're focusing on using the MinGW-w64 compiler which has a numbe
 
 Of course it wouldn't be a true "developer experience" if you didn't need to install some more stuff first.  :)  Naturally this varies by OS, and exact details for each package can be found elsewhere in this wiki or the Internets (more links to be added here).
 
-You will obviously need the **OpenTX code** itself -- download an archive from GitHub or use your favorite Git client to clone. Make sure you have the right branch selected (if downloading) or checked out (if cloning). 
+You will obviously need the **OpenTX code** itself -- download an archive from GitHub or use your favorite Git client to clone. Make sure you have the right branch selected (if downloading) or checked out (if cloning).
+
+If you want to build with TELEMETRY=MAVLINK, please do a recursive clone (git clone --recursive).
 
 ## Common
 
@@ -124,4 +126,3 @@ Now, back in QtCreator, in the project configuration screen there is a section f
 Once you edit the `PATH` variable, QtCreator will automatically re-run CMake.  After this, the `firmware` target should now be available in the list of other targets you can build (it will also automatically be included if you build the `all` target).  If it's not, check the CMake output for any warnings or errors.
 
 Keep in mind that the firmware type being built depends on the `PCB` project configuration variable.  The resulting binary file is always named `firmware.bin` (or `.hex` for AVR) so it is not obvious which radio it is for.  Likewise, if you change the `PCB` type and re-build the project, any existing firmware binary in the build folder will be overwritten with the new one.
-
