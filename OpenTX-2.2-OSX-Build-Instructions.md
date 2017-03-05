@@ -50,7 +50,7 @@ This is what you need to install to build binaries
 Navigate to wherever you want to store the source code. Issue the following command (it will take quite a while to complete):
 
 ```text
-git clone -b next https://github.com/opentx/opentx
+git clone --recursive -b next https://github.com/opentx/opentx
 ```
 
 Git has now built a cloned OpenTX repository for you and switch directly to the next branch. 
