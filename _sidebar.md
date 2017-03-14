@@ -8,7 +8,7 @@
 
 [[OpenTX Git Development Workflow]]
 
-[[Companion Linux Build Instructions]]
+[[Companion 2.1 Linux Build Instructions]]
 
 [[Companion 2.1 OSX Build Instructions]]
 
