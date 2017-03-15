@@ -8,24 +8,23 @@
 
 [[OpenTX Git Development Workflow]]
 
-[[Companion 2.1 Linux Build Instructions]]
-
-[[Companion 2.1 OSX Build Instructions]]
-
 [[OpenTX 2.1 Linux Build Instructions]]
+
+[[Companion 2.1 Linux Build Instructions]]
 
 [[OpenTX 2.2 Linux Build Instructions]]
 
 [[OpenTX 2.1 OSX Build Instructions]]
 
-[[OpenTX 2.2 OSX Build Instructions]]
+[[Companion 2.1 OSX Build Instructions]]
 
+[[OpenTX 2.2 OSX Build Instructions]]
 
 [[OpenTX Windows Build Instructions]]
 
-[[OpenTX Compilation Options]]
+[[OpenTX 2.2 Build With QtCreator (Win Linux OSX)]]
 
-[[Taranis Hardware Debugging]]
+[[OpenTX Compilation Options]]
 
 [[Taranis Serial Port]]
 
