@@ -1,3 +1,11 @@
+
+* [Introduction](#Introduction)
+* [Prerequisites](#Prerequisites)
+* [Qt Download and Install](#qt-download-and-install)
+* [Configure and Build](#configure-and-build)
+* [Adding Firmware Build Target](#adding-firmware-build-target)
+* [Troubleshooting & Tips](#troubleshooting-tips)
+
 **NOTE: this document is still evolving, though all the existing information should be correct.**
 
 # Introduction
@@ -59,9 +67,14 @@ Run the Qt installer.  If you selected the "online" version, then when it comes 
 
 The above choices are all that are required, though you could add other stuff if you want.  Proceed with the installation and exit the installer once done.  To update or change installed packages in the future, run the "Qt Maintenance Tool" program which gets installed with the other Qt bits.
 
+Example from Linux, others are very similar. (click for larger version)  
+<a href="https://raw.githubusercontent.com/wiki/opentx/opentx/media/build/qtcreator/linux-components.png" target="_blank" title="Click for larger version"><img src="https://raw.githubusercontent.com/wiki/opentx/opentx/media/build/qtcreator/linux-components.png" width="150"></a>
+
 # Configure and Build
 
 ## Verify Qt Install
+
+See also: [QtCreator - Checking Build and Run Settings](http://doc.qt.io/qtcreator/creator-configuring.html#checking-build-and-run-settings)
 
 First we'll verify that the compiler and Qt libraries are installed and discovered correctly.  Qt organizes these into "Kits," with each Kit having a particular compiler, Qt version, and other attributes. Each project you work on can be built with one or more Kit(s) of your choice, and each of those configurations can have multiple build flavors, eg. Release or Debug.
 
@@ -69,30 +82,39 @@ First we'll verify that the compiler and Qt libraries are installed and discover
 1. Navigate to Tools -> Options -> Build & Run.
 1. In the "CMake" tab make sure your cmake executable was auto-detected, otherwise add it manually and set it as default.
 1. In the "Kits" tab there should be the Qt library version(s) you just installed all ready to go under "Auto-detected" category. Eg. "Desktop Qt 5.7.1 MinGW 32bit".
-1. If you see the right Kit in the list and there are no red error icons showing then you're all set. Otherwise, you will need to correct these manually... That's a whole other topic but in brief you want to check the "Qt Versions" and "Compilers" tabs to see if anything is missing or misconfigured.
-  * If the Kits/Versions/Compilers list is really messed up then it is most likely that something went wrong with the installation. Perhaps a re-install or update using the Maintenance Tool may help.  It should really all "just work" out of the box, so to speak.
+1. If you see the right Kit in the list and there are no red error icons showing then you're all set. Otherwise, you will need to correct these manually... That's a whole other topic but in brief you want to check the "Qt Versions" and "Compilers" tabs to see if anything is missing or misconfigured.  
+   * If the Kits/Versions/Compilers list is really messed up then it is most likely that something went wrong with the installation. Perhaps a re-install or update using the Maintenance Tool may help.  It should really all "just work" out of the box, so to speak.
+
+Example from Linux, but again others are very similar. (click for larger version)  
+<a href="https://raw.githubusercontent.com/wiki/opentx/opentx/media/build/qtcreator/linux-qtkits.png" target="_blank" title="Click for larger version"><img src="https://raw.githubusercontent.com/wiki/opentx/opentx/media/build/qtcreator/linux-qtkits.png" width="350"></a>
+
 
 ## Open & Configure OpenTX project
 
+See also: [QtCreator - Building CMake Projects](http://doc.qt.io/qtcreator/creator-project-cmake.html#building-cmake-projects)
+
 1. In QtCreator menu, go to File -> Open File or Project...
 1. Navigate to the root of the OpenTX code folder and select `CMakeLists.txt` file (make sure it is the one at the root, not in any sub-folder of the project).
-1. QtCreator will present a list of the Qt Kits currently configured, and let you select which one(s) to use for this project.  The default Kit will be selected automatically.
-  * Select the build types you will use for each Kit -- usually only having Release and (perhaps) Debug build types is plenty, although QtC suggests like 5 different flavors. Just un-select the ones you don't want.
-  * Configure the folder you want each build type to go into.  This should be **outside** the source code folder, which is what Qt suggests by default.  The defaults are usually fine unless you're particular. (The folders are not created until the first time you actually use the build flavor.)
-  * Click "Configure Project" (or similar) button at the bottom.
+1. QtCreator will present a list of the Qt Kits currently configured, and let you select which one(s) to use for this project.  The default Kit will be selected automatically.  
+   * Select the build types you will use for each Kit -- usually only having Release and (perhaps) Debug build types is plenty, although QtC suggests like 5 different flavors. Just un-select the ones you don't want.
+   * Configure the folder you want each build type to go into.  This should be **outside** the source code folder, which is what Qt suggests by default.  The defaults are usually fine unless you're particular. (The folders are not created until the first time you actually use the build flavor.)
+   * Click "Configure Project" (or similar) button at the bottom.
 1. At this point QtCreator will load the project and run CMake in the background.
-  * You can see the actual CMake output in the QtCreator _General Messages_ output pane (click the tab at bottom or select from Window->Panes menu).
-  * If CMake generates "real" errors or warnings, they will show up in the _Issues_ output pane (CMake can also generate some "noise" warnings which QtC will usually ignore).
+   * You can see the actual CMake output in the QtCreator _General Messages_ output pane (click the tab at bottom or select from Window->Panes menu).
+   * If CMake generates "real" errors or warnings, they will show up in the _Issues_ output pane (CMake can also generate some "noise" warnings which QtC will usually ignore).
 1. If CMake runs OK w/out any major errors, you will see all of the many build-time options displayed in the project configuration page.
-  * All project configuration happens here, including selecting which [OpenTX options](https://github.com/opentx/opentx/wiki/OpenTX-Compilation-Options) you want (eg. the radio (PCB) type and so on).
-  * If CMake can't find some parts needed for the build, you can provide "hints" here by setting the relevant variables. For example if your SDL installation wasn't found, you can specify the `SDL_LIBRAY_PATH` value manually.
-  * After making any changes **push the "Apply Configuration Changes" button**. Sometimes you need to press this **twice** for all the changes to take effect. Make sure the button stays disabled, then you're set.
-  * **Windows**: The `WIN_EXTRA_LIBS_PATH` variable specifies the root folder for common pre-requisites like SDL and `dirent`. By default this is `c:/Programs` to conform with past OpenTX convention. **NOTICE THE FORWARD SLASH in the path name!** You will get CMake errors if you use backslashes here (or in many of the other paths as well).
+   * All project configuration happens here, including selecting which [OpenTX options](https://github.com/opentx/opentx/wiki/OpenTX-Compilation-Options) you want (eg. the radio (PCB) type and so on).
+   * If CMake can't find some parts needed for the build, you can provide "hints" here by setting the relevant variables. For example if your SDL installation wasn't found, you can specify the `SDL_LIBRAY_PATH` value manually.
+   * After making any changes **push the "Apply Configuration Changes" button**. Sometimes you need to press this **twice** for all the changes to take effect. Make sure the button stays disabled, then you're set.
+   * **Windows**: The `WIN_EXTRA_LIBS_PATH` variable specifies the root folder for common pre-requisites like SDL and `dirent`. By default this is `c:/Programs` to conform with past OpenTX convention. **NOTICE THE FORWARD SLASH in the path name!** You will get CMake errors if you use backslashes here (or in many of the other paths as well).
 1. Under the options list there is a "Build Steps" section where you can choose what part(s) of the project to build (expand "Build -> Details -> Targets" to see all the options).
-  * If the list of targets is blank, something went wrong during the CMake steps... check the output for errors.
-  * If all is OK, by default the `all` target should be selected, which is a good place to start.
-  * You can add/enable/disable individual targets here as well -- the most common ones are `companion`, `simulator`, & `libsimulator` (which is specific for each radio type). For example you can build `companion`/`simulator` targets once, then only `libsimulator` for each additional radio (PCB) type you'd like to simulate.  The fewer targets selected, the faster the build process.
+   * **If the list of targets is blank**, something went wrong during the CMake steps... check the output for errors and check the _Troubleshooting_ section below.
+   * If all is OK, by default the `all` target should be selected, which is a good place to start.
+   * You can add/enable/disable individual targets here as well -- the most common ones are `companion`, `simulator`, & `libsimulator` (which is specific for each radio type). For example you can build `companion`/`simulator` targets once, then only `libsimulator` for each additional radio (PCB) type you'd like to simulate.  The fewer targets selected, the faster the build process.
   * **Windows**: Another good target to start with is `install` which is like `all` but will also copy some required DLLs into the build folder so Companion/Simulator can be run directly.
+
+Example setup: (click for larger version)  
+<a href="https://raw.githubusercontent.com/wiki/opentx/opentx/media/build/qtcreator/linux-build-settings2.png" target="_blank" title="Click for larger version"><img src="https://raw.githubusercontent.com/wiki/opentx/opentx/media/build/qtcreator/linux-build-settings2.png" width="350"></a>
 
 ## Build!
 
@@ -107,7 +129,7 @@ After the build, the results will all be in the build folder previously configur
 
 Not much else to say here except for when it doesn't work... which will need to be in a separate "troubleshooting" section (WIP).  
 
-## Adding Firmware Build Target
+# Adding Firmware Build Target
 
 This is pretty straight-forward once you have the main project set up.  First you'll need the compiler(s) ("toolchain(s)") for the radio firmware you want to build.
 
@@ -123,6 +145,27 @@ Install one or both.  "Installing" is basically unpacking the files into some fo
 
 Now, back in QtCreator, in the project configuration screen there is a section for setting up the **Build Environment** (at the bottom).  Expand that, and find the `PATH` entry.  Edit the `PATH` to add the full path(s) to the `bin` folder(s) of your ARM/AVR toolchain(s).  For example: `c:\Programs\gcc\4.7\bin` or `/opt/gcc-arm/4.7/bin`.  The `bin` folder you want to point to will contain `arm-none-eabi-gcc[.exe]` for ARM or `avr-gcc[.exe]` for AVR.
 
+<a href="https://raw.githubusercontent.com/wiki/opentx/opentx/media/build/qtcreator/linux-build-env-path.png" target="_blank" title="Click for larger version"><img src="https://raw.githubusercontent.com/wiki/opentx/opentx/media/build/qtcreator/linux-build-env-path.png" width="450"></a>
+
 Once you edit the `PATH` variable, QtCreator will automatically re-run CMake.  After this, the `firmware` target should now be available in the list of other targets you can build (it will also automatically be included if you build the `all` target).  If it's not, check the CMake output for any warnings or errors.
 
 Keep in mind that the firmware type being built depends on the `PCB` project configuration variable.  The resulting binary file is always named `firmware.bin` (or `.hex` for AVR) so it is not obvious which radio it is for.  Likewise, if you change the `PCB` type and re-build the project, any existing firmware binary in the build folder will be overwritten with the new one.
+
+
+# Troubleshooting & Tips
+
+Reference image, highlights/notes are described below.  (click for larger version)  
+<a href="https://raw.githubusercontent.com/wiki/opentx/opentx/media/build/qtcreator/linux-qtkits-highlighted.png" target="_blank" title="Click for larger version"><img src="https://raw.githubusercontent.com/wiki/opentx/opentx/media/build/qtcreator/linux-qtkits-highlighted.png" width="250"></a>
+
+ * **CMake error about the C compiler not being found.** Sometimes there is a bug/issue with QtCreator where it doesn't configure a default C compiler (only C++) but then passes a blank CMAKE_C_COMPILER option to CMake. This is easy to fix by going to the Kit configuration options  (see **§** in above image) and removing the problem line from the CMake Configuration.
+
+[[media/build/qtcreator/kits-cmake-config-strike.png]]  
+[[media/build/qtcreator/kits-cmake-config.png]]
+
+ * To **speed up builds** with `make` (the default with QtCreator), add the environment variable `MAKEFLAGS` with a value of `-j N` where `N` is the number of concurrent `make` processes to use (typically the number of CPU threads on your machine).  You can add this variable either globally in the "usual" way for your OS, or add it to the **Builds Envoronment** settings in QtCreator (you can do this for each build setup individually or in QtCreator Kits settings (see **†** in image above), or globally on your system).
+
+[[media/build/qtcreator/win-kits-env.png]]
+
+ * To **speed up builds even more**, download and install [ninja](https://github.com/ninja-build/ninja) (Win/Linux/OSX). In QtCreator, in _Options -> Build & Run -> Kits_ (see **‡** in image above) change the _CMake generator_ to use `Generator: Ninja` and `Extra generator: CodeBlocks`.  
+
+[[media/build/qtcreator/kits-cmake-options.png]]
