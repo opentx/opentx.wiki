@@ -4,7 +4,7 @@
 * [Qt Download and Install](#qt-download-and-install)
 * [Configure and Build](#configure-and-build)
 * [Adding Firmware Build Target](#adding-firmware-build-target)
-* [Troubleshooting & Tips](#troubleshooting-tips)
+* [Troubleshooting & Tips](#troubleshooting--tips)
 
 **NOTE: this document is still evolving, though all the existing information should be correct.**
 
