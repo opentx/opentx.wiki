@@ -108,10 +108,10 @@ See also: [QtCreator - Building CMake Projects](http://doc.qt.io/qtcreator/creat
    * After making any changes **push the "Apply Configuration Changes" button**. Sometimes you need to press this **twice** for all the changes to take effect. Make sure the button stays disabled, then you're set.
    * **Windows**: The `WIN_EXTRA_LIBS_PATH` variable specifies the root folder for common pre-requisites like SDL and `dirent`. By default this is `c:/Programs` to conform with past OpenTX convention. **NOTICE THE FORWARD SLASH in the path name!** You will get CMake errors if you use backslashes here (or in many of the other paths as well).
 1. Under the options list there is a "Build Steps" section where you can choose what part(s) of the project to build (expand "Build -> Details -> Targets" to see all the options).
-   * **If the list of targets is blank**, something went wrong during the CMake steps... check the output for errors and check the _Troubleshooting_ section below.
+   * **If the list of targets is blank**, something went wrong during the CMake steps... check the output for errors and check the [Troubleshooting](#troubleshooting--tips) section below.
    * If all is OK, by default the `all` target should be selected, which is a good place to start.
    * You can add/enable/disable individual targets here as well -- the most common ones are `companion`, `simulator`, & `libsimulator` (which is specific for each radio type). For example you can build `companion`/`simulator` targets once, then only `libsimulator` for each additional radio (PCB) type you'd like to simulate.  The fewer targets selected, the faster the build process.
-  * **Windows**: Another good target to start with is `install` which is like `all` but will also copy some required DLLs into the build folder so Companion/Simulator can be run directly.
+   * **Windows**: Another good target to start with is `install` which is like `all` but will also copy some required DLLs into the build folder so Companion/Simulator can be run directly.
 
 Example setup: (click for larger version)  
 <a href="https://raw.githubusercontent.com/wiki/opentx/opentx/media/build/qtcreator/linux-build-settings2.png" target="_blank" title="Click for larger version"><img src="https://raw.githubusercontent.com/wiki/opentx/opentx/media/build/qtcreator/linux-build-settings2.png" width="350"></a>
@@ -127,7 +127,7 @@ After the build, the results will all be in the build folder previously configur
 
 **Windows**: To run Companion/Simulator from this folder you'll first need to copy some extra DLLs from Qt installation. Simplest method is to just build the `install` target as mentioned above, which does it all for you.
 
-Not much else to say here except for when it doesn't work... which will need to be in a separate "troubleshooting" section (WIP).  
+Not much else to say here except for when it doesn't work... which will need to be in the separate [Troubleshooting](#troubleshooting--tips) section (WIP).  
 
 # Adding Firmware Build Target
 
