@@ -5,6 +5,7 @@
 * [Configure and Build](#configure-and-build)
 * [Adding Firmware Build Target](#adding-firmware-build-target)
 * [Troubleshooting & Tips](#troubleshooting--tips)
+* [Additional Resources](#additional-resources)
 
 **NOTE: this document is still evolving, though all the existing information should be correct.**
 
@@ -169,3 +170,9 @@ Reference image, highlights/notes are described below.  (click for larger versio
  * To **speed up builds even more**, download and install [ninja](https://github.com/ninja-build/ninja) (Win/Linux/OSX). In QtCreator, in _Options -> Build & Run -> Kits_ (see **‡** in image above) change the _CMake generator_ to use `Generator: Ninja` and `Extra generator: CodeBlocks`.  
 
 [[media/build/qtcreator/kits-cmake-options.png]]
+
+
+# Additional Resources
+
+* [QtCreator Code Formatter](https://raw.githubusercontent.com/wiki/opentx/opentx/media/build/qtcreator/qtC-OTx-codestyle.xml) set up for the preferred [OpenTx style](https://github.com/opentx/opentx/wiki/OpenTX-Code-Style-Guide).
+* [QtCreator documentation](http://doc.qt.io/qtcreator/)
