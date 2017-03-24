@@ -1,17 +1,15 @@
 [[Home]]
 
-[[OpenTX Developer Guide]]
-
-[[OpenTX Code Style Guide]]
-
 [[Github Issue Workflow]]
 
-[[OpenTX Git Development Workflow]]
+**[[Compiling OpenTx]]**
 
-[[Compiling OpenTx]]
-
-[[Taranis Serial Port]]
+**[[Developer Topics]]**
 
 [[OpenTX USB Joystick]]
 
+[[Taranis Serial Port]]
+
 [[Taranis Bootloaders]]
+
+[[Taranis Hardware Debugging]]
