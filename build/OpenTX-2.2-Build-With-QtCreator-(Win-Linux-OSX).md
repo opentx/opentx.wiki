@@ -104,10 +104,10 @@ See also: [QtCreator - Building CMake Projects](http://doc.qt.io/qtcreator/creat
    * You can see the actual CMake output in the QtCreator _General Messages_ output pane (click the tab at bottom or select from Window->Panes menu).
    * If CMake generates "real" errors or warnings, they will show up in the _Issues_ output pane (CMake can also generate some "noise" warnings which QtC will usually ignore).
 1. If CMake runs OK w/out any major errors, you will see all of the many build-time options displayed in the project configuration page.
-   * All project configuration happens here, including selecting which [OpenTX options](https://github.com/opentx/opentx/wiki/OpenTX-Compilation-Options) you want (eg. the radio (PCB) type and so on).
+   * All project configuration happens here, including selecting which [[OpenTX options|OpenTX Compilation Options]] you want (eg. the radio (PCB) type and so on).
    * If CMake can't find some parts needed for the build, you can provide "hints" here by setting the relevant variables. For example if your SDL installation wasn't found, you can specify the `SDL_LIBRAY_PATH` value manually.
    * After making any changes **push the "Apply Configuration Changes" button**. Sometimes you need to press this **twice** for all the changes to take effect. Make sure the button stays disabled, then you're set.
-   * **Windows**: The `WIN_EXTRA_LIBS_PATH` variable specifies the root folder for common pre-requisites like SDL and `dirent`. By default this is `c:/Programs` to conform with past OpenTX convention. **NOTICE THE FORWARD SLASH in the path name!** You will get CMake errors if you use backslashes here (or in many of the other paths as well).
+   * **Windows**: The `WIN_EXTRA_LIBS_PATH` variable specifies the root folder for common pre-requisites like `SDL`. By default this is `c:/Programs` to conform with past OpenTX convention. **NOTICE THE FORWARD SLASH in the path name!** You will get CMake errors if you use backslashes here (or in many of the other paths as well).
 1. Under the options list there is a "Build Steps" section where you can choose what part(s) of the project to build (expand "Build -> Details -> Targets" to see all the options).
    * **If the list of targets is blank**, something went wrong during the CMake steps... check the output for errors and check the [Troubleshooting](#troubleshooting--tips) section below.
    * If all is OK, by default the `all` target should be selected, which is a good place to start.
@@ -160,16 +160,16 @@ Reference image, highlights/notes are described below.  (click for larger versio
 
  * **CMake error about the C compiler not being found.** Sometimes there is a bug/issue with QtCreator where it doesn't configure a default C compiler (only C++) but then passes a blank CMAKE_C_COMPILER option to CMake. This is easy to fix by going to the Kit configuration options  (see **§** in above image) and removing the problem line from the CMake Configuration.
 
-[[media/build/qtcreator/kits-cmake-config-strike.png]]  
-[[media/build/qtcreator/kits-cmake-config.png]]
+[[/media/build/qtcreator/kits-cmake-config-strike.png]]  
+[[/media/build/qtcreator/kits-cmake-config.png]]
 
  * To **speed up builds** with `make` (the default with QtCreator), add the environment variable `MAKEFLAGS` with a value of `-j N` where `N` is the number of concurrent `make` processes to use (typically the number of CPU threads on your machine).  You can add this variable either globally in the "usual" way for your OS, or add it to the **Builds Envoronment** settings in QtCreator (you can do this for each build setup individually or in QtCreator Kits settings (see **†** in image above), or globally on your system).
 
-[[media/build/qtcreator/win-kits-env.png]]
+[[/media/build/qtcreator/win-kits-env.png]]
 
  * To **speed up builds even more**, download and install [ninja](https://github.com/ninja-build/ninja) (Win/Linux/OSX). In QtCreator, in _Options -> Build & Run -> Kits_ (see **‡** in image above) change the _CMake generator_ to use `Generator: Ninja` and `Extra generator: CodeBlocks`.  
 
-[[media/build/qtcreator/kits-cmake-options.png]]
+[[/media/build/qtcreator/kits-cmake-options.png]]
 
 
 # Additional Resources
