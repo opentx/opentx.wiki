@@ -10,7 +10,7 @@ The command listed here will install all packages that are needed to build **Ope
 used system based on Ubuntu 16.04.
 ```text
 sudo apt-get install cmake gcc gcc-avr avr-libc build-essential \
-    libfox-1.6-dev libsdl1.2-dev \
+    libfox-1.6-dev libsdl1.2-dev python-pyqt5 \
     qt5-default qttools5-dev-tools qtmultimedia5-dev qttools5-dev libqt5svg5-dev \
     gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib 
 ```
