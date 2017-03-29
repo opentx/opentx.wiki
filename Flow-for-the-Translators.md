@@ -4,15 +4,18 @@ The following instructions describe how to set up an environment in order to tra
 
 # How to setup a Git flow
 
-## On Windows
+## On Mac & Windows
 ### Installation of Git tools.
-The first step is to install SourceTree in order to clone/branch/commit/etc... your modifications.
-Off course if you already know Git and all its related actions, you may skip this section.
-### Cloning OpenTX
-### Creating your branch
+If you already know Git and all its related actions, you may skip this section.
 
-## On MAC
-TBD
+The first step is to install SourceTree in order to clone/branch/commit/etc... your modifications.
+This Git GUI is available for MAC et WINDOWS users: https://www.sourcetreeapp.com/
+
+You must be register on GitHub to be able to commit your work: https://github.com
+
+### Cloning OpenTX
+
+### Creating your branch
 
 ## On Linux
 TBD
