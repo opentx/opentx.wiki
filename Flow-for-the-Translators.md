@@ -16,8 +16,8 @@ https://github.com/opentx/opentx.git
 You must be register on GitHub to be able to commit your work: https://github.com
 
 ### Cloning OpenTX
-[[media/translator02.png]]
-[[media/translator03.png]]
+[[media/translator/translator02.png]]
+[[media/translator/translator03.png]]
 
 
 ### Creating your branch
