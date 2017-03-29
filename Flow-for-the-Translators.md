@@ -94,7 +94,7 @@ In my case (French translation), it will be:
 **companion_fr.ts** must replaced with the language you want translate:
 
 File Name | Language
--------------------- |:------------:|
+-------------------- |:----------:|
 companion_cs.ts | Czech
 companion_de.ts | German
 companion_es.ts | Spanish
@@ -102,7 +102,7 @@ companion_fi.ts | Finnish
 companion_fr.ts | French
 companion_he.ts | Hebrew
 companion_it.ts | Italian
-companion_nl.ts | Netherland
+companion_nl.ts | Dutch
 companion_pl.ts | Polish
 companion_pt.ts | Portuguese
 companion_ru.ts | Russian
