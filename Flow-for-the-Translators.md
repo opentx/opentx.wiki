@@ -19,7 +19,7 @@ You must be register on GitHub to be able to commit your work: https://github.co
 Follow the steps below:
 1. Clic on the _Clone/New_ button.
 2. Select the Git project: https://github.com/opentx/opentx
-3. Select the destination folder (about 220Mo).
+3. Select the destination folder (about 220MB).
 4. Give a bookmark name. In this example **OpenTX**
 5. Launch the clongin procedure.
 
