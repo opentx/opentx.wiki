@@ -13,10 +13,10 @@ You must be register on GitHub to be able to commit your work: https://github.co
 ## Cloning OpenTX
 Follow the steps below:
 1. Click on the _Clone/New_ button.
-2. Select the Git project: https://github.com/opentx/opentx
-3. Select the destination folder (about 220MB).
-4. Give a bookmark name. In this example **OpenTX**
-5. Launch the cloning procedure.
+1. Select the Git project: https://github.com/opentx/opentx
+1. Select the destination folder (about 220MB).
+1. Give a bookmark name. In this example **OpenTX**
+1. Launch the cloning procedure.
 
 ![How to Clone](media/translator/translator02.png)
 
@@ -36,8 +36,8 @@ Then, checkout the _next_ branch (shortcut _Shift+Ctrl+U_):
 
 Now, the following rules must be observed to commit in the OpenTX project.
 1. Create a branch.
-2. When the modifications are done, push your _branch_ in GitHub.
-3. Create a pull request on GitHub. This last step will run some checkers (in order to verify nothing is broken), then a developer will accept the modifications request.
+1. When the modifications are done, push your _branch_ in GitHub.
+1. Create a pull request on GitHub. This last step will run some checkers (in order to verify nothing is broken), then a developer will accept the modifications request.
 
 To create the _branch_, you must click on the _Branch_ button (shortcut _Shift+Ctrl+B_):
 
@@ -135,10 +135,10 @@ Opened the _.ts_ file corresponding to the language you wish to translate.
 
 Here is a quick overview of Qt Linguist:
 1. Buttons to navigate through the fields which must be translated.
-2. The current string to translate.
-3. The source string (always in English).
-4. Sometimes, the developers can add a comment to warn the translator. It can be for special string which are used in Companion and the radio firmware itself. It can also be used to explain the context where this string is used.
-5. Qt Linguist can propose a translation based on the strings already translated.
+1. The current string to translate.
+1. The source string (always in English).
+1. Sometimes, the developers can add a comment to warn the translator. It can be for special string which are used in Companion and the radio firmware itself. It can also be used to explain the context where this string is used.
+1. Qt Linguist can propose a translation based on the strings already translated.
 
 ![Cloning result](media/translator/translator11.png)
 
@@ -167,15 +167,15 @@ When the translation job is done, then you should get something like that:
 
 With _SourceTree_, you must **commit** yours modifications in your local branch, then **push** your _branch_ in GitHub.
 1. Be sure to select the right project.
-2. Click on _File Status_. 
-3. The list of the modified files will be displayed.
+1. Click on _File Status_. 
+1. The list of the modified files will be displayed.
 
 ![Cloning result](media/translator/translator14.png)
 
 1. Selected the modified files you want to _commit_, then click on _Stage Selected_. At this point you are creating a list of files you want to commit. In the blue rectangle, you can selected the desired filter to help you in this process (useful to display _Untracked_ files). By default, only the _Modified_ filter is active.
-2. This is the list of files you want to commit. 
-3. Enter a meaningful explanation of the job you have done.
-4. Click on this button to _Commit_ yours modifications.
+1. This is the list of files you want to commit. 
+1. Enter a meaningful explanation of the job you have done.
+1. Click on this button to _Commit_ yours modifications.
 
 ![Cloning result](media/translator/translator15.png)
 
@@ -186,7 +186,7 @@ Tick the case shown by the red arrow.
 ![Cloning result](media/translator/translator16.png)
 
 1. _SourceTree_ will fill-up the required field for you.
-2. Click on the _Push_ button.
+1. Click on the _Push_ button.
 
 ![Cloning result](media/translator/translator17.png)
 
@@ -203,9 +203,9 @@ You should see something similar to the image below. Click on the _Compare & pul
 ![Cloning result](media/translator/translator19.png)
 
 1. Check the title of your _Pull Request_.
-2. Leave a comment.
-3. You can check the differences between the original version and your version.
-4. Click on the _Create pull request_ button.
+1. Leave a comment.
+1. You can check the differences between the original version and your version.
+1. Click on the _Create pull request_ button.
 
 ![Cloning result](media/translator/translator20.png)
 
