@@ -62,9 +62,9 @@ This can be handy if you are working from 2 places (at work during your break an
 
 First be sure to have all the steps below checked:
 
-- [] Registered on GitHub.
-- [] Checked out the _next_ branch.
-- [] Created your own branch.
+- [ ] Registered on GitHub.
+- [ ] Checked out the _next_ branch.
+- [ ] Created your own branch.
 
 ## Installation of Qt Linguist
 The most complex part is done.
