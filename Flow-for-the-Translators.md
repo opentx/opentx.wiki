@@ -1,34 +1,29 @@
-**/\_\\ WORK IN PROGRESS /\_\\**
-
-The following instructions describe how to set up an environment in order to translate Companion.
+The following instructions describe how to set up an environment on a Windows platform in order to translate Companion.
 
 # How to setup a Git flow
 
-## On Mac & Windows
-### Installation of Git tools.
+## Installation of Git tools.
 If you already know Git and all its related actions, you may skip this section.
 
-The first step is to install SourceTree in order to clone/branch/commit/etc... your modifications.
-This Git GUI is available for MAC et WINDOWS users: [Download SourceTree](https://www.sourcetreeapp.com/)
-
-https://github.com/opentx/opentx.git
+The first step is to install SourceTree in order to _clone/branch/commit/etc..._ your modifications.
+This Git GUI is available for MAC and WINDOWS users: [Download SourceTree](https://www.sourcetreeapp.com/)
 
 You must be register on GitHub to be able to commit your work: https://github.com
 
-### Cloning OpenTX
+## Cloning OpenTX
 Follow the steps below:
-1. Clic on the _Clone/New_ button.
+1. Click on the _Clone/New_ button.
 2. Select the Git project: https://github.com/opentx/opentx
 3. Select the destination folder (about 220MB).
 4. Give a bookmark name. In this example **OpenTX**
-5. Launch the clongin procedure.
+5. Launch the cloning procedure.
 
 ![How to Clone](media/translator/translator02.png)
 
-If everthing went fine, you should get this screen.
+If everything went fine, you should get this screen.
 ![Cloning result](media/translator/translator03.png)
 
-### Creating your branch
+## Creating your branch
 First step is to ensure that your local copy is up-to-date. Pull all modifcations from Git:
 
 ![Cloning result](media/translator/translator04.png)
@@ -52,7 +47,7 @@ The rule is _[Git Name]/[Issue]_.
 
 My registered Git name is **LapinFou** and I'm working on the French translation, so my branch will be:
 ```
-LapinFou\translation_fr
+LapinFou/translation_fr
 ```
 ![Cloning result](media/translator/translator08.png)
 
@@ -63,35 +58,42 @@ From this point, be sure to work in your local branch. SourceTree will give you 
 From now, all the modifications you are doing can be safely _Commit_ and _Push_ in GitHub.
 This can be handy if you are working from 2 places (at work during your break and at home).
 
-### Updating translation with Qt Linguist
+# Updating translation
+
+First be sure to have all the steps below checked:
+
+- [] Registered on GitHub.
+- [] Checked out the _next_ branch.
+- [] Created your own branch.
+
+## Installation of Qt Linguist
 The most complex part is done.
 
-Here is the checklist:
-- [x] Registered on GitHub.
-- [x] Checked out the _next_ branch.
-- [x] Created your own branch.
-
 Before translating, you need to download Qt Linguist.
-A standalone 5.7.1 version is avlaible here:
+
+A standalone 5.7.1 version is available here:
 [Qt Linguist tool for translators](http://www.open-tx.org/2017/03/24/QtLinguist-download)
 
 Unzip the archive where you want.
 
 In my case I installed it in the folder _C:\Program Files (x86)\Qt Linguist_ and associated _.ts_ files with Qt Linguist.
 
-The 1st step is to updated the _.ts_ file using the **lupdate.exe** command. You must open a Windows command shell (shortcut _Win+R_, then type _cmd_).
+
+## Generating an up-to-date **.ts** file
+
+The 1st step is to update the _.ts_ file using the **lupdate.exe** command. You must open a Windows command shell (shortcut _Win+R_, then type _cmd_).
 
 The command is:
-```
+```bat
 </path/to/QtLinguist>lupdate.exe </path/to/code> -no-obsolete -ts </path/to/file.ts>
 ```
 
 In my case (French translation), it will be:
-```
+```bat
 "C:\Program Files (x86)\Qt Linguist\lupdate.exe" C:\Users\scharpen\Documents\github\opentx -no-obsolete -ts C:\Users\scharpen\Documents\github\opentx\companion\src\translations\companion_fr.ts
 ```
 
-**companion_fr.ts** must replaced with the language you want translate:
+**companion_fr.ts** must be replaced with the language you want translate:
 
 File Name | Language
 -------------------- |:----------:|
@@ -109,16 +111,102 @@ companion_ru.ts | Russian
 companion_sv.ts | Swedish
 companion_zh_CN.ts | Chinese
 
+In order to automate the translation process, you can create a _.bat_ file.
 
+In my case, I created a **UpdateTs.bat** batch file which included the full command:
+```bat
+"C:\Program Files (x86)\Qt Linguist\lupdate.exe" C:\Users\scharpen\Documents\github\opentx -no-obsolete -ts C:\Users\scharpen\Documents\github\opentx\companion\src\translations\companion_fr.ts
 pause
+```
+
+Note the _pause_ command. If you double-click on the **UpdateTs.bat** file, the Windows command line will open and stay open until you hit a key.
+If you don't add the _pause_ command, the windows will close right after being executed.
+
+## Using Qt Linguist
+
+The updated _.ts_ file can now be modified. Its path is:
+```bat
+</path/to/opentx/branch>\companion\src\translations
+```
+
+![Cloning result](media/translator/translator10.png)
+
+Opened the _.ts_ file corresponding to the language you wish to translate.
+
+Here is a quick overview of Qt Linguist:
+1. Buttons to navigate through the fields which must be translated.
+2. The current string to translate.
+3. The source string (always in English).
+4. Sometimes, the developers can add a comment to warn the translator. It can be for special string which are used in Companion and the radio firmware itself. It can also be used to explain the context where this string is used.
+5. Qt Linguist can propose a translation based on the strings already translated.
+
+![Cloning result](media/translator/translator11.png)
+
+The nice thing about Qt Linguist is that it will display the Companion's windows on the top right window. Very usefull for the translator to understand the context of the translation.
+
+Basic explanation how Qt Linguist does work:
+
+![Cloning result](media/translator/translator12.png)
+
+Red → Used to move to the previous/next item.
+
+Green → Used to move to the previous/next **unfinished** item. "_Unfinished_" means "_not translated_" or "_translated_, but not _validated_".
+
+Blue → **Validate** the translation, then move to the next **unfinished** item.
 
 
+When the translation job is done, then you should get something like that:
+
+![Cloning result](media/translator/translator13.png)
+
+**Note:** the item can be sometimes highlighted in orange. This is probably because the translated string doesn't have the same end punctation. Check if it is correct or not.
+
+## Pushing your translation
+
+With _SourceTree_, you must **commit** yours modifications in your local branch, then **push** your _branch_ in github.
+1. Be sure to select the right project.
+2. Click on _File Status_. 
+3. The list of the modified files will be displayed.
+
+![Cloning result](media/translator/translator14.png)
+
+1. Selected the modified files you want to _commit_, then click on _Stage Selected_. At this point you are creating a list of files you want to commit. In the blue rectangle, you can selected the desired filter to help you in this process (usefull to display _Untracked_ files). By default, only the _Modified_ filter is active.
+2. This is the list of files you want to commit. 
+3. Enter a meanfull explanation of the job you have done.
+4. Click on this button to _Commit_ yours modifications.
+
+![Cloning result](media/translator/translator15.png)
+
+Click on the _Push_ button. A windows will show up.
+
+Tick the case shown by the red arrow.
 
 
+![Cloning result](media/translator/translator16.png)
 
+1. _SourceTree_ will fill-up the required field for you.
+2. Click on the _Push_ button.
 
+![Cloning result](media/translator/translator17.png)
 
-## On Linux
-TBD
+You should get this result:
 
-# Generate the **.ts** file
+![Cloning result](media/translator/translator18.png)
+
+Now go on the OpenTX GitHub https://github.com/opentx/opentx/
+
+You should see something similar to the image below. Click on the _Compare & pull request_ button.
+
+![Cloning result](media/translator/translator19.png)
+
+1. Check the title of your _Pull Request_.
+2. Leave a comment.
+3. You can check the differences between the original version and your version.
+4. Click on the _Create pull request_ button.
+
+![Cloning result](media/translator/translator20.png)
+
+Now, your are done. automate checkers will verify than your modifications can be merged with the _next_ branch. The final step is done by a developer. Only the developer can accept and merge your modifications.
+
+The OpenTX team thank you for your translation. 
+
