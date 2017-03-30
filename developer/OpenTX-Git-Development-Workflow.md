@@ -182,9 +182,9 @@ you have to be in your translation branch - remember about that !
 
 add changed files to git : 
 
- `git add comapnion/src/translation/comapnion_XX.ts`
+ `git add companion/src/translation/companion_XX.ts`
 
- `git add radio/src/translations/comapnion_XX.ts`
+ `git add radio/src/translations/companion_XX.ts`
 
 
 commit changes :
