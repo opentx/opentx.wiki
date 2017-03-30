@@ -24,7 +24,7 @@ If everything went fine, you should get this screen.
 ![Cloning result](media/translator/translator03.png)
 
 ## Creating your branch
-First step is to ensure that your local copy is up-to-date. Pull all modifcations from Git:
+First step is to ensure that your local copy is up-to-date. Pull all modifications from Git:
 
 ![Cloning result](media/translator/translator04.png)
 
@@ -142,7 +142,7 @@ Here is a quick overview of Qt Linguist:
 
 ![Cloning result](media/translator/translator11.png)
 
-The nice thing about Qt Linguist is that it will display the Companion's windows on the top right window. Very usefull for the translator to understand the context of the translation.
+The nice thing about Qt Linguist is that it will display the Companion's windows on the top right window. Very useful for the translator to understand the context of the translation.
 
 Basic explanation how Qt Linguist does work:
 
@@ -159,20 +159,20 @@ When the translation job is done, then you should get something like that:
 
 ![Cloning result](media/translator/translator13.png)
 
-**Note:** the item can be sometimes highlighted in orange. This is probably because the translated string doesn't have the same end punctation. Check if it is correct or not.
+**Note:** the item can be sometimes highlighted in orange. This is probably because the translated string doesn't have the same end punctuation. Check if it is correct or not.
 
 ## Pushing your translation
 
-With _SourceTree_, you must **commit** yours modifications in your local branch, then **push** your _branch_ in github.
+With _SourceTree_, you must **commit** yours modifications in your local branch, then **push** your _branch_ in GitHub.
 1. Be sure to select the right project.
 2. Click on _File Status_. 
 3. The list of the modified files will be displayed.
 
 ![Cloning result](media/translator/translator14.png)
 
-1. Selected the modified files you want to _commit_, then click on _Stage Selected_. At this point you are creating a list of files you want to commit. In the blue rectangle, you can selected the desired filter to help you in this process (usefull to display _Untracked_ files). By default, only the _Modified_ filter is active.
+1. Selected the modified files you want to _commit_, then click on _Stage Selected_. At this point you are creating a list of files you want to commit. In the blue rectangle, you can selected the desired filter to help you in this process (useful to display _Untracked_ files). By default, only the _Modified_ filter is active.
 2. This is the list of files you want to commit. 
-3. Enter a meanfull explanation of the job you have done.
+3. Enter a meaningful explanation of the job you have done.
 4. Click on this button to _Commit_ yours modifications.
 
 ![Cloning result](media/translator/translator15.png)
@@ -180,7 +180,6 @@ With _SourceTree_, you must **commit** yours modifications in your local branch,
 Click on the _Push_ button. A windows will show up.
 
 Tick the case shown by the red arrow.
-
 
 ![Cloning result](media/translator/translator16.png)
 
@@ -192,6 +191,8 @@ Tick the case shown by the red arrow.
 You should get this result:
 
 ![Cloning result](media/translator/translator18.png)
+
+## Create a pull request on GitHub
 
 Now go on the OpenTX GitHub https://github.com/opentx/opentx/
 
@@ -207,6 +208,8 @@ You should see something similar to the image below. Click on the _Compare & pul
 ![Cloning result](media/translator/translator20.png)
 
 Now, your are done. automate checkers will verify than your modifications can be merged with the _next_ branch. The final step is done by a developer. Only the developer can accept and merge your modifications.
+
+# Thanks!
 
 The OpenTX team thank you for your translation. 
 
