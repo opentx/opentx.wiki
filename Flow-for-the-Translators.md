@@ -161,7 +161,9 @@ When the translation job is done, then you should get something like that:
 
 **Note:** the item can be sometimes highlighted in orange. This is probably because the translated string doesn't have the same end punctuation. Check if it is correct or not.
 
-## Pushing your translation
+# Pushing your modifications
+
+## Commit and Push
 
 With _SourceTree_, you must **commit** yours modifications in your local branch, then **push** your _branch_ in GitHub.
 1. Be sure to select the right project.
