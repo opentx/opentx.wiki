@@ -28,7 +28,7 @@ First step is to ensure that your local copy is up-to-date. Pull all modificatio
 
 ![Cloning result](media/translator/translator04.png)
 
-Then, checkout the _next_ branch (shortcut _Shift+Ctrl+U_):
+Then, checkout the `next` branch (shortcut `Shift+Ctrl+U`):
 
 ![Cloning result](media/translator/translator05.png)
 
@@ -39,7 +39,7 @@ Now, the following rules must be observed to commit in the OpenTX project.
 1. When the modifications are done, push your _branch_ in GitHub.
 1. Create a pull request on GitHub. This last step will run some checkers (in order to verify nothing is broken), then a developer will accept the modifications request.
 
-To create the _branch_, you must click on the _Branch_ button (shortcut _Shift+Ctrl+B_):
+To create the _branch_, you must click on the `Branch` button (shortcut `Shift+Ctrl+B`):
 
 ![Cloning result](media/translator/translator07.png)
 
@@ -55,7 +55,7 @@ From this point, be sure to work in your local branch. SourceTree will give you 
 
 ![Cloning result](media/translator/translator09.png)
 
-From now, all the modifications you are doing can be safely _Commit_ and _Push_ in GitHub.
+From now, all the modifications you are doing can be safely `Commit` and `Push` in GitHub.
 This can be handy if you are working from 2 places (at work during your break and at home).
 
 # Updating translation
@@ -63,7 +63,7 @@ This can be handy if you are working from 2 places (at work during your break an
 First be sure to have all the steps below checked:
 
 - [ ] Registered on GitHub.
-- [ ] Checked out the _next_ branch.
+- [ ] Checked out the `next` branch.
 - [ ] Created your own branch.
 
 ## Installation of Qt Linguist
@@ -76,12 +76,12 @@ A standalone 5.7.1 version is available here:
 
 Unzip the archive where you want.
 
-In my case I installed it in the folder _C:\Program Files (x86)\Qt Linguist_ and associated _.ts_ files with Qt Linguist.
+In my case I installed it in the folder _C:\Program Files (x86)\Qt Linguist_ and associated `.ts` files with Qt Linguist.
 
 
 ## Generating an up-to-date **.ts** file
 
-The 1st step is to update the _.ts_ file using the **lupdate.exe** command. You must open a Windows command shell (shortcut _Win+R_, then type _cmd_).
+The 1st step is to update the `.ts` file using the **lupdate.exe** command. You must open a Windows command shell (shortcut `Win+R`, then type `cmd`).
 
 The command is:
 ```bat
@@ -111,7 +111,7 @@ companion_ru.ts | Russian
 companion_sv.ts | Swedish
 companion_zh_CN.ts | Chinese
 
-In order to automate the translation process, you can create a _.bat_ file.
+In order to automate the translation process, you can create a `.bat` file.
 
 In my case, I created a **UpdateTs.bat** batch file which included the full command:
 ```bat
@@ -119,19 +119,19 @@ In my case, I created a **UpdateTs.bat** batch file which included the full comm
 pause
 ```
 
-Note the _pause_ command. If you double-click on the **UpdateTs.bat** file, the Windows command line will open and stay open until you hit a key.
-If you don't add the _pause_ command, the windows will close right after being executed.
+Note the `pause` command. If you double-click on the **UpdateTs.bat** file, the Windows command line will open and stay open until you hit a key.
+If you don't add the `pause` command, the windows will close right after being executed.
 
 ## Using Qt Linguist
 
-The updated _.ts_ file can now be modified. Its path is:
+The updated `.ts` file can now be modified. Its path is:
 ```bat
 </path/to/opentx/branch>\companion\src\translations
 ```
 
 ![Cloning result](media/translator/translator10.png)
 
-Opened the _.ts_ file corresponding to the language you wish to translate.
+Opened the `.ts` file corresponding to the language you wish to translate.
 
 Here is a quick overview of Qt Linguist:
 1. Buttons to navigate through the fields which must be translated.
@@ -172,21 +172,21 @@ With _SourceTree_, you must **commit** yours modifications in your local branch,
 
 ![Cloning result](media/translator/translator14.png)
 
-1. Selected the modified files you want to _commit_, then click on _Stage Selected_. At this point you are creating a list of files you want to commit. In the blue rectangle, you can selected the desired filter to help you in this process (useful to display _Untracked_ files). By default, only the _Modified_ filter is active.
+1. Selected the modified files you want to _commit_, then click on `Stage Selected`. At this point you are creating a list of files you want to commit. In the blue rectangle, you can selected the desired filter to help you in this process (useful to display _Untracked_ files). By default, only the _Modified_ filter is active.
 1. This is the list of files you want to commit. 
 1. Enter a meaningful explanation of the job you have done.
-1. Click on this button to _Commit_ yours modifications.
+1. Click on this button to `Commit` yours modifications.
 
 ![Cloning result](media/translator/translator15.png)
 
-Click on the _Push_ button. A windows will show up.
+Click on the `Push` button. A windows will show up.
 
 Tick the case shown by the red arrow.
 
 ![Cloning result](media/translator/translator16.png)
 
 1. _SourceTree_ will fill-up the required field for you.
-1. Click on the _Push_ button.
+1. Click on the `Push` button.
 
 ![Cloning result](media/translator/translator17.png)
 
@@ -198,18 +198,18 @@ You should get this result:
 
 Now go on the OpenTX GitHub https://github.com/opentx/opentx/
 
-You should see something similar to the image below. Click on the _Compare & pull request_ button.
+You should see something similar to the image below. Click on the `Compare & pull request` button.
 
 ![Cloning result](media/translator/translator19.png)
 
 1. Check the title of your _Pull Request_.
 1. Leave a comment.
 1. You can check the differences between the original version and your version.
-1. Click on the _Create pull request_ button.
+1. Click on the `Create pull request` button.
 
 ![Cloning result](media/translator/translator20.png)
 
-Now, your are done. automate checkers will verify than your modifications can be merged with the _next_ branch. The final step is done by a developer. Only the developer can accept and merge your modifications.
+Now, your are done. automate checkers will verify than your modifications can be merged with the `next` branch. The final step is done by a developer. Only the developer can accept and merge your modifications.
 
 # Thanks!
 
