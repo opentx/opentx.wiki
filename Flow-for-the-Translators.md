@@ -32,6 +32,9 @@ Then, checkout the `next` branch (shortcut `Shift+Ctrl+U`):
 
 ![Cloning result](media/translator/translator05.png)
 
+1. Select `origin/next`.
+1. Click on the `OK` button.
+
 ![Cloning result](media/translator/translator06.png)
 
 Now, the following rules must be observed to commit in the OpenTX project.
