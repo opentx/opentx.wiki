@@ -44,7 +44,7 @@ dnf install git gcc svn qt qt-devel cmake patch xsd gcc-c++ SDL-devel  \
 
 ### Getting the source code
 ```bash
-git clone --recursive -b next https://github.com/opentx/opentx.git
+git clone --recursive -b 2.2 https://github.com/opentx/opentx.git
 ```
 
 ### Preparation of build directory
