@@ -112,8 +112,8 @@ This is a way to update the OpenTX Bootloader on the Taranis radio without USB c
 Steps to upgrade:
 * Download the OpenTX firmware via Companion and remember where you saved it.
 * Turn off the Taranis radio and take out the SD card, put it in a SD card reader and connect to computer.
-* Copy downloaded file (it will have `.bin` extension) to the SD card into the `FIRMWARES` directory. **Make sure that the file name is no longer than 32 characters (including the dot and extension which take 4 characters)**! Rename it if it is longer otherwise the file will not be visible on the radio. 
-* With the SD card installed back in the radio and the new firmware on it, turn on the radio normally. Long press the MENU key and navigate to the SD CARD page. Navigate into FIRMWARES directory, select the new firmware file and with ENT key select option "Flash BootLoader". This will overwrite the Bootloader part of the radio FLASH with the new version from the selected file.
+* Copy downloaded file (it will have `.bin` extension) to the SD card into the `FIRMWARES` directory (`FIRMWARE` for OpenTX 2.2). **Make sure that the file name is no longer than 32 characters (including the dot and extension which take 4 characters)**! Rename it if it is longer otherwise the file will not be visible on the radio. 
+* With the SD card installed back in the radio and the new firmware on it, turn on the radio normally. Long press the MENU key and navigate to the SD CARD page. Navigate into FIRMWARES directory (`FIRMWARE` for OpenTX 2.2), select the new firmware file and with ENT key select option "Flash BootLoader". This will overwrite the Bootloader part of the radio FLASH with the new version from the selected file.
 
 ### Upgrading OpenTX main radio firmware via SD card
 
@@ -122,7 +122,7 @@ This is a way to upgrade the OpenTX main radio firmware without USB connection. 
 Steps to upgrade:
 * Download the OpenTX firmware via Companion and remember where you saved it.
 * Turn off the Taranis radio and take out the SD card, put it in a SD card reader and connect to computer.
-* Copy downloaded file (it will have `.bin` extension) to the SD card into the `FIRMWARES` directory. **Make sure that the file name is no longer than 32 characters long (including the dot and extension which take 4 characters)**! Rename it if it is longer otherwise the file will not be visible on the radio. 
+* Copy downloaded file (it will have `.bin` extension) to the SD card into the `FIRMWARES` directory (`FIRMWARE` for bootloader 2.2). **Make sure that the file name is no longer than 32 characters long (including the dot and extension which take 4 characters)**! Rename it if it is longer otherwise the file will not be visible on the radio. 
 * With the SD card installed in the radio and the new firmware on it, turn on the radio in OpenTX Bootloader (both horizontal trims held inwards while switching on). 
 * Select option "Write Firmware"
 * Select the new firmware file and then hold ENT key to start writing it.
@@ -133,9 +133,9 @@ Steps to upgrade:
 There is a way to use the Taranis radio and OpenTX Companion without the USB connection. It involves a few more steps:
 * Turn on the radio in normal mode. Go into `VERSION` screen (long press `MENU` then `PAGE` three times)
 
-* Long press `ENT` key, this will make a copy of current EEPROM (this is where radio and model settings are stored) to the SD card into the `EEPROMS` directory. First make sure that you have directory `EEPROMS` on the SD card, otherwise you will get an error.
+* Long press `ENT` key, this will make a copy of current EEPROM (this is where radio and model settings are stored) to the SD card into the `EEPROMS` directory (`EEPROM` for OpenTX 2.2). First make sure that you the directory exists on the SD card, otherwise you will get an error.
 
-* The file created on the SD card in the `EEPROM` directory will have name like `eeprom-2014-08-17-18-04-40.bin`. The name contains current date and time (uses radio's RTC time).
+* The file created on the SD card in the `EEPROMS` directory (`EEPROM` for OpenTX 2.2) will have name like `eeprom-2014-08-17-18-04-40.bin`. The name contains current date and time (uses radio's RTC time).
 
 * Turn off the radio, take out the SD card, put it into the SD card reader, connect to the computer.
 
@@ -145,7 +145,7 @@ There is a way to use the Taranis radio and OpenTX Companion without the USB con
 
 * Then make your changes in OpenTX Companion.
 
-* When you are ready to transfer your new models and settings to the radio, use the `Save as..` menu option again, but this time save a new file to the SD card in `EEPROMS` directory. Take care not to exceed the file name length limit of 32 characters (which includes 4 charaters for ".bin") (in reality the OpenTX Bootloader supprots longer file names, but they won't be visible in the OpenTX main radio firmware (normal mode)). Remember the name of the new file.
+* When you are ready to transfer your new models and settings to the radio, use the `Save as..` menu option again, but this time save a new file to the SD card in `EEPROMS` directory (`EEPROM` for OpenTX 2.2). Take care not to exceed the file name length limit of 32 characters (which includes 4 charaters for ".bin") (in reality the OpenTX Bootloader supprots longer file names, but they won't be visible in the OpenTX main radio firmware (normal mode)). Remember the name of the new file.
 
 * Put the SD card back into the radio and turn it on into the OpenTX Bootloader (by holding both horizontal trim switches inwards while switching on the radio).
 
