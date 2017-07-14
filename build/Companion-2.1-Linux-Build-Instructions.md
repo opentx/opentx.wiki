@@ -84,7 +84,7 @@ mkdir lbuild
 ```
 
 This folder is where you should build Companion. Building here avoids mixing temporary build files with the source code.
-##Build Companion
+## Build Companion
 In order to be able to build Companion a Makefile has to be created. You have to select if you are going to build a debug or release version.  
 For a release version you enter:    
 
@@ -119,7 +119,7 @@ Or do a proper installation like this:
 make install
 ```
 
-##Enable non-root use of USBASP programmer
+## Enable non-root use of USBASP programmer
 If you intend to use an USBASP device to communicate to Atmel equiped radios (the 9x and 9XR), you have to enable AVRDUDE to run without root priviliges.  
 If you do not do this you will always have to run Companion with root priviliges, which is not a good practice.    
 Plug in the programmer and run  
@@ -147,7 +147,7 @@ then execute
 sudo restart udev
 ```
 
-##Setup SAM-BA for Sky9x / 9XR-PRO boards on 64bits Fedora
+## Setup SAM-BA for Sky9x / 9XR-PRO boards on 64bits Fedora
 ```text
 sudo yum install tk libX11.i686 libXScrnSaver.i686 libXft.i686
 wget http://downloads.open-tx.org/tools/sam-ba/sam-ba_2.11.zip
@@ -156,7 +156,7 @@ cd sam-ba_cdc_cdc_linux/
 ./sam-ba 
 ```
 
-##Joystick support
+## Joystick support
 Companion does support joystick for firmware simulator control.  
 The latest version of SDL by default uses a device that cannot be calibrated properly by the OS.  
 To avoid problems use the following command before launching Companion:
