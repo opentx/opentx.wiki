@@ -105,12 +105,12 @@ make clean
 make
 ```
 
-When the build process completes you will have a binary file named "companion".  
+When the build process completes you will have a binary file named "companion21".  
 
 You can start OpenTX Companion in the folder like this:
 
 ```text
-./companion
+./companion21
 ```
 
 Or do a proper installation like this: 
