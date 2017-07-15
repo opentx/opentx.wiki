@@ -17,6 +17,11 @@ You need to retrieve the following products ...
  * [PyQt4](http://www.riverbankcomputing.co.uk/software/pyqt/intro)
 
 ### Retrieve the following packages on Fedora 
+
+On Fedora >= 26 the following command retrieves all the needed packages
+```text
+sudo dnf install git svn qt qt-devel cmake patch xsd gcc-c++ SDL-devel phonon phonon-devel xerces-c-devel PyQt4 python2 avr-gcc
+```
 On Fedora >= 22 the following command retrieves all the needed packages
 ```text
 sudo dnf install git svn qt qt-devel cmake patch xsd gcc-c++ SDL-devel phonon phonon-devel
