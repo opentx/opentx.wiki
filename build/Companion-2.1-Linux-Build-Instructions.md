@@ -63,25 +63,14 @@ cmake -version
 Navigate to wherever you want to store the source code. Issue the following command (it will take quite a while to complete):
 
 ```text
-git clone https://github.com/opentx/opentx
+git clone -b 2.1 https://github.com/opentx/opentx
 ```
 
-Git has now set up a repository clone in a folder called opentx.  
-Check out the branch you want to use. If you want the latest stable release you should check out master:
+Git has now set up a repository clone in a folder called `opentx` with content from branch `2.1` of the project.
 
-```text
-cd opentx
-git checkout master
-```
+In the past, the branches were named `master` and `next`. They no longer seem to exist in the repository and since we are building the 2.1 version, going with `2.1` branch is a safe choice.
 
-If you want the bleeding edge development you should check out next:
-
-```text
-cd opentx
-git checkout next
-```  
-
-Enter the opentx/companion folder and create a build folder here:  
+Enter the `opentx/companion` folder and create a build folder here:  
 
 ```text
 cd opentx/companion
