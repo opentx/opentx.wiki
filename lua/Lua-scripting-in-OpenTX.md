@@ -1,3 +1,20 @@
+English Translation:
+I managed to write this from the scripts contained in wizard.
+To write heli I was inspired by the wizard of version 1.52.
+All parameters are set as in wizard 1.52.
+As you will see all the orders are not complete.
+
+What I could not write:
+Selection trim, curve, delays, warning ...
+The setting of the curves in the curved page
+The model name in the configuration page
+The type of swashplate and the collective pitch source in the helicopter page
+
+I have integrated engine safety, volume adjustment, gas locked sound files, unlocked gas is not integrated to allow the possibility of using its own sound files.
+
+If you can please help me on how to pass the missing parameters in order to finish.
+
+
 Je poste en français car je ne sais pas écrire en anglais, un traducteur donnerait un texte totalement illisible
 
 J'ai réussi à écrire ceci a partir des scripts contenus dans wizard.
@@ -578,4 +595,3 @@ Si l'on peut m'aider sur la facon de passer les paramétres manquant afin de ter
 	end
 	
 	return { init=init, run=run }
-
