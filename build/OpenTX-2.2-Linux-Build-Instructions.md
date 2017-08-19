@@ -96,9 +96,9 @@ Build firmware for the radio:
 opentx/build-taranis-debug $ make firmware
 ```
 
-Build Companion and simulator for Taranis Plus:
+Build Companion and simulator:
 ```
-opentx/build-taranis-debug $ make companion22 opentx-taranisplus-simulator
+opentx/build-taranis-debug $ make libsimulator && make companion22
 ```
 
 Flash the radio with dfu-util (and build firmware if necessary):
