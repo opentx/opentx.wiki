@@ -20,6 +20,32 @@ Optionally install also these packages to get ability to make **Google tests** a
 sudo apt-get install git libgtest-dev
 ```
 
+#### Optional installation of dfu-util
+For flashing firmware OpenTX needs **dfu-util version 0.9** which is not available in Ubuntu 16.04 or older versions. To build dfu-util use these commands:
+```
+sudo apt-get install libusb-1.0-0-dev
+wget http://dfu-util.sourceforge.net/releases/dfu-util-0.9.tar.gz
+tar xzvf dfu-util-0.9.tar.gz
+cd dfu-util-0.9/
+./configure 
+make
+src/dfu-util 
+sudo make install
+```
+Test:
+```
+dfu-util --version
+```
+should output:
+```
+dfu-util 0.9
+
+Copyright 2005-2009 Weston Schmidt, Harald Welte and OpenMoko Inc.
+Copyright 2010-2016 Tormod Volden and Stefan Schmidt
+This program is Free Software and has ABSOLUTELY NO WARRANTY
+Please report bugs to http://sourceforge.net/p/dfu-util/tickets/
+```
+
 ### On Ubuntu 14.04 following packages need to be installed:
 ```text
 sudo apt-get install qt5-default qttools5-dev-tools qtmultimedia5-dev qttools5-dev
