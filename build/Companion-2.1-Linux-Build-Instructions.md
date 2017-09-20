@@ -37,6 +37,10 @@ NOTE: QT4 may need to be updated from the link above
 ```text
 sudo apt-get install git subversion gcc-avr avr-libc avrdude build-essential ruby libqtcore4  libqt4-dev qt4-qmake g++ cmake libxerces-c-dev xsdcxx libsdl1.2-dev libusb-1.0-0 libphonon-dev phonon libqtwebkit-dev python-qt4 python-qt4-dev
 ```
+On Ubuntu 16.04 the build system looks for gmake in /usr/bin which is just make in Ubuntu so you may need to create a link:
+```text
+sudo ln -s /usr/bin/make /usr/bin/gmake
+```
 ### Install cmake 2.8.12
 At the time of writing cmake 2.8.12 is not included in the Debian/Ubuntu/Mint repositories. The Companion build however requires at least this version. It will no doubt be available soon, but until then, you have to build it manually. Start by checking your installed version:
 ```text
