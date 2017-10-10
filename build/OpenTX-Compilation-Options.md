@@ -1,3 +1,10 @@
+
+**This page is outdated and documents OpenTX 2.1**
+
+See [Build Option](https://opentx.gitbooks.io/manual-for-opentx-2-2/radio_options.html) for the non debug build options and 
+for 2.2 and use ```cmake -LH`` to display the variables 
+
+# OpenTX 2.1 compile options
 Here is the list of all compile options available in openTx so that you may choose the ones that you need / want.
 
 To compile the firmware here is the syntax:
