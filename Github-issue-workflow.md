@@ -2,7 +2,7 @@ OpenTX is an open source project with many contributors. By using a common and u
 
 As the name implies, GitHub uses the git revision control system. Git is a more advanced system than e.g. SourceSafe or Subversion and is well suited for distributed collaborations like OpenTX. Git can be used to support many different models for working together. The model used by OpenTX is to have a remote master repository, which is hosted on GitHub, and do the work in local repositories.
 
-The next branch in the master repository holds the unstable development versions of both OpenTX and OpenTX Companion. The software in next should always build and run, but may be more or less functional. Adding code to next is done by the adminisyrators,  not by individual comitters. 
+The next branch in the master repository holds the unstable development versions of both OpenTX and OpenTX Companion. The software in next should always build and run, but may be more or less functional. Adding code to next is done by the administrators,  not by individual comitters. 
  
 **DO NOT push code directly to next**  
 **DO NOT work directly in the next branch.**  
