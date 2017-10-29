@@ -40,10 +40,10 @@ Taranis serial port uses RS-232 polarity for RX and TX signals, but it won't out
 
 From top to bottom:
 
-| name | function | PC connection |
-| -----|----------|----------------|
-| PPM  | PPM/PXX/DSM output |  |
-| HEARTBEAT | SBUS/CPPM input | |
-| BATT | switched battery voltage |  |
-| GND  | ground |  |
-| SPORT  | telemetry output |  |
+Name | Function | 
+-- | -- | 
+OUT | PPM/PXX/DSM2/DSMX/SBUS/Serial control signal |  
+HEARTBEAT | SBUS/CPPM trainer input |  
+BATT | Battery voltage (software switched) |  
+GND | Ground |  
+SPORT | Telemetry in/out (common with internal module), Crossfire control and telemetry
