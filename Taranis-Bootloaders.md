@@ -169,16 +169,17 @@ Use this table to determine if additional drivers need to be installed prior to 
 | --- | ------------------- | ------  | ----------------------- |
 | X7 | 2.2 | Any | No |
 | X9D | 1.x | Windows | Zadig |
-| X9D | 1.x | Linux | Dfu-util |
+| X9D | 1.x | Linux | * |
 | X9D | 1.x | Mac | * |
 | X9D | 2.x | Any | No |
 | X9D+ | 2.x | Any | No |
 | X9E | 2.x | Any | No |
 | X12S | 2.2 + later | Windows | Zadig |
-| X12S | 2.2 + later| Linux | Dfu-util |
+| X12S | 2.2 + later| Linux | * |
 | X12S | 2.2 + later| Mac | * |
 
 *MAC Note: Companion 2.2 for Mac comes with Dfu-util. So while Dfu-util is required it comes with Companion on a mac and hence does not need a separate install by the user.
+*Linux Note: Precompiled Companion 2.2 binaries for Linux obtained from the OpenTX website comes with a Dfu-util dependency. If it is not present it will be installed. So while Dfu-util is required it does not usually need a separate install by the user.
 
 Dfu-util http://dfu-util.sourceforge.net
 
