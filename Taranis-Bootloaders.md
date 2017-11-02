@@ -170,7 +170,7 @@ Use this table to determine if additional drivers need to be installed prior to 
 | X7 | 2.2 | Any | No |
 | X9D | 1.x | Windows | Zadig |
 | X9D | 1.x | Linux | Dfu-util |
-| X9D | 1.x | Mac | Dfu-util |
+| X9D | 1.x | Mac | *Dfu-util |
 | X9D | 2.x | Any | No |
 | X9D+ | 2.x | Any | No |
 | X9E | 2.x | Any | No |
