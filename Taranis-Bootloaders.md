@@ -161,7 +161,7 @@ Some people have reported issues getting the Taranis Radios to be detected, rega
 
 Below, are some notes and suggestions that may assist with troubleshooting
 
-### Is Zadig or Dfu-util Required
+### Does The User Need to Install Zadig or Dfu-util Seperately
 
 Use this table to determine if additional drivers need to be installed prior to connecting the transmitter and launching Companion.
 
