@@ -180,6 +180,9 @@ Use this table to determine if additional drivers need to be installed prior to 
 
 *MAC Note: Companion 2.2 for Mac comes with Dfu-util. So while Dfu-util is required it comes with Companion on a mac and hence does not need a separate install by the user.
 
+Dfu-util http://dfu-util.sourceforge.net
+
+
 #### MAC
 Some users have reported problems with USB connections on various Mac platforms. For example, some users of the MacBook Air have [reported](https://github.com/opentx/opentx/issues/3295) that direct connection fails. While this may be an issue around the STM32 and USB 3.0 chipsets, valid work arounds include using a Cinema or Thunderbolt Display's USB ports, or using a third party [USB hub](http://www.amazon.com/gp/product/B00DQFGH80?redirect=true&ref_=s9_simh_gw_g147_i2_r)
 
