@@ -179,6 +179,7 @@ Use this table to determine if additional drivers need to be installed prior to 
 | X12S | 2.2 + later| Mac | * |
 
 *MAC Note: Companion 2.2 for Mac comes with Dfu-util. So while Dfu-util is required it comes with Companion on a mac and hence does not need a separate install by the user.
+
 *Linux Note: Precompiled Companion 2.2 binaries for Linux obtained from the OpenTX website comes with a Dfu-util dependency. If it is not present it will be installed. So while Dfu-util is required it does not usually need a separate install by the user.
 
 Dfu-util http://dfu-util.sourceforge.net
