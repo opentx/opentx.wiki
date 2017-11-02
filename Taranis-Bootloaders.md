@@ -161,7 +161,7 @@ Some people have reported issues getting the Taranis Radios to be detected, rega
 
 Below, are some notes and suggestions that may assist with troubleshooting
 
-### Does the User Need to Install Zadig or Dfu-util Separately For Mode2: OpenTX Bootloader
+### Does the User Need to Install Zadig or Dfu-util Separately when Connecting Using OpenTX Bootloader Mode
 
 Use this table to determine if additional drivers need to be installed prior to connecting the transmitter in bootloader mode and launching Companion.
 
