@@ -161,24 +161,24 @@ Some people have reported issues getting the Taranis Radios to be detected, rega
 
 Below, are some notes and suggestions that may assist with troubleshooting
 
-### Does The User Need to Install Zadig or Dfu-util Seperately
+### Does the User Need to Install Zadig or Dfu-util Separately For Mode2: OpenTX Bootloader
 
-Use this table to determine if additional drivers need to be installed prior to connecting the transmitter and launching Companion.
+Use this table to determine if additional drivers need to be installed prior to connecting the transmitter in bootloader mode and launching Companion.
 
 | Tx  | OpenTX Boot Loader | PC OS | Add PC Driver |
 | --- | ------------------- | ------  | ----------------------- |
 | X7 | 2.2 | Any | No |
 | X9D | 1.x | Windows | Zadig |
 | X9D | 1.x | Linux | Dfu-util |
-| X9D | 1.x | Mac | *Dfu-util |
+| X9D | 1.x | Mac | * |
 | X9D | 2.x | Any | No |
 | X9D+ | 2.x | Any | No |
 | X9E | 2.x | Any | No |
 | X12S | 2.2 + later | Windows | Zadig |
 | X12S | 2.2 + later| Linux | Dfu-util |
-| X12S | 2.2 + later| Mac | *Dfu-util |
+| X12S | 2.2 + later| Mac | * |
 
-MAC Note: Companion 2.2 for Mac comes with Dfu-util. So while Dfu-util is required it comes with Companion on a mac and hence does not need a separate install by the user.
+*MAC Note: Companion 2.2 for Mac comes with Dfu-util. So while Dfu-util is required it comes with Companion on a mac and hence does not need a separate install by the user.
 
 #### MAC
 Some users have reported problems with USB connections on various Mac platforms. For example, some users of the MacBook Air have [reported](https://github.com/opentx/opentx/issues/3295) that direct connection fails. While this may be an issue around the STM32 and USB 3.0 chipsets, valid work arounds include using a Cinema or Thunderbolt Display's USB ports, or using a third party [USB hub](http://www.amazon.com/gp/product/B00DQFGH80?redirect=true&ref_=s9_simh_gw_g147_i2_r)
