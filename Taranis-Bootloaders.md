@@ -163,7 +163,7 @@ Below, are some notes and suggestions that may assist with troubleshooting
 
 ### Is Zadig or Dfu-util Required
 
-Use this table if additional drivers need to be installed prior to connecting the transmitter and launching Companion.
+Use this table to determine if additional drivers need to be installed prior to connecting the transmitter and launching Companion.
 
 | Tx  | OpenTX Boot Loader | PC OS | Add PC Driver |
 | --- | ------------------- | ------  | ----------------------- |
