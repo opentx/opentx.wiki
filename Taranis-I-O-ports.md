@@ -17,7 +17,8 @@ Pins from left to right:
 | UART_R  | receive line of Taranis | connect to pin 3 of PC serial port (TX line) |
 
 Serial port connector is a JST PH Series connector (it uses **2mm pitch**). It can be found here:
-http://www.digikey.com/product-search/en?mpart=PHR-4&vendor=455
+* Female PHR-4 https://www.digikey.ca/products/en?mpart=PHR-4&v=455
+* Male S4B-PH https://www.digikey.ca/products/en?PPV=1812-3-608606 
 
 ### Port settings
 All modes use 8 data bits, 1 stop bit, no parity and no flow control. The baud rate depends on what the serial port is set to (Radios setup, page 7/8, Serial port setting)
