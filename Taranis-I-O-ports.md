@@ -1,4 +1,4 @@
-Inside Taranis battery bay look like this:
+## Taranis X9 series battery bay
 
 [[media/taranis-battery-bay-connections.jpg]]
 
@@ -20,8 +20,8 @@ Serial port connector is a JST PH Series connector (it uses **2mm pitch**). It c
 * Female PHR-4 https://www.digikey.ca/products/en?mpart=PHR-4&v=455
 * Male S4B-PH https://www.digikey.ca/products/en?PPV=1812-3-608606 
 
-### Port settings
-All modes use 8 data bits, 1 stop bit, no parity and no flow control. The baud rate depends on what the serial port is set to (Radios setup, page 7/8, Serial port setting)
+### OpenTX serial port settings
+All modes use 8 data bits, 1 stop bit, no parity and no flow control. The baud rate depends on what the serial port is set to. Radios menus HARDWARE screen, Serial port setting:
 
 | setting | speed [bps] | description |
 |---------|-------|-------------|
@@ -37,9 +37,9 @@ Taranis serial port uses RS-232 polarity for RX and TX signals, but it won't out
 | 0 | 15V | 3.3V |
 | 1 | -15V | 0V  |
 
-### Taranis module port pinout
+## External module bay
 
-From top to bottom:
+Pins from top to bottom:
 
 Name | Function | 
 -- | -- | 
