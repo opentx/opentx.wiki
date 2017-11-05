@@ -12,7 +12,7 @@ Pins from left to right:
 | name | function | PC connection |
 | -----|----------|----------------|
 | GND  | ground | connect to pin 5 of PC serial port (ground) |
-| VMAIN | switched battery voltage | |
+| VMAIN | Battery voltage (software switched) | |
 | UART_T  | transmit line from Taranis | connect to pin 2 of PC serial port (RX line) |
 | UART_R  | receive line of Taranis | connect to pin 3 of PC serial port (TX line) |
 
