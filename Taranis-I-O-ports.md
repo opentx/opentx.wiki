@@ -37,7 +37,7 @@ Taranis serial port uses RS-232 polarity for RX and TX signals, but it won't out
 | 0 | 15V | 3.3V |
 | 1 | -15V | 0V  |
 
-## External module bay
+## External module bay pinout
 
 Pins from top to bottom:
 
@@ -47,4 +47,4 @@ OUT | PPM/PXX/DSM2/DSMX/SBUS/Serial control signal |  
 HEARTBEAT | SBUS/CPPM trainer input |  
 BATT | Battery voltage (software switched) |  
 GND | Ground |  
-SPORT | Telemetry in/out (common with internal module), Crossfire control and telemetry
+SPORT | Telemetry in/out (common with internal module), Crossfire control and telemetry |
