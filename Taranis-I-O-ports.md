@@ -49,4 +49,4 @@ BATT | Battery voltage (software switched) |  
 GND | Ground |  
 SPORT | Telemetry in/out (common with internal module), Crossfire control and telemetry |
 
-The OUT, HEARTBEAT & BATT pins are at the same voltage as the transmitter battery. The output current is limited by a 10 kΩ resistor.
+The OUT, HEARTBEAT and BATT pins are at the same voltage as the transmitter battery. The output current for the OUT and BATT pins are limited by a 10 kΩ resistor. Read more [here...](https://opentx.gitbooks.io/manual-for-opentx-2-2/faq.html)
