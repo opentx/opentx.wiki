@@ -48,3 +48,5 @@ HEARTBEAT | SBUS/CPPM trainer input |  
 BATT | Battery voltage (software switched) |  
 GND | Ground |  
 SPORT | Telemetry in/out (common with internal module), Crossfire control and telemetry |
+
+The OUT, HEARTBEAT & BATT pins are at the same voltage as the transmitter battery. The output current is limited by a 10 kΩ resistor.
