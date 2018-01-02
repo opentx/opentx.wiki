@@ -1,6 +1,10 @@
 See also [[Companion 2.1 Linux Build Instructions]]  
 And/Or [[OpenTX 2.2 Build With QtCreator (Win Linux OSX)]]
 
+## Note on software versions
+
+The documents bellow is meant to help you develop or test changes to OpenTx on your PC, not to build flight/radio safe version of binaries. Given the nature of arm/avr gcc compilers, the binary results are not always consistent depending on the version used. The only version that can be considered field tested are the ones used by the compilation server, which can be found here : https://github.com/opentx/opentx/blob/2.2/radio/util/Dockerfile
+
 ## System preparation
 
 OpenTX 2.2 uses cmake for all parts of the project (radio firmware and Companion).
