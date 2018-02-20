@@ -169,6 +169,7 @@ Use this table to determine if additional drivers need to be installed prior to 
 
 | Tx  | OpenTX Boot Loader | PC OS | Add PC Driver |
 | --- | ------------------- | ------  | ----------------------- |
+| X-Lite | 2.2 | Any | No |
 | X7 | 2.2 | Any | No |
 | X9D | 1.x | Windows | Zadig |
 | X9D | 1.x | Linux | * |
@@ -176,9 +177,15 @@ Use this table to determine if additional drivers need to be installed prior to 
 | X9D | 2.x | Any | No |
 | X9D+ | 2.x | Any | No |
 | X9E | 2.x | Any | No |
-| X12S | 2.2 + later | Windows | Zadig |
+| X10 | FrOS | Windows | Zadig |
+| X10 | 2.2.1 + earlier | Windows | Zadig |
+| X10 | 2.2 + later| Linux | * |
+| X10 | 2.2 + later| Mac | * |
+| X12S | FrOS | Windows | Zadig |
+| X12S | 2.2.1 + earlier | Windows | Zadig |
 | X12S | 2.2 + later| Linux | * |
 | X12S | 2.2 + later| Mac | * |
+| X12S | 2.2.2 + later | Windows | Zadig |
 
 *MAC Note: Companion 2.2 for Mac comes with Dfu-util. So while Dfu-util is required it comes with Companion on a mac and hence does not need a separate install by the user.
 
