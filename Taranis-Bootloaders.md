@@ -185,7 +185,7 @@ Use this table to determine if additional drivers need to be installed prior to 
 | X12S | 2.2.1 + earlier | Windows | Zadig |
 | X12S | 2.2 + later| Linux | * |
 | X12S | 2.2 + later| Mac | * |
-| X12S | 2.2.2 + later | Windows | Zadig |
+| X12S | 2.2.2 + later | Windows | No |
 
 *MAC Note: Companion 2.2 for Mac comes with Dfu-util. So while Dfu-util is required it comes with Companion on a mac and hence does not need a separate install by the user.
 
