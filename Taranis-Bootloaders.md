@@ -164,6 +164,7 @@ Below, are some notes and suggestions that may assist with troubleshooting
 ### Does the User Need to Install Zadig or Dfu-util Separately when Connecting Using OpenTX Bootloader Mode
 
 ![](http://rcdiy.ca/A/wp-content/uploads/2017/08/companion-bootloader-1.png)
+
 Use this table to determine if additional drivers need to be installed prior to connecting the transmitter in bootloader mode and launching Companion.
 
 | Tx  | OpenTX Boot Loader | PC OS | Add PC Driver |
