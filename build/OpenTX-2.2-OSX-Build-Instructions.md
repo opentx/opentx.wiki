@@ -36,13 +36,22 @@ If you want to build Companion or the simulator also install Qt and SDL
 brew install sdl qt5
 ```
 
-### Installing Python and PyQt5 on OSX
+### Installing Python and PyQt5 on OSX (up to, but not including OpenTX 2.2.2)
 In a terminal window 
 ```text
 brew install python
 brew install pyqt5 --with-python
 ```
 This will install python, pyqt5 and sip, which pyqt depends on.
+
+### Installing Python and Pillow on OSX (from OpenTX 2.2.2 on)
+In a terminal window
+```text
+brew install python
+pip3 install pillow
+```
+This will install python (3.x) and Pillow, a fork of python PIL.
+Depending on your installation, you might have to use `-DPYTHON_EXECUTABLE=/usr/local/opt/python/libexec/bin/python` when invoking `cmake` to make use of the python version installed by `brew` instead of the system one. 
 
 This is what you need to install to build binaries
 
