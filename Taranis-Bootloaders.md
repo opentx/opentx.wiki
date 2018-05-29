@@ -19,7 +19,7 @@ Which part of the radio firmware is invoked depends on the way the Taranis radio
 
 ## Three modes of USB connection
 
-The Taranis radio has three ways of connecting to computer by USB port, each gives different end result. For the average user who wants to update firmware or edit models and settings from the OpenTX Companion the **Mode 2 is recommended**, because it should not require any additional drivers to be installed on the computer. If for whatever reason the Mode 2 is not working, then use other options (either Mode 1 or the methods that do not use the USB connection).
+The Taranis radio has three ways of connecting to computer by USB port, each gives different end result. For the average user who wants to update firmware or edit models and settings from the OpenTX Companion the **Mode 2 is recommended** (OpenTX bootloader), because it should not require any additional drivers to be installed on the computer. If for whatever reason the Mode 2 is not working, then use other options (either Mode 1 or the methods that do not use the USB connection).
 
 ### Mode 1: The factory installed STM32 DFU Bootloader
 
