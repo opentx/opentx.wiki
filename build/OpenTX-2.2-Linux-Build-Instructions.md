@@ -18,6 +18,15 @@ sudo apt-get install cmake gcc gcc-avr avr-libc build-essential \
     qt5-default qttools5-dev-tools qtmultimedia5-dev qttools5-dev libqt5svg5-dev \
     gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib 
 ```
+From 2.2.2 on, `python-pyqt5` is not needed anymore, but the package `python-pil` is needed instead. This installs the PIL fork called Pillow, which is used now for image manipulations during firmware build.
+So here is the new command to be used:
+```text
+sudo apt-get install cmake gcc gcc-avr avr-libc build-essential \
+    libfox-1.6-dev libsdl1.2-dev \
+    qt5-default qttools5-dev-tools qtmultimedia5-dev qttools5-dev libqt5svg5-dev \
+    gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib \
+    python-pil
+```
 
 Optionally install also these packages to get ability to make **Google tests** and use **OpenTX Git repository**:
 ```text
