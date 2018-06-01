@@ -4,6 +4,8 @@ Users are often confused by the various ways the Taranis radio can connect to co
 
 This instruction are valid for OpentTX 2.0 and newer versions.
 
+![](http://rcdiy.ca/A/wp-content/uploads/2017/08/companion-bootloader-1.png)
+
 ## Some basic explanations first
 
 ### The OpenTX firmware 
