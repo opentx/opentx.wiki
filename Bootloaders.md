@@ -1,4 +1,4 @@
-# Taranis Bootloaders
+# Bootloaders
 
 Users are often confused by the various ways the Taranis radio can connect to computers via USB port. The terminology is also confusing since we are talking about two different bootloaders. This page is an attempt to clear things up.
 
