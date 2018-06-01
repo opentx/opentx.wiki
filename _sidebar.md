@@ -10,7 +10,7 @@
 
 [[Taranis I O Ports]]
 
-[[Taranis Bootloaders]]
+[[Bootloaders]]
 
 [[Taranis Hardware Debugging]]
 
