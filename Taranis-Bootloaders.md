@@ -193,7 +193,7 @@ Use this table to determine if additional drivers need to be installed prior to 
 
 *Linux Note: Precompiled Companion 2.2 binaries for Linux obtained from the OpenTX website comes with a Dfu-util dependency. If it is not present it will be installed. So while Dfu-util is required it does not usually need a separate install by the user. If you get a command not found error then install Dfu-util. You may need to post in the forums to get help since there are many distributions and package variations for Linux.
 
-*X10/X12S Note: To install OpenTX 2.2.2 or later Zadig is required. Once installed Zadig is no longer required.
++X10/X12S Note: To install OpenTX 2.2.2 or later on the Horus series Zadig is required. Once installed Zadig is no longer required.
 
 Dfu-util http://dfu-util.sourceforge.net
 
