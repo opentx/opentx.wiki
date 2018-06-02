@@ -39,7 +39,7 @@ Taranis serial port uses RS-232 polarity for RX and TX signals, but it won't out
 
 ## External module bay pinout
 
-Pins from top to bottom:
+Pins from top to bottom (corner):
 
 Name | Function | 
 -- | -- | 
