@@ -1,5 +1,8 @@
 The following instructions describe how to set up an environment on a Windows platform in order to translate Companion.
 
+Note: You might want to also refer to the more general git usage guide: https://github.com/opentx/opentx/wiki/OpenTX-Git-Development-Workflow
+And the build instructions to test your changes: https://github.com/opentx/opentx/wiki/Compiling-OpenTx
+
 # How to setup a Git flow
 
 ## Installation of Git tools.
