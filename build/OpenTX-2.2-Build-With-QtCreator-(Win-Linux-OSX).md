@@ -29,7 +29,8 @@ If you want to build with TELEMETRY=MAVLINK, please do a recursive clone (git cl
 
 1. CMake v3+ (https://cmake.org/download/).
 1. Python (v2 or v3) (https://www.python.org/downloads/).
-1. PyQt4 or PyQt5 to match the Python version (https://sourceforge.net/projects/pyqt/files/).
+    * **OTX v2.2.2** and later: Python Pillow (use `pip install pillow`)
+    * **OTX v2.2.0 and v2.2.1**: PyQt4 or PyQt5 to match the Python version (https://sourceforge.net/projects/pyqt/files/).
 1. SDL developer library v1.2 (https://www.libsdl.org/download-1.2.php) - optional to support sound in radio simulators.
 
 ## Linux
@@ -60,9 +61,9 @@ If selecting an "offline" installer for Windows be sure to choose the one with *
 Run the Qt installer.  If you selected the "online" version, then when it comes time to choose packages you will have many options, including which version(s) of Qt libraries to actually install. This will vary a bit by operating system.
 
 1. Expand the Qt version category you want ("Qt 5.7" as of this writing) and select (usually) the first sub-item there:
-  * **Linux**: "Desktop gcc 64-bit"
-  * **OS X**: "Desktop clang-64"
-  * **Windows**: "MinGW _x.y.z_ 32 bit"  (where _x.y.z_ is a version number, eg. "5.3.0")
+    * **Linux**: "Desktop gcc 64-bit"
+    * **OS X**: "Desktop clang-64"
+    * **Windows**: "MinGW _x.y.z_ 32 bit"  (where _x.y.z_ is a version number, eg. "5.3.0")
 1. In "Qt->Tools" section, "Qt Creator" should already be selected (and probably can't be deselected anyway)
 1. **Windows**: In "Qt->Tools" select "MinGW _x.y.z_" where again _x.y.z_ matches the version you selected in step 1 (usually the highest version number, 5.3.0 at time of writing). Note this is the MinGW version, not Qt version.
 
