@@ -15,8 +15,8 @@ You have been warned.
 ## Workflow
 
 * Each committer starts by creating a local version of the master repository.
-* New ideas as well as bug reports are called **issues**. Before any work is started there must be an issue in the **issue list** of OpenTX. The issue list is hosted on the web by GitHub. The issue is used to discuss the problem/idea with others and report back progress. Easch issue has a unique OpenTX **issue number**.
-* When a commiter decides to start work on resolving an issue in the project, he first assigns himself to the issue.
+* New ideas as well as bug reports are called **issues**. Before any work is started there must be an issue in the **issue list** of OpenTX. The issue list is hosted on the web by GitHub. The issue is used to discuss the problem/idea with others and report back progress. Each issue has a unique OpenTX **issue number**.
+* When a committer decides to start work on resolving an issue in the project, he first assigns himself to the issue.
 * He then creates an issue branch in the remote master repository by branching from the appropriate branch. This is easiest to do by using the Web interface on Github. 
   * If issue is marked as milestone 2.1.x branch from master 
   * If issue is marked milestone 2.2, then branch from next branch
@@ -24,7 +24,7 @@ You have been warned.
 * The new branch should be called something like **committergitname/name_of_the_isue_123** (if 123 is the issue number)
 * The next step is to fetch the new branch to the local repository.
 * Changes are made and tested within the branch in the local repository.
-* When the changes are done, the next brach is pulled down from the remote repository and if there are any conflicts these are resolved.
+* When the changes are done, the next branch is pulled down from the remote repository and if there are any conflicts these are resolved.
 * The last commit message should read **Fixed #123** (if 123 is the issue number). This increases the chance that an administrator will notice that the work is ready to be merged. 
 * The branch is pushed back up to the remote repository.
 * The committer creates a "pull request" on the branch. The easiest way of doing this is to use the GitHub web interface. The request must be made towards **next**, not **master**, which is the default.
