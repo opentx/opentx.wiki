@@ -35,7 +35,7 @@ If you want to build with TELEMETRY=MAVLINK, please do a recursive clone (git cl
       * For Windows, open a command prompt then use
 	  <br/>`python -m pip install pillow`
     * **OTX v2.2.0 and v2.2.1**: PyQt4 or PyQt5 to match the Python version (https://sourceforge.net/projects/pyqt/files/).
-1. SDL Development Libraries v1.2 (https://www.libsdl.org/download-1.2.php). - optional to support sound in radio simulators.
+1. SDL Development Libraries v1.2 (https://www.libsdl.org/download-1.2.php) - optional to support sound in radio simulators.
 
 ## Linux
 
@@ -56,10 +56,11 @@ No additional requirements!  (Shocking, I know.)
 
 ## Get Qt
 
-1. Download a Qt Installer package for your operating system from https://www.qt.io/download-open-source/  
+Download a Qt Installer package for your operating system from https://www.qt.io/download-open-source/  
 **NOTE**: click the "View All Downloads" link to get a full list of available options then choose an "Online" (recommended) or "Offline" installer -- the big green "Download Now" button tries to auto-determine your current OS, which is sometimes wrong.
-If selecting an "offline" installer for Windows be sure to choose the one with **MinGW** in the name, eg. "Qt 5.7.0 for Windows 32-bit (MinGW 5.3.0)."
-Here is the archive url to get Qt 5.7: [Qt Downloads](https://download.qt.io/archive/qt/5.7)
+
+If selecting an "offline" installer for Windows be sure to choose the one with **MinGW** in the name, eg. "Qt 5.7.1 for Windows 32-bit (MinGW 5.3.0)."
+Here is the url to get offline installer for Qt 5.7.1: [Qt Downloads](https://download.qt.io/archive/qt/5.7/5.7.1/)
 
 ## Install Qt
 
