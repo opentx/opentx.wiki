@@ -29,9 +29,13 @@ If you want to build with TELEMETRY=MAVLINK, please do a recursive clone (git cl
 
 1. CMake v3+ (https://cmake.org/download/).
 1. Python (v2 or v3) (https://www.python.org/downloads/).
-    * **OTX v2.2.2** and later: Python Pillow (use `pip install pillow`)
+    * **OTX v2.2.2** and later:
+      * For Linux and OS X use
+	  <br/>`pip install pillow`
+      * For Windows, open a command prompt then use
+	  <br/>`python -m pip install pillow`
     * **OTX v2.2.0 and v2.2.1**: PyQt4 or PyQt5 to match the Python version (https://sourceforge.net/projects/pyqt/files/).
-1. SDL developer library v1.2 (https://www.libsdl.org/download-1.2.php) - optional to support sound in radio simulators.
+1. SDL Development Libraries v1.2 (https://www.libsdl.org/download-1.2.php). - optional to support sound in radio simulators.
 
 ## Linux
 
@@ -55,6 +59,7 @@ No additional requirements!  (Shocking, I know.)
 1. Download a Qt Installer package for your operating system from https://www.qt.io/download-open-source/  
 **NOTE**: click the "View All Downloads" link to get a full list of available options then choose an "Online" (recommended) or "Offline" installer -- the big green "Download Now" button tries to auto-determine your current OS, which is sometimes wrong.
 If selecting an "offline" installer for Windows be sure to choose the one with **MinGW** in the name, eg. "Qt 5.7.0 for Windows 32-bit (MinGW 5.3.0)."
+Here is the archive url to get Qt 5.7: [Qt Downloads](https://download.qt.io/archive/qt/5.7)
 
 ## Install Qt
 
@@ -108,7 +113,7 @@ See also: [QtCreator - Building CMake Projects](http://doc.qt.io/qtcreator/creat
    * All project configuration happens here, including selecting which [[OpenTX options|OpenTX Compilation Options]] you want (eg. the radio (PCB) type and so on).
    * If CMake can't find some parts needed for the build, you can provide "hints" here by setting the relevant variables. For example if your SDL installation wasn't found, you can specify the `SDL_LIBRARY_PATH` value manually.
    * After making any changes **push the "Apply Configuration Changes" button**. Sometimes you need to press this **twice** for all the changes to take effect. Make sure the button stays disabled, then you're set.
-   * **Windows**: The `WIN_EXTRA_LIBS_PATH` variable specifies the root folder for common pre-requisites like `SDL`. By default this is `c:/Programs` to conform with past OpenTX convention. **NOTICE THE FORWARD SLASH in the path name!** You will get CMake errors if you use backslashes here (or in many of the other paths as well).
+   * **Windows**: The `WIN_EXTRA_LIBS_PATH` variable specifies the root folder for common pre-requisites like `SDL`. By default this is `c:/Programs` to conform with past OpenTX convention. **NOTICE THE FORWARD SLASH in the path name!** You will get CMake errors if you use backslashes here (or in many of the other paths as well).<br/>For e.g. `SDL` folders (./bin, ./build-scripts, etc.) and files from the archive *SDL-devel-1.2.xxx-mingw32.tar.gz* must be extracted directly in `c:/Programs` folder.
 1. Under the options list there is a "Build Steps" section where you can choose what part(s) of the project to build (expand "Build -> Details -> Targets" to see all the options).
    * **If the list of targets is blank**, something went wrong during the CMake steps... check the output for errors and check the [Troubleshooting](#troubleshooting--tips) section below.
    * If all is OK, by default the `all` target should be selected, which is a good place to start.
