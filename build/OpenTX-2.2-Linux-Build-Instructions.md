@@ -10,7 +10,7 @@ The document below is meant to help you develop or test changes to OpenTx on you
 OpenTX 2.2 uses cmake for all parts of the project (radio firmware and Companion).
 
 ### On Ubuntu 18.06:
-gcc-arm-none-eabi has been updated to version 6.3.1 and seems to be incompatible with opentx (compilation ok but radio not turn on after flash firmware). You need to revert to version 4.7.2. You can use instruction in topic "OpenTX 2.1 Linux Build Instructions" to install older gcc-arm-none-eabi.
+gcc-arm-none-eabi has been updated to version 6.3.1 and seems to be incompatible with opentx (compilation ok but radio not turn on after flash firmware). You need to revert to version 4.7.2. You can use instruction in topic **OpenTX 2.1 Linux Build Instructions** to install older gcc-arm-none-eabi.
 
 ### On Ubuntu 16.04 following packages need to be installed:
 The command listed here will install all packages that are needed to build **OpenTX Companion and firmware** for all radios. You can run this command from the fresh Ubuntu 16.04 or Linux Mint 18.x installation or any other already
