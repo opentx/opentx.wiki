@@ -12,7 +12,7 @@
 
 # DSM2
 
-115200 bauds
+115200 bauds - Inverted - Even parity
 [[media/DSM2.png]]
 
 # SBUS (Normal mode)
