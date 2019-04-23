@@ -12,12 +12,15 @@
 
 # DSM2
 
+115200 bauds
 [[media/DSM2.png]]
 
 # SBUS (Normal mode)
 
+100000 bauds
 [[media/SBUS Normal.png]]
 
 # Multimodule
 
+100000 bauds
 [[media/MULTI.png]]
