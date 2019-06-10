@@ -8,7 +8,7 @@
 
 [[OpenTX USB Joystick]]
 
-[[Taranis I O Ports]]
+[[Taranis IO Ports]]
 
 [[Bootloaders]]
 
