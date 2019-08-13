@@ -19,7 +19,7 @@ cd radio/util
 docker build -t opentx
 ```
 
-### prepare the build config
+### build the firmware
 
 The following example assumes you've checked out the "2.3" development branch
 and want to compile the firmware for an X-Lite S radio.
