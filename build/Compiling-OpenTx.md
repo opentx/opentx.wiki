@@ -17,5 +17,5 @@
 
 \-- **All OSs**  
 \--- [[OpenTX 2.2 with QtCreator|OpenTX 2.2 Build With QtCreator (Win Linux OSX)]]  
-\--- [[OpenTX Compilation Options]]
-\--- [[OpenTX Docker Build Instructions]]
+\--- [[OpenTX Compilation Options]]  
+\--- [[OpenTX Docker Build Instructions]]  
