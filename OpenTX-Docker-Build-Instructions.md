@@ -16,7 +16,7 @@ Assuming you already cloned the sources, first, you need to build the docker ima
 
 ```shell script
 cd radio/util
-docker build -t opentx
+docker build -t opentx .
 ```
 
 ### build the firmware
