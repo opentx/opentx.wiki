@@ -33,5 +33,7 @@ docker run -v /your/project/root/folder/opentx:/opentx -e "OPENTX_VERSION_SUFFIX
 docker run -v /Users/maki/projects/opentx:/opentx -e "OPENTX_VERSION_SUFFIX=2.3" -w /opentx/build-xlites opentx make firmware
 ```
 
+The firmware file is now ready to be written to the radio: ```firmware.bin```.
+
 You can look up the ```-D...``` compiler options in the wiki: [[OpenTX Compilation Options]].
 As an alternative, you can run the docker command with ```cmake -LH``` to get all options.
