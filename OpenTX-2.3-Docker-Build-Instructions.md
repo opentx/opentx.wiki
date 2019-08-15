@@ -56,8 +56,9 @@ As an alternative, you can run the docker command with ```cmake -LH``` to get al
 **IMPORTANT**: When writing firmware to your radio, there's a risk you break/damage it.
 It's recommended to make a backup of your previous firmware first.
 
-Once the ```firmware.bin``` was successfully built, open OpenTX Companion application.
+Once the ```firmware.bin``` was successfully built, it's time to use the OpenTX Companion application.
 If you don't have this application already installed, just get a fresh copy from [[https://www.open-tx.org/downloads]].
+
 In order to write the firmware to the radio, follow these steps
 1. connect your radio via USB
 2. start OpenTX Companion application
