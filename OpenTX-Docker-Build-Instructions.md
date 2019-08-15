@@ -29,7 +29,7 @@ and want to compile the firmware for an X-Lite S radio.
 # which is /your/project/root/folder/opentx --> this needs to be mounted as volume under /opentx
 mkdir build-xlites
 docker run -v /your/project/root/folder/opentx:/opentx -e "OPENTX_VERSION_SUFFIX=2.3" -w /opentx/build-xlites opentx cmake -DPCB=XLITES -DGVARS=YES -DLUA=YES -DLUA_COMPILER=YES -DHELI=NO -DDEBUG=NO -DCMAKE_BUILD_TYPE=Release ../
-docker run -v /Users/maki/projects/opentx:/opentx -e "OPENTX_VERSION_SUFFIX=2.3" -w /opentx/build-xlites opentx make firmware
+docker run -v /your/project/root/folder/opentx:/opentx -e "OPENTX_VERSION_SUFFIX=2.3" -w /opentx/build-xlites opentx make firmware
 ```
 
 The firmware file is now ready to be written to the radio: ```firmware.bin```.
