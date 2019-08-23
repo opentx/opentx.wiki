@@ -1,0 +1,1 @@
+ok donc je cherche le firmware xlite S ? et je tombe sur ca ? ...... le sketch
