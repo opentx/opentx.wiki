@@ -18,4 +18,4 @@
 \-- **All OSs**  
 \--- [[OpenTX 2.2 with QtCreator|OpenTX 2.2 Build With QtCreator (Win Linux OSX)]]  
 \--- [[OpenTX Compilation Options]]  
-\--- [[OpenTX Docker Build Instructions (recommended for reliable builds)|OpenTX Docker Build Instructions]]  
+\--- [[OpenTX Docker Build Instructions (recommended for reliable builds)|OpenTX 2.3 Docker Build Instructions]]  
