@@ -24,3 +24,6 @@
 
 100000 bauds - Even parity
 [[media/MULTI.png]]
+
+# Crossfire
+[[media/XFIRE.png]]
