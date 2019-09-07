@@ -26,5 +26,5 @@
 [[media/MULTI.png]]
 
 # Crossfire
-400000 (or reduced depending on radio capabilities)
+400000 (or reduced depending on radio capabilities) - Inverted 
 [[media/XFIRE.png]]
