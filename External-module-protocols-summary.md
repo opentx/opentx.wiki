@@ -12,7 +12,7 @@
 
 # DSM2
 
-115200 bauds
+125000 bauds 8N1 - No parity
 [[media/DSM2.png]]
 
 # SBUS (Normal mode)
