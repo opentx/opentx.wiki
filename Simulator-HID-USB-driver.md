@@ -2,12 +2,14 @@ Since latest Windows 10 update there is an issue when using the radios as a Joys
 
 Here is a solution to replace the driver and fix the issue.
 
+### Display the list of all devices
+
 ![2](https://user-images.githubusercontent.com/5603504/66471505-b5070280-ea8b-11e9-966f-4ad8cdbd414b.png)
 
-Select the radio device:
+### Select the radio device and edit its properties:
+
 ![3](https://user-images.githubusercontent.com/5603504/66471507-b5070280-ea8b-11e9-92ba-ee872d253b8e.png)
 
-Now edit its properties:
 ![4](https://user-images.githubusercontent.com/5603504/66471508-b5070280-ea8b-11e9-8883-a65151cb1857.png)
 
 Update the driver:
@@ -17,7 +19,6 @@ Choose the second button:
 ![6](https://user-images.githubusercontent.com/5603504/66471510-b59f9900-ea8b-11e9-9529-db2d94819281.png)
 
 ![7](https://user-images.githubusercontent.com/5603504/66471500-b3d5d580-ea8b-11e9-805b-fabd8e1939ba.png)
-![8](https://user-images.githubusercontent.com/5603504/66471501-b46e6c00-ea8b-11e9-9e00-0ad44f3daabe.png)
 ![9](https://user-images.githubusercontent.com/5603504/66471502-b46e6c00-ea8b-11e9-85b6-f1b3f25b64ef.png)
 
 You choose the second driver and it will work!
