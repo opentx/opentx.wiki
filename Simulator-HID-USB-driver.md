@@ -13,6 +13,4 @@ Here is a solution to replace the driver and fix the issue.
 ![9](https://user-images.githubusercontent.com/5603504/66471502-b46e6c00-ea8b-11e9-85b6-f1b3f25b64ef.png)
 ![10](https://user-images.githubusercontent.com/5603504/66471503-b46e6c00-ea8b-11e9-925d-cfd3fef40f92.png)
 
-
-
-
+You choose the second driver and it will work!
