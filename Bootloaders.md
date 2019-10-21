@@ -159,6 +159,8 @@ Each time you want to add something in Companion I suggest you repeat the whole 
 
 ## Troubleshooting
 
+Try another USB cable! Even  if it works with something else, there are a number of USB cables that are not suitable to power the radio during this type of operation.
+
 Some people have reported issues getting the Taranis Radios to be detected, regardless of any of the above methods. It should be noted that if the factory installed boot loader (using Mode 1) isn't recognized by your machine, it is not a problem with OpenTX. The STM32 firmware isn't touched by OpenTX, and thus should always work. Thus this points likely to incompatibility between your computer's USB chipset and whatever firmware is embedded into the STM32 chip in the Taranis.
 
 Below, are some notes and suggestions that may assist with troubleshooting
