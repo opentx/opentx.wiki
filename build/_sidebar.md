@@ -11,7 +11,8 @@
 \--- [[OpenTX 2.2|OpenTX 2.2 OSX Build Instructions]]  
 
 \-- **Windows**  
-\--- [[OpenTX All Versions|OpenTX Windows Build Instructions]]  
+\--- [[OpenTX 2.0 - 2.2|OpenTX Windows Build Instructions]]  
+\--- [[OpenTX 2.3|OpenTX 2.3 Windows Build Instructions]]  
 
 \-- **All OSs**  
 \--- [[OpenTX 2.2 with QtCreator|OpenTX 2.2 Build With QtCreator (Win Linux OSX)]]  
