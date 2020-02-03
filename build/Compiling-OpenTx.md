@@ -13,7 +13,7 @@
 \--- [[OpenTX 2.2|OpenTX 2.2 OSX Build Instructions]]  
 
 \-- **Windows**  
-\--- [[OpenTX 2.0 - 2.2|OpenTX Windows Build Instructions]]
+\--- [[OpenTX 2.0 - 2.2|OpenTX Windows Build Instructions]]  
 \--- [[OpenTX 2.3|OpenTX 2.3 Windows Build Instructions]]  
 
 \-- **All OSs**  
