@@ -35,7 +35,7 @@ class SomeClass {
     int classPrivateInlineFunction(int someParam) const
     {
       return someParam * 2;
-    };
+    }
 };
 ```
 
