@@ -36,9 +36,11 @@ The if and else keywords belong on separate lines. There should be a space betwe
 ```c
 if (condition) {  // no spaces inside parentheses
   ...  // 2 space indent.
-} else if (...) {  // The else goes on the same line as the closing brace.
+} 
+else if (...) {  // The else goes on the same line as the closing brace.
   ...
-} else {
+} 
+else {
   ...
 }
 ```
