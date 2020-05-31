@@ -4,7 +4,7 @@ We prefer Unix style line ends and will eventually convert all existing source f
 ## Indentation
 Use two spaces for indentation.
 
-##Line Length
+## Line Length
 Each line of text in your code should be at most 80 characters long
 
 A line may exceed 80 characters if it is:
