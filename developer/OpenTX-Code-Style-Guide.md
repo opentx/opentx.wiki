@@ -145,7 +145,7 @@ Example:
 #define ROUND(x) ...
 #define PI_ROUNDED 3.0
 ```
-###Namespace Formatting
+### Namespace Formatting
 
 The contents of namespaces are not indented.
 ```c
