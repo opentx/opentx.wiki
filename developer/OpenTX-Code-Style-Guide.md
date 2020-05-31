@@ -4,15 +4,6 @@ We prefer Unix style line ends and will eventually convert all existing source f
 ## Indentation
 Use two spaces for indentation.
 
-## Line Length
-Each line of text in your code should be at most 80 characters long
-
-A line may exceed 80 characters if it is:
-* a comment line which is not feasible to split without harming readability
-* a raw-string literal
-* a header guard
-* a using-declaration
-
 ## Function syntax
 * the beginning curly brace goes on the next line
 * the name of the function (if composed of several words) uses lower case first word and Capital case for other words.
@@ -70,6 +61,7 @@ switch (var) {
     ...      // 4 space indent
     break;
   }
+
   case 1: {
     ...
     break;
@@ -138,7 +130,7 @@ enum Analogs {
 
 ### Macro Names
 
-They should be named with all capitals and underscores.
+They should be avoided when possible. If needed they should be named with all capitals and underscores.
 
 Example:
 ```c
