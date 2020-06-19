@@ -48,7 +48,7 @@ else {
 In general, curly braces are not required for single-line statements, but they are allowed
 ```c
 if (condition)
-  DoSomething();  // 2 space indent.
+  doSomething();  // 2 space indent.
 ```
 
 ## Loops and Switch Statements
