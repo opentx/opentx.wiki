@@ -1,4 +1,4 @@
-# OpenTX Accessmod Wiki
+# OpenTX externalaccessmod wiki
 
 Note : this option is currently under development, and is not yet available at time of writing of this page. Availability is scheduled in 2.3.11 nightlies and 2.3.11 release.
 
