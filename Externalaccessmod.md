@@ -4,6 +4,10 @@ Note : this option is currently under development, and is not yet available at t
 
 This page is a reference guide for "externalaccessmod" for some supported radios. This mod allows you to use the FrSky R9M 2019 in ACCESS mode with the following radios. In addition to the hardware modification, a firmware with 'externalaccessmod' option needs to be flashed on the radio.
 
+When running this mod, the FrSky R9M 2019 external module can be used in Access mode, so you can use FrSky 900MHz Access receiver range. Settings up module and receiver from the radio is supported, and receiver OTA upgrade is supported too.
+
+Operation of other external or internal modules like Crossfire, Ghost or external Multi-module is not affected by the hardware modification nor by the firmware option. All the modules can be used as usual.
+
 # Radiomaster TX16S
 [[media/hw_mod_tx16s.jpg]]
 
