@@ -82,6 +82,10 @@ while (condition) {
 }
 ```
 
+### Struct style
+* use Camel Case for class names (all words with first letter capitalized)
+* where possible, prefer classes
+
 ### Class style
 * use Camel Case for class names (all words with first letter capitalized)
 * methods follow the same syntax as normal functions
