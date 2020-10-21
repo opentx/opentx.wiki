@@ -18,13 +18,14 @@ Operation of other external or internal modules like Crossfire, Ghost or externa
 [[media/hw_mod_t18.png]]
 
 # FrSky X10
-X10 requires a mod that provides two high speed inverters. 2 x Team Blacksheep Q7 Mod are therefore required (https://www.team-blacksheep.com/products/prod:qx7mod)
-
+X10 requires a mod that provides two high speed inverters. 1 x Team Blacksheep Q7 Mod  (https://www.team-blacksheep.com/products/prod:qx7mod)
+and one SBUS inverter (can be found on Aliexpress) are therefore required
 [[media/hw_mod_x10_schema.png]] 
 
 [[media/hw_mod_x10.jpg]]
 
 # FrSky X12S
-X12S requires a mod that provides two high speed inverters. 2 x Team Blacksheep Q7 Mod are therefore required (https://www.team-blacksheep.com/products/prod:qx7mod)
+X10 requires a mod that provides two high speed inverters. 1 x Team Blacksheep Q7 Mod  (https://www.team-blacksheep.com/products/prod:qx7mod)
+and one SBUS inverter (can be found on Aliexpress) are therefore required
 
-[[media/hw_mod_x12s.jpg]]
+[[media/hw_mod_x12s.png]]
