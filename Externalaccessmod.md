@@ -25,7 +25,7 @@ and one SBUS inverter (can be found on Aliexpress) are therefore required
 [[media/hw_mod_x10.jpg]]
 
 # FrSky X12S
-X10 requires a mod that provides two high speed inverters. 1 x Team Blacksheep Q7 Mod  (https://www.team-blacksheep.com/products/prod:qx7mod)
+X12S requires a mod that provides two high speed inverters. 1 x Team Blacksheep Q7 Mod  (https://www.team-blacksheep.com/products/prod:qx7mod)
 and one SBUS inverter (can be found on Aliexpress) are therefore required
 
 [[media/hw_mod_x12s.png]]
