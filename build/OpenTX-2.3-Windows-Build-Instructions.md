@@ -11,30 +11,25 @@ https://visualstudio.microsoft.com/downloads/
 ## 2. Install Qt, including the Visual Studio tools and MinGW
 1. Download the Qt Online Installer from https://www.qt.io/download-qt-installer
 1. De-select all components
-1. Expand the latest version (the top item) and select **MSVC 2017 32-bit**
-1. Expand Developer and Designer Tools and select **MinGW 7.3.0 32-bit**
+1. Expand the latest version (the top item) and select **MSVC 2019 32-bit**
+1. Expand Developer and Designer Tools and select **MinGW 8.1.0 32-bit**
 1. Click **Next** to install the selected tools
 
 When the installation is finished:
 * Add these folders to the system PATH:
   * `C:\Qt\Tools\mingw730_32\bin`
   * `C:\Qt\Tools\QtCreator\bin`
-* Copy `C:\Qt\Tools\QtCreator\bin\libclang.dll` to the Windows System folder
-  * 32-bit Windows - destination is C:\Windows\System32
-  * 64-bit Windows - destination is C:\Windows\SysWOW64
+* Copy `C:\Qt\Tools\QtCreator\bin\libclang.dll` to the Windows System folder (C:\Windows\System32)
 
 ## 3. Install CMAKE
 https://cmake.org/download/
 * Choose the latest Windows x64 or x86 installer as appropriate for your system
 * During the installation check the option to **Add cmake to the path for all users**
 
-## 4. Install the latest Python 3.8 x86 Release
+## 4. Install the latest Python Release
 https://www.python.org/downloads/windows/
 * Install for all users
-
-When the installation is finished, add these folders to the system PATH:
-* `C:\Program Files (x86)\python38-32`
-* `C:\Program Files (x86)\python38-32\Scripts`
+* Select path in custom installation method`
 
 ## 5. Install Python packages with PIP
 For the following step open a cmd.exe Prompt by using Right click and select Run as administrator
@@ -52,15 +47,18 @@ https://launchpad.net/gcc-arm-embedded/4.7/4.7-2013-q3-update/+download/gcc-arm-
 * During the installation - Select "Add path to environment variable"
 
 ## 8. Install LibSDL
-http://www.libsdl.org/download-1.2.php
+http://www.libsdl.org/download-2.0.php
 1. Under **Development Libraries:** - Download the Win32 (Visual C++)
 1. Unzip SDL-devel-x.x.xx-VC.zip to "C:\Programs\SDL" (x.x.xx represents version number, get the latest)
 
 ## 9. Clone or download the OpenTX source
 https://github.com/opentx/opentx
-
 # Building Radio Firmware
 For the following steps open a cmd.exe Prompt by using Right click and select Run as administrator
+
+## 10. Add the following system variables
+C_INCLUDE_PATH=C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include
+CPLUS_INCLUDE_PATH=C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include\c++\4.7.4;C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include\c++\4.7.4\arm-none-eabi
 
 ## Configuring the build
 * cmake is used to configure the build.
