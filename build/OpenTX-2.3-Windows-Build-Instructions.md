@@ -53,12 +53,13 @@ http://www.libsdl.org/download-2.0.php
 
 ## 9. Clone or download the OpenTX source
 https://github.com/opentx/opentx
-# Building Radio Firmware
-For the following steps open a cmd.exe Prompt by using Right click and select Run as administrator
 
 ## 10. Add the following system variables
 C_INCLUDE_PATH=C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include
 CPLUS_INCLUDE_PATH=C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include\c++\4.7.4;C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include\c++\4.7.4\arm-none-eabi
+
+# Building Radio Firmware
+For the following steps open a cmd.exe Prompt by using Right click and select Run as administrator
 
 ## Configuring the build
 * cmake is used to configure the build.
