@@ -17,7 +17,7 @@ https://visualstudio.microsoft.com/downloads/
 
 When the installation is finished:
 * Add these folders to the system PATH:
-  * `C:\Qt\Tools\mingw730_32\bin`
+  * `C:\Qt\Tools\mingw810_32\bin`
   * `C:\Qt\Tools\QtCreator\bin`
 * Copy `C:\Qt\Tools\QtCreator\bin\libclang.dll` to the Windows System folder (C:\Windows\System32)
 
@@ -29,7 +29,7 @@ https://cmake.org/download/
 ## 4. Install the latest Python Release
 https://www.python.org/downloads/windows/
 * Install for all users
-* Select path in custom installation method`
+* Select path in custom installation method
 
 ## 5. Install Python packages with PIP
 For the following step open a cmd.exe Prompt by using Right click and select Run as administrator
@@ -40,37 +40,38 @@ This should finish with a listing that pillow, clang, and pyqt5 packages were su
 
 ## 6. Download PThreads and Extract all Files
 ftp://sourceware.org/pub/pthreads-win32/pthreads-w32-2-8-0-release.exe
-* Using 7-Zip or similar open above .exe file and Extract contents to "C:\Programs\pthreads"
+* Using 7-Zip or similar open above .exe file and Extract contents to "C:\Programs\pthreads".
+"C:\Programs" typically needs to be explicitly created and is not to be confused with "C:\Program Files" nor "C:\Program Files (x86)".
 
 ## 7. Install GCC for ARM
 https://launchpad.net/gcc-arm-embedded/4.7/4.7-2013-q3-update/+download/gcc-arm-none-eabi-4_7-2013q3-20130916-win32.exe
-* During the installation - Select "Add path to environment variable"
+* During the installation - Select "Add path to environment variable". If you plan to building under Windows with a different account, as used for GNU Arm Embedded Toolchain installation, add manually "C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\bin" to system path.
 
 ## 8. Install LibSDL
 http://www.libsdl.org/download-2.0.php
 1. Under **Development Libraries:** - Download the Win32 (Visual C++)
 1. Unzip SDL-devel-x.x.xx-VC.zip to "C:\Programs\SDL" (x.x.xx represents version number, get the latest)
 
-## 9. Clone or download the OpenTX source
-https://github.com/opentx/opentx
-
-## 10. Add the following system variables
+## 9. Add the following system variables
 C_INCLUDE_PATH=C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include
 CPLUS_INCLUDE_PATH=C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include\c++\4.7.4;C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include\c++\4.7.4\arm-none-eabi
 
+## 10. Clone or download the OpenTX source
+https://github.com/opentx/opentx
+
 # Building Radio Firmware
-For the following steps open a cmd.exe Prompt by using Right click and select Run as administrator
+For the following steps open a Command Prompt (cmd.exe)
 
 ## Configuring the build
 * cmake is used to configure the build.
 
 ### Syntax
-`cmake -G "MinGW Makefiles" -S [path to source] -B [path to build folder] -DCMAKE_PREFIX_PATH=[path to Qt MSVC2017 folder] -DDISABLE_COMPANION=YES [build options]`
+`cmake -G "MinGW Makefiles" -S [path to source] -B [path to build folder] -DCMAKE_PREFIX_PATH=[path to Qt MSVC2019 folder] -DDISABLE_COMPANION=YES [build options]`
 
 ### Example
-For example, to configure the firmware build for the Jumper T16:
+For example, to configure the firmware build for the RadioMaster TX16S:
 
-`cmake -G "MinGW Makefiles" -S C:\Temp\opentx -B C:\Temp\OpenTX-Firmware -DCMAKE_PREFIX_PATH=C:\qt\5.12.6\msvc2017 -DDISABLE_COMPANION=YES -DPCB=X10 -DPCBREV=T16 -DINTERNAL_MODULE_MULTI=YES`
+`cmake -G "MinGW Makefiles" -S C:\Temp\opentx -B C:\Temp\OpenTX-Firmware -DCMAKE_PREFIX_PATH=C:\qt\5.15.2\msvc2019 -DDISABLE_COMPANION=YES -DPCB=X10 -DPCBREV=TX16S -DINTERNAL_MODULE_MULTI=YES`
 
 ## Compiling the Firmware
 * mingw32-make is used to compile the firmware.
@@ -95,16 +96,16 @@ REM Path where the OpenTX source can be found
 SET SRCPATH=%USERPROFILE%\GitHub\opentx
 
 REM Path where the Qt compiler tools can be found
-SET QTPATH=C:\Qt\5.12.6
+SET QTPATH=C:\Qt\5.15.2
 
 REM Firmware build options
-SET CMAKEOPTIONS=-DDISABLE_COMPANION=YES -DPCB=X10 -DPCBREV=T16 -DINTERNAL_MODULE_MULTI=YES
+SET CMAKEOPTIONS=-DDISABLE_COMPANION=YES -DPCB=X10 -DPCBREV=TX16S -DINTERNAL_MODULE_MULTI=YES
 
 REM Make the Firmware build folder
 MKDIR %BUILDPATH%
 
 REM Configure the build
-cmake -G "MinGW Makefiles" -S %SRCPATH% -B %BUILDPATH% -DCMAKE_PREFIX_PATH=%QTPATH%\msvc2017 %CMAKEOPTIONS%
+cmake -G "MinGW Makefiles" -S %SRCPATH% -B %BUILDPATH% -DCMAKE_PREFIX_PATH=%QTPATH%\msvc2019 %CMAKEOPTIONS%
 
 REM Build the firmware, using the maximum number of cores
 mingw32-make -C %BUILDPATH% -j %NUMBER_OF_PROCESSORS% firmware
@@ -114,19 +115,19 @@ mingw32-make -C %BUILDPATH% -j %NUMBER_OF_PROCESSORS% firmware
 For the following steps open a cmd.exe Prompt by using Right click and select Run as administrator
 
 ## Configuring the build
-* cmake is used to configure the build.  It will create a Visual Studio solution file and several project files.
+* cmake is used to configure the build. It will create a Visual Studio solution file and several project files.
 
 ### Syntax
-`cmake -A win32 -S [path to source] -B [path to build folder] -DCMAKE_PREFIX_PATH=[path to Qt MSVC2017 folder] [build options]`
+`cmake -A win32 -S [path to source] -B [path to build folder] -DCMAKE_PREFIX_PATH=[path to Qt MSVC2019 folder] [build options]`
 
 ### Examples
-For example, to configure the build for the Jumper T16 (in order to build the T16 simulator library):
+For example, to configure the build for the RadioMaster TX16S (in order to build the TX16S simulator library):
 
-`cmake -A win32 -S C:\Temp\opentx -B C:\Temp\OpenTX-Companion -DCMAKE_PREFIX_PATH=C:\qt\5.12.6\msvc2017 -DPCB=X10 -DPCBREV=T16 -DINTERNAL_MODULE_MULTI=YES`
+`cmake -A win32 -S C:\Temp\opentx -B C:\Temp\OpenTX-Companion -DCMAKE_PREFIX_PATH=C:\qt\5.15.2\msvc2019 -DPCB=X10 -DPCBREV=TX16S -DINTERNAL_MODULE_MULTI=YES`
 
 A second example, to configure build for Taranis X9D+ (not 2019) with "noheli" option (and to build the X9D+ sim library):
 
-`cmake -A win32 -S C:\Temp\opentx -B C:\Temp\OpenTX-Companion -DCMAKE_PREFIX_PATH=C:\qt\5.12.6\msvc2017 -DPCB=X9D+ -DPCBREV=2014 -DHELI=NO`
+`cmake -A win32 -S C:\Temp\opentx -B C:\Temp\OpenTX-Companion -DCMAKE_PREFIX_PATH=C:\qt\5.15.2\msvc2019 -DPCB=X9D+ -DPCBREV=2014 -DHELI=NO`
 
 ## Compiling Companion
 The easiest way to compile Companion is by building the **INSTALL** project.  
@@ -145,10 +146,10 @@ REM Path where the OpenTX source can be found
 SET SRCPATH=%USERPROFILE%\GitHub\opentx
 
 REM Path where the Qt compiler tools can be found
-SET QTPATH=C:\Qt\5.12.6
+SET QTPATH=C:\Qt\5.15.2
 
 REM Companion build options
-SET CMAKEOPTIONS=-DPCB=X10 -DPCBREV=T16 -DINTERNAL_MODULE_MULTI=YES
+SET CMAKEOPTIONS=-DPCB=X10 -DPCBREV=TX16S -DINTERNAL_MODULE_MULTI=YES
 REM SET CMAKEOPTIONS=-DPCB=X9D+ -DPCBREV=2014 -DHELI=NO
 
 REM Make the Companion build folder
@@ -158,7 +159,7 @@ REM Import the Visual Studio command line build environment
 CALL "%ProgramFiles(x86)%\Microsoft Visual Studio\2019\Community\Common7\Tools\VsMSBuildCmd.bat"
 
 REM Configure the build
-cmake -A win32 -S %SRCPATH% -B %BUILDPATH% -DCMAKE_PREFIX_PATH=%QTPATH%\msvc2017 %CMAKEOPTIONS%
+cmake -A win32 -S %SRCPATH% -B %BUILDPATH% -DCMAKE_PREFIX_PATH=%QTPATH%\msvc2019 %CMAKEOPTIONS%
 
 REM Build the INSTALL project
 msbuild %BUILDPATH%\INSTALL.vcxproj /t:Build /p:Configuration=Release
@@ -167,7 +168,7 @@ REM Move the resource DLLs into the Release folder
 MOVE %BUILDPATH%\*.dll %BUILDPATH%\Release
 
 REM Install the Qt dependencies in the Release folder
-%QTPATH%\msvc2017\bin\windeployqt.exe --no-translations --no-opengl-sw --no-system-d3d-compiler --no-angle --no-compiler-runtime -dir "%BUILDPATH%\Release" %BUILDPATH%\Release\companion.exe %BUILDPATH%\Release\simulator.exe
+%QTPATH%\msvc2019\bin\windeployqt.exe --no-translations --no-opengl-sw --no-system-d3d-compiler --no-angle --no-compiler-runtime -dir "%BUILDPATH%\Release" %BUILDPATH%\Release\companion.exe %BUILDPATH%\Release\simulator.exe
 ```
 
 # Troubleshooting
