@@ -45,7 +45,7 @@ ftp://sourceware.org/pub/pthreads-win32/pthreads-w32-2-8-0-release.exe
 
 ## 7. Install GCC for ARM
 https://launchpad.net/gcc-arm-embedded/4.7/4.7-2013-q3-update/+download/gcc-arm-none-eabi-4_7-2013q3-20130916-win32.exe
-* During the installation - Select "Add path to environment variable". If you plan to building under Windows with a different account, as used for GNU Arm Embedded Toolchain installation, add manually "C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\bin" to system path.
+* During the installation - Select "Add path to environment variable". If you plan to build under Windows with a different account as used for GNU Arm Embedded Toolchain installation, add manually "C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\bin" to system path.
 
 ## 8. Install LibSDL
 http://www.libsdl.org/download-2.0.php
