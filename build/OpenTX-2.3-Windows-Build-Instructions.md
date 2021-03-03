@@ -45,22 +45,21 @@ ftp://sourceware.org/pub/pthreads-win32/pthreads-w32-2-8-0-release.exe
 
 ## 7. Install GCC for ARM
 https://launchpad.net/gcc-arm-embedded/4.7/4.7-2013-q3-update/+download/gcc-arm-none-eabi-4_7-2013q3-20130916-win32.exe
-* During the installation - Select "Add path to environment variable". If you plan to build under Windows with a different account as used for GNU Arm Embedded Toolchain installation, add manually "C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\bin" to system path.
 
 ## 8. Install LibSDL
-http://www.libsdl.org/download-2.0.php
-1. Under **Development Libraries:** - Download the Win32 (Visual C++)
-1. Unzip SDL-devel-x.x.xx-VC.zip to "C:\Programs\SDL" (x.x.xx represents version number, get the latest)
+http://www.libsdl.org/release/SDL-devel-1.2.15-VC.zip
+* Unzip SDL-devel-1.2.15-VC.zip to "C:\Programs\SDL"
 
-## 9. Add the following system variables
-C_INCLUDE_PATH=C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include
-CPLUS_INCLUDE_PATH=C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include\c++\4.7.4;C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include\c++\4.7.4\arm-none-eabi
-
-## 10. Clone or download the OpenTX source
+## 9. Clone or download the OpenTX source
 https://github.com/opentx/opentx
 
 # Building Radio Firmware
 For the following steps open a Command Prompt (cmd.exe)
+
+## Preparing the environment
+SET PATH=%PATH%;C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\bin
+SET C_INCLUDE_PATH=C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include
+SET CPLUS_INCLUDE_PATH=C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include\c++\4.7.4;C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include\c++\4.7.4\arm-none-eabi
 
 ## Configuring the build
 * cmake is used to configure the build.
@@ -103,6 +102,11 @@ SET CMAKEOPTIONS=-DDISABLE_COMPANION=YES -DPCB=X10 -DPCBREV=TX16S -DINTERNAL_MOD
 
 REM Make the Firmware build folder
 MKDIR %BUILDPATH%
+
+REM Include GNU ARM Toolchain in the path
+SET PATH=%PATH%;C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\bin
+SET C_INCLUDE_PATH=C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include
+SET CPLUS_INCLUDE_PATH=C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include\c++\4.7.4;C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include\c++\4.7.4\arm-none-eabi
 
 REM Configure the build
 cmake -G "MinGW Makefiles" -S %SRCPATH% -B %BUILDPATH% -DCMAKE_PREFIX_PATH=%QTPATH%\msvc2019 %CMAKEOPTIONS%
