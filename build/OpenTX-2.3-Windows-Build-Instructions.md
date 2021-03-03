@@ -45,6 +45,7 @@ ftp://sourceware.org/pub/pthreads-win32/pthreads-w32-2-8-0-release.exe
 
 ## 7. Install GCC for ARM
 https://launchpad.net/gcc-arm-embedded/4.7/4.7-2013-q3-update/+download/gcc-arm-none-eabi-4_7-2013q3-20130916-win32.exe
+
 Note on compiler version: while this version may look old (and it is), it is the only one guaranteed to work with 2.3.x versions of OpenTX. Using other versions can (and likely will) produce issues ranging from radio not booting to pulses issues.
 
 ## 8. Install LibSDL
