@@ -60,7 +60,9 @@ For the following steps open a Command Prompt (cmd.exe)
 
 ## Preparing the environment
 `SET PATH=%PATH%;C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\bin`
+
 `SET C_INCLUDE_PATH=C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include`
+
 `SET CPLUS_INCLUDE_PATH=C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include\c++\4.7.4;C:\Program Files (x86)\GNU Tools ARM Embedded\4.7 2013q3\arm-none-eabi\include\c++\4.7.4\arm-none-eabi`
 
 ## Configuring the build
