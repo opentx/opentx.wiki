@@ -47,6 +47,6 @@ OUT | PPM/PXX/DSM2/DSMX/SBUS/Serial control signal |  
 HEARTBEAT | SBUS/CPPM trainer input |  
 BATT | Battery voltage (software switched) |  
 GND | Ground |  
-SPORT | Telemetry in/out (common with internal module), Crossfire control and telemetry |
+SPORT | Telemetry in/out (common with internal module on non 2019 models), Crossfire control and telemetry |
 
 The OUT, HEARTBEAT and BATT pins are at the same voltage as the transmitter battery. The output current for the OUT and BATT pins are limited by a 10 kΩ resistor. Read more [here...](https://opentx.gitbooks.io/manual-for-opentx-2-2/faq.html)
