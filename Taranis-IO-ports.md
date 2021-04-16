@@ -6,7 +6,7 @@
 * middle - SD card slot
 * right - **serial port connector**
 
-### Taranis serial port pinout
+### Taranis serial port pinout (does not apply to 2019 version)
 Pins from left to right:
 
 | name | function | PC connection |
@@ -20,7 +20,7 @@ Serial port connector is a JST PH Series connector (it uses **2mm pitch**). It c
 * Female PHR-4 https://www.digikey.ca/products/en?mpart=PHR-4&v=455
 * Male S4B-PH https://www.digikey.ca/products/en?PPV=1812-3-608606 
 
-### OpenTX serial port settings
+### OpenTX serial port settings (does not apply to 2019 version)
 All modes use 8 data bits, 1 stop bit, no parity and no flow control. The baud rate depends on what the serial port is set to. Radios menus HARDWARE screen, Serial port setting:
 
 | setting | speed [bps] | description |
