@@ -23,8 +23,8 @@ In a tradional 6POS , all the switch belong to the same group. If you want 2 gro
 ## Startup Position
 You can defined in what state each switches will be when the model is loaded
 
-'UP' switch is inactive
+'↑' switch is inactive
 
-'DOWN" switch is active
+'↓" switch is active
 
 '=' switch is set to the same state is was when the model was last used (it keeps old state)
