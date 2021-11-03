@@ -30,4 +30,4 @@ You can defined in what state each switches will be when the model is loaded
 '=' switch is set to the same state is was when the model was last used (it keeps old state)
 
 ## WARNING
-Unlike hardware 6POS implementation (Horus, TX16S,...), those software managed switch can not be used as an analog source, they are individual switches with either ↑ or ↓ position. The behavious of previous 6P source can be achieved using a combination of mixer lines
+Unlike hardware 6POS implementation (Horus, TX16S,...), those software managed switch can not be used as an analog source, they are individual switches with either ↑ or ↓ position. The behavior of previous 6P source can be achieved using a combination of mixer lines
