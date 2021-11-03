@@ -1,0 +1,30 @@
+The functions switches are a type of multipos switches that are managed directly by OpenTX. Physicaly, they look like a regular 6pos switch, but they are much more flexible.
+
+Unlike other switches that are manage at radio level, functions switches are defined per model, and are therefore set in model setup page.
+
+## **Switch type**
+Function switch can be set to:
+
+'none' : they are basicaly disabled
+
+'toggle' : they are active only during push duration
+
+'2POS' : pushing the switch will altenate state : OFF push ON push OFF ....
+
+## **Switch group**
+A traditionnal 6POS is basicaly a group of 6 switches that work together, where only one can be active at one time. Functions switches expand that concept and let you choose how FS should be grouped.
+
+'-' defines a function switch with no group. Pushing it will only affect this switch
+
+'1', '2' or '3' define groups. All the switches in a group act together, **where only one (the last pushed) can be active**
+
+In a tradional 6POS , all the switch belong to the same group. If you want 2 groups of 3 switches, assign 3 switches to group 1, and 3 to group 2
+
+## Startup Position
+You can defined in what state each switches will be when the model is loaded
+
+'UP' switch is inactive
+
+'DOWN" switch is active
+
+'=' switch is set to the same state is was when the model was last used (it keeps old state)
