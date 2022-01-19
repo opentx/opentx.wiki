@@ -18,7 +18,11 @@ A traditionnal 6POS is basicaly a group of 6 switches that work together, where 
 
 '1', '2' or '3' define groups. All the switches in a group act together, **where only one (the last pushed) can be active**
 
+**Always on groups** : in hardware 6POS implementations, one switch of the group MUST stay on, in other words, the switches in the group cannot be all off. If you want this type of behavior, you should tick the check box at the right side of the screen.
+
 In a tradional 6POS , all the switch belong to the same group. If you want 2 groups of 3 switches, assign 3 switches to group 1, and 3 to group 2
+
+[[media/fs_fig1.png]]
 
 ## Startup Position
 You can defined in what state each switches will be when the model is loaded
